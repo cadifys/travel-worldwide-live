@@ -1,0 +1,2889 @@
+[
+  {
+    "id": "seed-jp-1",
+    "name": "Mount Fuji",
+    "country": "Japan",
+    "city": "Fujinomiya",
+    "category": "Nature",
+    "description": "Japan's iconic snow-capped stratovolcano and UNESCO World Heritage site, standing at 3,776 meters — the highest peak in Japan. The official climbing season runs July to early September with five well-marked trails. On clear days it's visible from Tokyo, making it one of the world's most photographed natural landmarks.",
+    "lat": 35.3606,
+    "lng": 138.7274,
+    "images": [],
+    "bestTimeToVisit": "July–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Tokyo Haneda Airport",
+        "code": "HND",
+        "distanceKm": 110,
+        "travelTime": "2h 30m by bus/train"
+      },
+      "nearestRailways": [
+        {
+          "name": "Shin-Fuji Station",
+          "distanceKm": 12,
+          "travelTime": "25 min by taxi",
+          "lines": [
+            "JR Tokaido Line"
+          ]
+        },
+        {
+          "name": "Fujisan Station",
+          "distanceKm": 18,
+          "travelTime": "40 min by bus",
+          "lines": [
+            "Fujikyu Railway"
+          ]
+        }
+      ],
+      "byAir": "Fly into Tokyo Haneda (HND) or Narita (NRT). Take the JR Tokaido Shinkansen to Shin-Fuji then a local Fujikyu bus to the 5th Station.",
+      "byTrain": "From Tokyo, take the JR Tokaido Line to Shin-Fuji (2h), then connect to a Fujikyu bus to Fujinomiya 5th Station.",
+      "byRoad": "Drive via Tomei Expressway from Tokyo (approx 2.5h). Parking at 5th Station closes in peak season — use the shuttle bus from Fujinomiya.",
+      "localTransport": [
+        "Fujikyu Bus",
+        "Taxi",
+        "Shuttle Bus (peak season)"
+      ],
+      "travelTimeFromCapital": "2.5h from Tokyo"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$15-35",
+        "options": [
+          "Mountain huts on trails",
+          "Guesthouses in Fujinomiya"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Fujinomiya+Japan"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$60-120",
+        "options": [
+          "Fuji View Hotel",
+          "Kawaguchiko resort hotels"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Kawaguchiko+Japan"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$200+",
+        "options": [
+          "Fuji Marriott Hotel Lake Yamanaka",
+          "Kozantei Ubuya ryokan"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Lake+Kawaguchiko+luxury"
+      }
+    ],
+    "food": [
+      {
+        "name": "Hoto Noodles",
+        "description": "Thick flat noodles in miso broth — the regional Yamanashi specialty",
+        "avgCost": "$8-12",
+        "type": "Local dish"
+      },
+      {
+        "name": "Yoshida Udon",
+        "description": "Firm chewy udon from Fujiyoshida city, topped with cabbage or horsemeat",
+        "avgCost": "$5-8",
+        "type": "Street food"
+      },
+      {
+        "name": "Mt. Fuji Curry",
+        "description": "Fuji-shaped curry rice served at summit restaurants",
+        "avgCost": "$10-15",
+        "type": "Restaurant"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "JPY/USD",
+      "budget": {
+        "perDay": "$40-60",
+        "notes": "Hostel, local food, buses"
+      },
+      "midRange": {
+        "perDay": "$100-160",
+        "notes": "Hotel, restaurant meals, guided hike"
+      },
+      "luxury": {
+        "perDay": "$300+",
+        "notes": "Ryokan, private guide, fine dining"
+      },
+      "entryFee": "2,000 (climbing fee, peak season)",
+      "totalTripEstimate": "$150-500 for a 3-day Fuji trip"
+    },
+    "contact": {
+      "touristOffice": "Fujinomiya Tourism Association",
+      "phone": "+81-544-27-5240",
+      "website": "https://www.fujisan-climb.jp/en/",
+      "email": null,
+      "emergencyNumber": "110 (Police) / 119 (Fire/Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-jp-2",
+      "seed-jp-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Lake Kawaguchiko",
+        "description": "Stunning lake with Fuji reflection views",
+        "distanceKm": 22,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.jrpass.com/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Fujinomiya+Japan"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-jp-2",
+    "name": "Fushimi Inari Taisha",
+    "country": "Japan",
+    "city": "Kyoto",
+    "category": "Cultural",
+    "description": "An extraordinary Shinto shrine famous for its thousands of vermilion torii gates that wind up the forested hillside of Mount Inari. Dedicated to Inari, the god of rice and commerce, the shrine dates to 711 AD and draws millions of visitors each year. The full hike to the summit takes about two to three hours and rewards trekkers with panoramic views over Kyoto.",
+    "lat": 34.9671,
+    "lng": 135.7727,
+    "images": [],
+    "bestTimeToVisit": "March–May, October–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-jp-3",
+    "name": "Arashiyama Bamboo Grove",
+    "country": "Japan",
+    "city": "Kyoto",
+    "category": "Nature",
+    "description": "A mesmerising natural tunnel of towering bamboo stalks on the outskirts of Kyoto, stretching along a gently curving path near Tenryu-ji temple. The grove is at its most atmospheric early in the morning before crowds arrive, when shafts of light filter through the canopy and the bamboo sways with a distinctive rustling sound. The surrounding Arashiyama district also offers boat rides on the Oi River and historic temples.",
+    "lat": 35.0174,
+    "lng": 135.672,
+    "images": [],
+    "bestTimeToVisit": "March–May, October–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-jp-4",
+    "name": "Hiroshima Peace Memorial Park",
+    "country": "Japan",
+    "city": "Hiroshima",
+    "category": "Historical",
+    "description": "A deeply moving memorial park established at the epicentre of the world's first atomic bomb attack on 6 August 1945. The park preserves the skeletal A-Bomb Dome — the only structure near the hypocentre that survived — alongside the Peace Memorial Museum, cenotaph, and Children's Peace Monument adorned with thousands of paper cranes. It stands as a powerful testament to the human cost of nuclear war and a call for lasting peace.",
+    "lat": 34.3955,
+    "lng": 132.4536,
+    "images": [],
+    "bestTimeToVisit": "March–April, October–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-jp-5",
+    "name": "Shibuya Crossing",
+    "country": "Japan",
+    "city": "Tokyo",
+    "category": "City",
+    "description": "Arguably the world's busiest pedestrian crossing, where up to 3,000 people cross simultaneously from multiple directions when the lights turn green. Surrounded by giant video screens, neon signage, and a constant hum of urban energy, it perfectly encapsulates the sensory intensity of modern Tokyo. The best vantage point is the Starbucks overlooking the intersection or the rooftop terrace of the Mag's Park building.",
+    "lat": 35.6595,
+    "lng": 139.7005,
+    "images": [],
+    "bestTimeToVisit": "Year-round",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-it-1",
+    "name": "Colosseum",
+    "country": "Italy",
+    "city": "Rome",
+    "category": "Historical",
+    "description": "The greatest amphitheatre of the ancient world, completed around 80 AD and capable of holding up to 80,000 spectators who came to watch gladiatorial combat, animal hunts, and public spectacles. This elliptical marvel of Roman engineering stretches 188 metres in length and still dominates the Roman skyline nearly two millennia later. Pre-booked tickets are essential to avoid hours-long queues, and the underground arena level offers a rare glimpse into the staging machinery beneath the floor.",
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Rome Fiumicino Airport (FCO)",
+        "code": "FCO",
+        "distanceKm": 32,
+        "travelTime": "35 min by train"
+      },
+      "nearestRailways": [
+        {
+          "name": "Roma Termini",
+          "distanceKm": 3,
+          "travelTime": "15 min via metro",
+          "lines": [
+            "Metro B",
+            "Bus 75"
+          ]
+        },
+        {
+          "name": "Colosseo Metro Station",
+          "distanceKm": 0.2,
+          "travelTime": "2 min walk",
+          "lines": [
+            "Metro B"
+          ]
+        }
+      ],
+      "byAir": "Fly into Rome Fiumicino (FCO). Take the Leonardo Express to Roma Termini (32 min), then Metro Line B to Colosseo station (2 min walk to Colosseum).",
+      "byTrain": "Rome is a major rail hub. From Milan: Freccarossa (3h). From Naples: 1h 10min. All trains arrive at Roma Termini, then Metro B to Colosseo.",
+      "byRoad": "Rome is accessible via A1 motorway. Driving into central Rome has ZTL restrictions — park outside and use public transit.",
+      "localTransport": [
+        "Metro Line B to Colosseo",
+        "Tram 3",
+        "Walking (5 min from Roman Forum)"
+      ],
+      "travelTimeFromCapital": "In Rome — 15 min from Termini station"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$40-70",
+        "options": [
+          "Youth hostels near Termini",
+          "B&Bs in Trastevere"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rome+near+Colosseum+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$100-180",
+        "options": [
+          "Hotel Forum (Colosseum view)",
+          "Hotel Lancelot",
+          "Inn at the Roman Forum"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rome+near+Colosseum"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$350+",
+        "options": [
+          "The First Roma Arte",
+          "Hotel de Russie",
+          "Palazzo Manfredi (rooftop Colosseum view)"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rome+luxury+hotel"
+      }
+    ],
+    "food": [
+      {
+        "name": "Cacio e Pepe",
+        "description": "Rome's iconic pasta — spaghetti with pecorino cheese and black pepper",
+        "avgCost": "$12-18",
+        "type": "Local dish"
+      },
+      {
+        "name": "Suppli",
+        "description": "Fried rice croquettes stuffed with mozzarella — Rome's beloved street food",
+        "avgCost": "$2-4",
+        "type": "Street food"
+      },
+      {
+        "name": "Gelato",
+        "description": "World-class gelato shops within 15 min walk of the Colosseum",
+        "avgCost": "$3-5",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "EUR/USD",
+      "budget": {
+        "perDay": "$60-90",
+        "notes": "Hostel, street food, public transit"
+      },
+      "midRange": {
+        "perDay": "$150-220",
+        "notes": "Hotel, sit-down dinners, guided tours"
+      },
+      "luxury": {
+        "perDay": "$400+",
+        "notes": "5-star hotel, private tours, fine dining"
+      },
+      "entryFee": "16 euros (Colosseum + Roman Forum combo)",
+      "totalTripEstimate": "$400-1,200 for a 5-day Rome trip"
+    },
+    "contact": {
+      "touristOffice": "Colosseum Visitor Center",
+      "phone": "+39-06-3996-7700",
+      "website": "https://www.the-colosseum.net/",
+      "email": null,
+      "emergencyNumber": "112 (Emergency) / 113 (Police)"
+    },
+    "nearbySpotIds": [
+      "seed-it-5",
+      "seed-it-2"
+    ],
+    "routeSpots": [
+      {
+        "name": "Roman Forum",
+        "description": "Ancient heart of Roman civic life, 2 min walk from the Colosseum",
+        "distanceKm": 0.2,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.trenitalia.com/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Rome+near+Colosseum"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-it-2",
+    "name": "Cinque Terre",
+    "country": "Italy",
+    "city": "La Spezia",
+    "category": "Nature",
+    "description": "Five ancient fishing villages — Monterosso al Mare, Vernazza, Corniglia, Manarola, and Riomaggiore — clinging to the rugged Ligurian cliffs and connected by dramatic coastal trails. Pastel-painted houses cascade down steep terraces above the deep blue Ligurian Sea, creating one of Italy's most iconic and photographed landscapes. The Cinque Terre National Park is a UNESCO World Heritage site and swimming coves beneath each village make it equally rewarding by boat.",
+    "lat": 44.1461,
+    "lng": 9.6439,
+    "images": [],
+    "bestTimeToVisit": "May–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-it-3",
+    "name": "Venice Grand Canal",
+    "country": "Italy",
+    "city": "Venice",
+    "category": "City",
+    "description": "The main waterway winding through the heart of Venice in a reverse S-shape, flanked by more than 170 palaces and churches spanning Gothic, Renaissance, and Baroque architecture. Gondolas, vaporettos, and delivery boats weave through the 3.8-kilometre channel in a choreography that has played out for centuries. The Rialto Bridge is the grandest viewing point, while a vaporetto ride at dusk reveals the city's dreamlike quality as the light turns golden on the water.",
+    "lat": 45.4408,
+    "lng": 12.3155,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-it-4",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "city": "Amalfi",
+    "category": "Nature",
+    "description": "A UNESCO-listed stretch of coastline in southern Italy where craggy limestone cliffs plunge dramatically into the Tyrrhenian Sea, dotted with lemon groves, bougainvillea, and pastel-coloured towns. The winding coastal road connects Positano, Amalfi, and Ravello, each with its own distinct character — chic boutiques in Positano, the grand Duomo in Amalfi, and hilltop gardens in Ravello. Boat excursions to the sea caves and kayaking along the base of the cliffs are unforgettable.",
+    "lat": 40.634,
+    "lng": 14.6028,
+    "images": [],
+    "bestTimeToVisit": "May–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-it-5",
+    "name": "Pompeii",
+    "country": "Italy",
+    "city": "Pompeii",
+    "category": "Historical",
+    "description": "The remarkably preserved Roman city buried under metres of volcanic ash when Vesuvius erupted in 79 AD, freezing an entire community mid-life for nearly 1,700 years. Walking Pompeii's excavated streets you pass bakeries with charred loaves, thermopolia (fast-food counters), bathhouses, and villas still adorned with vivid frescoes. The plaster casts of victims caught in their final moments make for one of the most viscerally powerful historical experiences in the world.",
+    "lat": 40.749,
+    "lng": 14.4989,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-fr-1",
+    "name": "Eiffel Tower",
+    "country": "France",
+    "city": "Paris",
+    "category": "City",
+    "description": "Gustave Eiffel's iron lattice masterpiece, built as a temporary structure for the 1889 World's Fair and now the most visited paid monument on earth, welcoming nearly seven million visitors annually. At 330 metres tall the tower stood as the world's tallest man-made structure for 41 years. The summit observation deck on a clear day reveals the entire Paris basin, and after dark the tower's 20,000 sparkling lights put on a five-minute light show every hour.",
+    "lat": 48.8584,
+    "lng": 2.2945,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Paris Charles de Gaulle (CDG)",
+        "code": "CDG",
+        "distanceKm": 35,
+        "travelTime": "40 min by RER B"
+      },
+      "nearestRailways": [
+        {
+          "name": "Champ de Mars - Tour Eiffel (RER C)",
+          "distanceKm": 0.5,
+          "travelTime": "5 min walk",
+          "lines": [
+            "RER C"
+          ]
+        },
+        {
+          "name": "Bir-Hakeim (Metro 6)",
+          "distanceKm": 0.8,
+          "travelTime": "8 min walk",
+          "lines": [
+            "Metro Line 6"
+          ]
+        }
+      ],
+      "byAir": "Fly into CDG or Orly. Take RER B to Gare du Nord, then RER C to Champ de Mars - Tour Eiffel. Total transit: approx 1h.",
+      "byTrain": "Paris Gare du Nord connects from London Eurostar (2h20), Brussels (1h20), Amsterdam (3h20). Then RER C to Champ de Mars.",
+      "byRoad": "Paris is on the Peripherique ring road. Parking near the Eiffel Tower is limited — use the Champ de Mars car park or park and ride.",
+      "localTransport": [
+        "RER C to Champ de Mars",
+        "Metro 6 to Bir-Hakeim",
+        "River Batobus",
+        "Walking from Trocadero"
+      ],
+      "travelTimeFromCapital": "In Paris — 15 min from Gare du Nord"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$50-90",
+        "options": [
+          "Generator Paris hostel",
+          "Budget hotels near Montparnasse"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Paris+Eiffel+Tower+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$130-220",
+        "options": [
+          "Hotel du Cadran",
+          "Hotel Eiffel Segur",
+          "Hotel La Bourdonnais"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Paris+7th+arrondissement+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$500+",
+        "options": [
+          "Shangri-La Paris (Eiffel view)",
+          "Hotel Plaza Athenee",
+          "Four Seasons George V"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Paris+luxury+Eiffel+Tower+view"
+      }
+    ],
+    "food": [
+      {
+        "name": "Crepes near Trocadero",
+        "description": "Fresh sweet or savoury crepes from street vendors facing the tower",
+        "avgCost": "$4-8",
+        "type": "Street food"
+      },
+      {
+        "name": "Le Jules Verne",
+        "description": "Michelin-starred restaurant inside the Eiffel Tower — book weeks ahead",
+        "avgCost": "$150-250",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Laduree Macarons",
+        "description": "World-famous macarons from the original Laduree on Champs-Elysees",
+        "avgCost": "$3-6 each",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "EUR/USD",
+      "budget": {
+        "perDay": "$70-100",
+        "notes": "Hostel, boulangerie meals, metro day pass"
+      },
+      "midRange": {
+        "perDay": "$180-280",
+        "notes": "Hotel, bistro dinners, museum tickets"
+      },
+      "luxury": {
+        "perDay": "$600+",
+        "notes": "Palace hotel, Michelin dining, private tours"
+      },
+      "entryFee": "29.40 euros summit / 18.10 euros 2nd floor",
+      "totalTripEstimate": "$500-1,500 for a 4-day Paris trip"
+    },
+    "contact": {
+      "touristOffice": "Paris Tourist Office",
+      "phone": "+33-1-49-52-42-63",
+      "website": "https://www.toureiffel.paris/en",
+      "email": null,
+      "emergencyNumber": "17 (Police) / 15 (SAMU medical)"
+    },
+    "nearbySpotIds": [
+      "seed-fr-2",
+      "seed-fr-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Musee d'Orsay",
+        "description": "World's finest Impressionist art collection, 15 min walk along the Seine",
+        "distanceKm": 1.5,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.sncf-connect.com/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Paris+near+Eiffel+Tower"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-fr-2",
+    "name": "Mont Saint-Michel",
+    "country": "France",
+    "city": "Normandy",
+    "category": "Historical",
+    "description": "A tidal island crowned by a medieval Benedictine abbey rising 92 metres above the shifting sands of the bay between Normandy and Brittany. At high tide the causeway floods and the island becomes completely surrounded by water, creating one of Europe's most dramatic silhouettes. The warren of medieval streets within the walls is lined with half-timbered buildings, and the abbey church at the summit offers sweeping views across the bay to the horizon.",
+    "lat": 48.6361,
+    "lng": -1.5115,
+    "images": [],
+    "bestTimeToVisit": "May–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-fr-3",
+    "name": "Palace of Versailles",
+    "country": "France",
+    "city": "Versailles",
+    "category": "Historical",
+    "description": "Louis XIV's breathtaking royal palace, the grandest expression of French Baroque architecture, set within 800 hectares of formally designed gardens, fountains, and grand canals. The Hall of Mirrors — 73 metres long and lined with 357 mirrors — remains one of the most opulent interiors ever created. Originally a hunting lodge, Versailles became the seat of French political power from 1682 until the Revolution of 1789 and is now a UNESCO World Heritage site visited by over eight million people each year.",
+    "lat": 48.8049,
+    "lng": 2.1204,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-fr-4",
+    "name": "Lavender Fields of Provence",
+    "country": "France",
+    "city": "Valensole",
+    "category": "Nature",
+    "description": "The Valensole Plateau transforms every summer into an undulating tapestry of purple lavender stretching to the horizon, one of the most photographed agricultural landscapes on earth. The season peaks from late June through mid-July when fields are in full bloom and the air is saturated with fragrance. The medieval village of Gordes perched on a limestone ridge and the Sénanque Abbey surrounded by lavender rows are the classic images of Provençal summer.",
+    "lat": 43.8354,
+    "lng": 5.987,
+    "images": [],
+    "bestTimeToVisit": "Late June–Mid July",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-fr-5",
+    "name": "Château de Chambord",
+    "country": "France",
+    "city": "Chambord",
+    "category": "Historical",
+    "description": "The largest château in the Loire Valley, built for King Francis I beginning in 1519 with a flamboyant French Renaissance design widely attributed to Leonardo da Vinci's influence. Its most famous feature is a double-helix staircase where two people can ascend and descend simultaneously without meeting. Surrounded by 5,440 hectares of walled forest — Europe's largest enclosed woodland — the castle is both an architectural marvel and a gateway to Loire Valley wine country.",
+    "lat": 47.6161,
+    "lng": 1.5171,
+    "images": [],
+    "bestTimeToVisit": "April–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-no-1",
+    "name": "Geirangerfjord",
+    "country": "Norway",
+    "city": "Geiranger",
+    "category": "Nature",
+    "description": "A UNESCO-listed masterpiece of fjord scenery where sheer 1,400-metre cliff walls drop straight into glassy turquoise water, streaked by seven thundering waterfalls including the iconic Seven Sisters and the Suitor. The narrow 15-kilometre fjord is carved by glaciers and lined with abandoned mountain farms clinging to impossibly steep ledges. Cruise ships and kayaks navigate the same pristine waters, and the Eagle Road hairpin bends above offer the most vertiginous panoramas in Norway.",
+    "lat": 62.1004,
+    "lng": 7.205,
+    "images": [],
+    "bestTimeToVisit": "May–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Alesund Airport (AES)",
+        "code": "AES",
+        "distanceKm": 125,
+        "travelTime": "2h30m by car plus ferry"
+      },
+      "nearestRailways": [
+        {
+          "name": "Andalsnes Station",
+          "distanceKm": 80,
+          "travelTime": "2h by car",
+          "lines": [
+            "Rauma Line from Dombas"
+          ]
+        }
+      ],
+      "byAir": "Fly to Alesund (AES) or Bergen (BGO). From Bergen, drive the Scenic Route 15 (6h) or take a fjord cruise. From Alesund: drive E136 to Valldal then ferry to Geiranger (2h30m).",
+      "byTrain": "Take the Rauma Railway to Andalsnes — the most scenic train in Norway — then drive to Geiranger via Trollstigen mountain road (2h).",
+      "byRoad": "Drive the Eagle Road (Ornesvingen) with 11 hairpin bends. Road open approximately May-October. Check fjordnorway.com for conditions.",
+      "localTransport": [
+        "Ferry across the fjord",
+        "Cruise ships (seasonal)",
+        "Kayaking on the fjord",
+        "Hiking the viewpoint trails"
+      ],
+      "travelTimeFromCapital": "7h by car from Oslo via scenic route"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$60-100",
+        "options": [
+          "Geiranger Camping",
+          "Fjordly Ungdomssenter youth hostel",
+          "Alesund hostels"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Geiranger+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$150-280",
+        "options": [
+          "Grande Fjord Hotel",
+          "Hotel Geiranger",
+          "Geirangerfjord Hotel"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Geiranger+hotel+fjord+view"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$400+",
+        "options": [
+          "Hotel Union Oye (historic)",
+          "Storfjord Hotel",
+          "Alexandra Hotel Loen"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Geiranger+luxury+hotel"
+      }
+    ],
+    "food": [
+      {
+        "name": "Norwegian Salmon",
+        "description": "World-class Atlantic salmon — grilled, cured as gravlaks, or in a creamy soup",
+        "avgCost": "$20-35",
+        "type": "Local dish"
+      },
+      {
+        "name": "Brunost (Brown Cheese)",
+        "description": "Norway's beloved caramelised goat cheese — on crispbread with lingonberry jam",
+        "avgCost": "$2-5",
+        "type": "Local dish"
+      },
+      {
+        "name": "Raspeballer (Potato Dumplings)",
+        "description": "Traditional Western Norwegian dish — potato dumplings with salted meat and swede",
+        "avgCost": "$15-25",
+        "type": "Restaurant"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "NOK/USD",
+      "budget": {
+        "perDay": "$80-120",
+        "notes": "Camping, self-catering, own transport"
+      },
+      "midRange": {
+        "perDay": "$200-350",
+        "notes": "Hotel, restaurant meals, fjord cruise"
+      },
+      "luxury": {
+        "perDay": "$500+",
+        "notes": "Historic hotel, private guide, helicopter"
+      },
+      "entryFee": "Free national park; ferry crossing approx 150 NOK",
+      "totalTripEstimate": "$400-1,500 for a 4-day fjord Norway trip"
+    },
+    "contact": {
+      "touristOffice": "Visit Norway",
+      "phone": "+47-22-00-25-00",
+      "website": "https://www.visitnorway.com/places-to-go/fjord-norway/the-geirangerfjord/",
+      "email": null,
+      "emergencyNumber": "112 (Emergency)"
+    },
+    "nearbySpotIds": [
+      "seed-no-2",
+      "seed-no-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Trollstigen Mountain Road",
+        "description": "Dramatic serpentine road with waterfall — 2h drive north of Geiranger",
+        "distanceKm": 80,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.vy.no/en",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Geiranger+Norway"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-no-2",
+    "name": "Northern Lights in Tromsø",
+    "country": "Norway",
+    "city": "Tromsø",
+    "category": "Nature",
+    "description": "Tromsø lies well within the Arctic Circle and is consistently rated one of the world's best locations to witness the aurora borealis, with sightings possible on clear dark nights from late September through March. The city itself is a lively university town with a vibrant craft beer scene, the striking Arctic Cathedral, and excellent museums, making it a comfortable base for dog-sledding, snowmobiling, and chasing the lights into the surrounding tundra. The midnight sun in summer provides the opposite spectacle — 24 hours of daylight.",
+    "lat": 69.6492,
+    "lng": 18.9553,
+    "images": [],
+    "bestTimeToVisit": "September–March (aurora), June–July (midnight sun)",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-no-3",
+    "name": "Preikestolen (Pulpit Rock)",
+    "country": "Norway",
+    "city": "Stavanger",
+    "category": "Adventure",
+    "description": "A flat-topped cliff of granite rising almost vertically 604 metres above the Lysefjord, offering one of Scandinavia's most dramatic and freely accessible viewpoints. The 8-kilometre round-trip hike gains 334 metres of elevation over varied terrain of boardwalks, boulders, and rocky paths, taking most hikers two to four hours. There are no barriers at the edge, making the vertigo-inducing photographs of people dangling their feet over the abyss both stunning and nerve-testing.",
+    "lat": 58.9866,
+    "lng": 6.1886,
+    "images": [],
+    "bestTimeToVisit": "April–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-no-4",
+    "name": "Lofoten Islands",
+    "country": "Norway",
+    "city": "Svolvær",
+    "category": "Nature",
+    "description": "An archipelago of jagged mountain peaks erupting from the Norwegian Sea north of the Arctic Circle, with brightly painted fishing villages (rorbuer) reflected in mirror-still fjords at their base. The islands are famed for spectacular surf beaches, the world's largest cod fishery, and some of Norway's most rewarding hiking trails. Photography here borders on the unfair — every angle produces a postcard, from the dramatic Trollfjord to the golden light bathing red cabins on the Hamnøy bridge.",
+    "lat": 68.2108,
+    "lng": 13.689,
+    "images": [],
+    "bestTimeToVisit": "May–September (hiking), January–February (aurora and winter scenery)",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-eg-1",
+    "name": "Great Pyramid of Giza",
+    "country": "Egypt",
+    "city": "Giza",
+    "category": "Historical",
+    "description": "The Great Pyramid of Khufu, built around 2560 BC, is the oldest of the Seven Wonders of the Ancient World and the only one still standing, constructed from an estimated 2.3 million limestone and granite blocks. For over 3,800 years it stood as the tallest human-made structure on earth at 146 metres. Visitors can enter the burial chambers through a series of low passages, and the adjacent Sphinx — carved from a single limestone outcrop — watches over the plateau as it has for 4,500 years.",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "images": [],
+    "bestTimeToVisit": "October–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Cairo International Airport (CAI)",
+        "code": "CAI",
+        "distanceKm": 22,
+        "travelTime": "45 min by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Giza Metro Station (Line 2)",
+          "distanceKm": 2,
+          "travelTime": "10 min by taxi",
+          "lines": [
+            "Cairo Metro Line 2"
+          ]
+        }
+      ],
+      "byAir": "Fly into Cairo International (CAI). Take a taxi to Giza (approx 45 min, $10-15). The pyramids are 22 km from the airport. No direct rail link.",
+      "byTrain": "Cairo Ramses Station has trains to Alexandria, Luxor, Aswan. Take Metro Line 2 to Giza Station, then taxi 2 km to the plateau.",
+      "byRoad": "Drive via Fayoum Road or Pyramids Road. Parking is available at the plateau entrance. Early morning is best to beat traffic.",
+      "localTransport": [
+        "Taxi from central Cairo",
+        "Tuk-tuk from Giza Metro",
+        "Horse and camel at plateau",
+        "Uber"
+      ],
+      "travelTimeFromCapital": "45 min from central Cairo"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$20-40",
+        "options": [
+          "Pyramids Guest House",
+          "Budget hostels in Downtown Cairo"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Giza+budget+hotel"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$60-120",
+        "options": [
+          "Le Meridien Pyramids",
+          "Sheraton Miramar",
+          "Pyramid View Inn"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Giza+pyramid+view+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$250+",
+        "options": [
+          "Marriott Mena House (direct pyramid view)",
+          "Four Seasons Cairo at Nile Plaza"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Mena+House+Cairo"
+      }
+    ],
+    "food": [
+      {
+        "name": "Koshari",
+        "description": "Egypt's national street food — rice, lentils, macaroni, tomato sauce, crispy onions",
+        "avgCost": "$1-3",
+        "type": "Street food"
+      },
+      {
+        "name": "Ful Medames",
+        "description": "Slow-cooked fava beans with olive oil, garlic, and lemon — a breakfast staple",
+        "avgCost": "$2-4",
+        "type": "Local dish"
+      },
+      {
+        "name": "Grilled Fish Market Giza",
+        "description": "Fresh seafood priced by weight at the famous Giza fish market",
+        "avgCost": "$15-30",
+        "type": "Restaurant"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "EGP/USD",
+      "budget": {
+        "perDay": "$25-45",
+        "notes": "Guesthouse, street food, taxis"
+      },
+      "midRange": {
+        "perDay": "$80-130",
+        "notes": "Hotel, restaurant meals, guide"
+      },
+      "luxury": {
+        "perDay": "$250+",
+        "notes": "5-star hotel with pyramid view, private Egyptologist"
+      },
+      "entryFee": "360 EGP approx $12 (plateau + extra for inside Khufu)",
+      "totalTripEstimate": "$200-600 for a 4-day Cairo/Giza trip"
+    },
+    "contact": {
+      "touristOffice": "Egyptian Tourism Authority",
+      "phone": "+20-2-2391-3454",
+      "website": "https://egypt.travel/en",
+      "email": null,
+      "emergencyNumber": "122 (Police) / 123 (Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-eg-2",
+      "seed-eg-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Sphinx and Valley Temple",
+        "description": "The iconic limestone sphinx and ancient mortuary temple, right at the plateau",
+        "distanceKm": 0.5,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://enr.gov.eg/en/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Giza+Pyramids+hotel"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-eg-2",
+    "name": "Luxor Temple",
+    "country": "Egypt",
+    "city": "Luxor",
+    "category": "Historical",
+    "description": "A vast ancient Egyptian temple complex on the east bank of the Nile, largely built by Amenhotep III around 1400 BC and completed by Ramesses II, who added the colossal seated statues and obelisks at the entrance. The temple was the focus of the Opet Festival, the most important religious celebration of the pharaonic calendar. At night it is dramatically floodlit, and it connects to the Karnak Temple complex via a 3-kilometre avenue of sphinx statues.",
+    "lat": 25.6996,
+    "lng": 32.6392,
+    "images": [],
+    "bestTimeToVisit": "October–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-eg-3",
+    "name": "Abu Simbel",
+    "country": "Egypt",
+    "city": "Abu Simbel",
+    "category": "Historical",
+    "description": "Two massive rock temples carved out of a mountainside during the reign of Ramesses II in the 13th century BC, relocated in their entirety between 1964 and 1968 in one of the greatest feats of archaeological engineering to save them from the rising waters of Lake Nasser. The larger temple's four 20-metre seated colossi of Ramesses guard the entrance, and twice a year — on 22 February and 22 October — the rising sun illuminates the innermost sanctuary. The remote location on Lake Nasser adds to the dramatic mystique.",
+    "lat": 22.3372,
+    "lng": 31.6258,
+    "images": [],
+    "bestTimeToVisit": "October–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-eg-4",
+    "name": "White Desert National Park",
+    "country": "Egypt",
+    "city": "Farafra",
+    "category": "Nature",
+    "description": "An otherworldly landscape of chalk-white rock formations sculpted by wind erosion into mushroom shapes, arches, and monoliths rising from the flat desert floor of the Farafra Depression. Camping overnight in the White Desert is one of Egypt's most surreal experiences — moonlight makes the pale formations glow silver against a star-filled sky. The nearby Black Desert, a volcanic plateau covered in dark basalt, provides a dramatic counterpoint just a short drive away.",
+    "lat": 27.35,
+    "lng": 27.8167,
+    "images": [],
+    "bestTimeToVisit": "October–March",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-pe-1",
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "city": "Aguas Calientes",
+    "category": "Historical",
+    "description": "The 15th-century Inca citadel perched on a saddle between two mountain peaks at 2,430 metres in the Andes, hidden from the outside world until Hiram Bingham III brought it to international attention in 1911. The site's 200 stone structures include temples, palaces, storehouses, and agricultural terraces fitted together without mortar in the extraordinary dry-stone technique of Inca engineers. Sunrise from the Sun Gate on the Inca Trail reveals the citadel emerging from mist in a scene that justifies every step of the four-day hike.",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "images": [],
+    "bestTimeToVisit": "April–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Alejandro Velasco Astete (CUZ)",
+        "code": "CUZ",
+        "distanceKm": 112,
+        "travelTime": "3h 30m by train from Cusco"
+      },
+      "nearestRailways": [
+        {
+          "name": "Aguas Calientes Station",
+          "distanceKm": 6,
+          "travelTime": "20 min by bus",
+          "lines": [
+            "PeruRail Vistadome",
+            "Inca Rail"
+          ]
+        },
+        {
+          "name": "Ollantaytambo Station",
+          "distanceKm": 60,
+          "travelTime": "1h 40m by train",
+          "lines": [
+            "PeruRail",
+            "Inca Rail"
+          ]
+        }
+      ],
+      "byAir": "Fly to Cusco (CUZ) from Lima. Take a train from Poroy or Ollantaytambo to Aguas Calientes (1h40m-3h30m). Then shuttle bus to Machu Picchu (20 min).",
+      "byTrain": "PeruRail and Inca Rail operate from Cusco/Ollantaytambo. Book well in advance, especially June-August. There is no road access to Aguas Calientes.",
+      "byRoad": "Drive to Ollantaytambo (Sacred Valley, 1h45m from Cusco), then switch to train. There is NO road to Aguas Calientes or Machu Picchu.",
+      "localTransport": [
+        "Shuttle bus to ruins",
+        "Walking the Inca Trail (4-day hike)",
+        "Taxi within Aguas Calientes"
+      ],
+      "travelTimeFromCapital": "2h flight Lima-Cusco + 3.5h train"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$25-50",
+        "options": [
+          "Hostel Rupa Wasi",
+          "Gringo Bills Hostal",
+          "Aguas Calientes guesthouses"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Aguas+Calientes+Peru+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$80-160",
+        "options": [
+          "Sumaq Machu Picchu Hotel",
+          "El Mapi Hotel",
+          "Tierra Viva Machu Picchu"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Aguas+Calientes+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$600+",
+        "options": [
+          "Belmond Sanctuary Lodge (inside ruins)",
+          "Inkaterra Machu Picchu Pueblo Hotel"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Machu+Picchu+luxury"
+      }
+    ],
+    "food": [
+      {
+        "name": "Cuy (Guinea Pig)",
+        "description": "Traditional Andean roasted guinea pig — a delicacy in Cusco and the Sacred Valley",
+        "avgCost": "$20-35",
+        "type": "Local dish"
+      },
+      {
+        "name": "Lomo Saltado",
+        "description": "Stir-fried beef with tomatoes, onions, and chips — Peru's beloved fusion dish",
+        "avgCost": "$10-15",
+        "type": "Local dish"
+      },
+      {
+        "name": "Quinoa Soup",
+        "description": "Warming hearty Andean soup perfect for altitude acclimatisation",
+        "avgCost": "$5-8",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "PEN/USD",
+      "budget": {
+        "perDay": "$50-80",
+        "notes": "Hostel, set menus, public buses"
+      },
+      "midRange": {
+        "perDay": "$120-200",
+        "notes": "Hotel, restaurants, guided tour"
+      },
+      "luxury": {
+        "perDay": "$500+",
+        "notes": "Belmond lodge, private guide"
+      },
+      "entryFee": "$25-55 depending on circuit and Huayna Picchu",
+      "totalTripEstimate": "$600-2,000 for a 5-day Cusco and Machu Picchu trip"
+    },
+    "contact": {
+      "touristOffice": "Ministry of Culture Peru",
+      "phone": "+51-84-211-196",
+      "website": "https://machupicchu.gob.pe/",
+      "email": null,
+      "emergencyNumber": "105 (Police) / 106 (Fire)"
+    },
+    "nearbySpotIds": [
+      "seed-pe-2",
+      "seed-pe-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Huayna Picchu Mountain",
+        "description": "Steep peak above the citadel — limited tickets, book ahead",
+        "distanceKm": 0.5,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.perurail.com/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Aguas+Calientes+Machu+Picchu"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-pe-2",
+    "name": "Lake Titicaca",
+    "country": "Peru",
+    "city": "Puno",
+    "category": "Nature",
+    "description": "At 3,812 metres above sea level, Lake Titicaca is the world's highest commercially navigable lake, straddling the Peru-Bolivia border and covering an area larger than Puerto Rico. The Uros people live on 42 floating islands made entirely from dried totora reeds, a tradition that predates the Inca Empire. The larger natural island of Taquile maintains centuries-old textile traditions and its weavers' art is recognised by UNESCO as Intangible Cultural Heritage.",
+    "lat": -15.8422,
+    "lng": -69.3354,
+    "images": [],
+    "bestTimeToVisit": "May–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-pe-3",
+    "name": "Rainbow Mountain (Vinicunca)",
+    "country": "Peru",
+    "city": "Cusco",
+    "category": "Nature",
+    "description": "Vinicunca, known as Rainbow Mountain, is a peak in the Peruvian Andes whose slopes are painted in vivid stripes of red, yellow, green, and purple caused by different mineral deposits exposed by melting glaciers. The hike at over 5,000 metres of altitude is strenuous and requires acclimatisation in Cusco first, but the surreal multi-coloured landscape is unlike anywhere else on earth. The route also passes through high-altitude grasslands where alpacas and vicuñas graze undisturbed.",
+    "lat": -13.8667,
+    "lng": -71.3333,
+    "images": [],
+    "bestTimeToVisit": "April–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-pe-4",
+    "name": "Amazon River Basin, Iquitos",
+    "country": "Peru",
+    "city": "Iquitos",
+    "category": "Wildlife",
+    "description": "Iquitos is the world's largest city unreachable by road, accessible only by air or a multi-day river journey, and serves as the gateway to Peru's portion of the Amazon — the most biodiverse river basin on earth. Lodge-based expeditions from Iquitos take you into primary rainforest where pink river dolphins, giant river otters, caimans, and hundreds of bird species inhabit the flooded forest. Night canoe rides reveal eyes reflected in torchlight along the riverbank and an overwhelming chorus of insects and frogs.",
+    "lat": -3.7491,
+    "lng": -73.2538,
+    "images": [],
+    "bestTimeToVisit": "May–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-in-1",
+    "name": "Taj Mahal",
+    "country": "India",
+    "city": "Agra",
+    "category": "Historical",
+    "description": "Commissioned by Mughal Emperor Shah Jahan in 1631 as a mausoleum for his beloved wife Mumtaz Mahal, the Taj Mahal is widely considered the world's most perfect building — a gleaming white marble monument to love that changes hue from pink at dawn to blue-white under moonlight. The 17-hectare complex includes a mosque, guest house, and the famous reflecting pool that doubles the image of the central dome. Over 20,000 artisans worked for 22 years to complete it, inlaying the walls with 28 varieties of precious and semi-precious stones.",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "images": [],
+    "bestTimeToVisit": "October–March",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Agra Airport (AGR)",
+        "code": "AGR",
+        "distanceKm": 12,
+        "travelTime": "20 min by taxi"
+      },
+      "nearestRailways": [
+        {
+          "name": "Agra Cantt Railway Station",
+          "distanceKm": 6,
+          "travelTime": "20 min by auto/taxi",
+          "lines": [
+            "Gatimaan Express from Delhi",
+            "Shatabdi Express"
+          ]
+        },
+        {
+          "name": "Agra Fort Station",
+          "distanceKm": 3,
+          "travelTime": "15 min by auto",
+          "lines": [
+            "Various routes"
+          ]
+        }
+      ],
+      "byAir": "Fly into Agra (AGR) or Delhi (DEL). From Delhi, Gatimaan Express reaches Agra in 1h40min. From Agra Cantt station take auto-rickshaw to Taj Mahal East Gate (6 km).",
+      "byTrain": "From Delhi: Gatimaan Express (1h40min, fastest). From Mumbai: overnight trains (~20h). From Jaipur: trains or bus (~4h).",
+      "byRoad": "Delhi to Agra via Yamuna Expressway: approximately 3 hours. Note: petrol/diesel vehicles banned within 500m of the Taj — use electric tuk-tuks.",
+      "localTransport": [
+        "Electric tuk-tuks (last stretch)",
+        "Cycle rickshaw",
+        "Auto-rickshaw",
+        "Tonga horse carriage"
+      ],
+      "travelTimeFromCapital": "1h 40min from Delhi by Gatimaan Express"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$10-25",
+        "options": [
+          "Tourist Rest House",
+          "Saniya Palace Hotel",
+          "Guesthouses in Taj Ganj area"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Agra+budget+hotel+Taj+Mahal"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$50-100",
+        "options": [
+          "Courtyard by Marriott Agra",
+          "Trident Agra",
+          "Hotel Mughal Sheraton"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Agra+hotel+near+Taj+Mahal"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$250+",
+        "options": [
+          "Oberoi Amarvilas (direct Taj view)",
+          "The Jaypee Palace Hotel",
+          "ITC Mughal"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Agra+luxury+Taj+Mahal+view"
+      }
+    ],
+    "food": [
+      {
+        "name": "Petha",
+        "description": "Agra's famous sweet — translucent candy made from ash gourd, a must-buy souvenir",
+        "avgCost": "$1-3",
+        "type": "Local dish"
+      },
+      {
+        "name": "Dal Makhani",
+        "description": "Legendary black lentil curry slow-cooked overnight — a Mughal culinary tradition",
+        "avgCost": "$8-15",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Mughlai Biryani",
+        "description": "Aromatic rice cooked with saffron and tender meat in the Mughal tradition",
+        "avgCost": "$5-12",
+        "type": "Local dish"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "INR/USD",
+      "budget": {
+        "perDay": "$20-35",
+        "notes": "Guesthouse, street food, local transport"
+      },
+      "midRange": {
+        "perDay": "$70-120",
+        "notes": "Hotel, restaurant meals, auto-rickshaws"
+      },
+      "luxury": {
+        "perDay": "$300+",
+        "notes": "Oberoi Amarvilas, fine dining, private guide"
+      },
+      "entryFee": "1,100 rupees (~$13) foreigners + 200 for Taj interior",
+      "totalTripEstimate": "$100-600 for a 2-day Agra trip"
+    },
+    "contact": {
+      "touristOffice": "Archaeological Survey of India, Agra",
+      "phone": "+91-562-222-2261",
+      "website": "https://www.tajmahal.gov.in/",
+      "email": null,
+      "emergencyNumber": "100 (Police) / 108 (Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-in-2",
+      "seed-in-4"
+    ],
+    "routeSpots": [
+      {
+        "name": "Agra Fort",
+        "description": "UNESCO World Heritage red sandstone fort, 2 km from the Taj",
+        "distanceKm": 2,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.irctc.co.in/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Agra+hotel+Taj+Mahal"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-in-2",
+    "name": "Varanasi Ghats",
+    "country": "India",
+    "city": "Varanasi",
+    "category": "Cultural",
+    "description": "Varanasi, one of the world's oldest continuously inhabited cities, is Hinduism's holiest city — a place where pilgrims come to bathe in the sacred Ganges and where a good death is believed to release the soul from the cycle of rebirth. The 88 ghats (stepped riverbanks) stretching 6 kilometres along the western bank are the heart of city life, hosting morning bathers, cremation pyres at Manikarnika Ghat burning around the clock, and the spectacular Ganga Aarti ceremony of fire and prayer performed at dusk. A dawn boat ride offers an incomparable window into India's spiritual soul.",
+    "lat": 25.3176,
+    "lng": 82.9739,
+    "images": [],
+    "bestTimeToVisit": "October–March",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-in-3",
+    "name": "Kerala Backwaters",
+    "country": "India",
+    "city": "Alleppey",
+    "category": "Nature",
+    "description": "A network of interconnected canals, rivers, lakes, and inlets stretching 900 kilometres along Kerala's Malabar Coast, best explored on a converted rice-barge houseboat (kettuvallam) drifting through palm-fringed waterways past village life, coir-making cottages, and paddy fields. The backwaters form a parallel world isolated from the frenetic pace of mainland India, where fishermen cast circular nets and kingfishers dive from overhanging branches. Alleppey (Alappuzha) is the main hub for houseboat rentals and the starting point for the famous Nehru Trophy Snake Boat Race each August.",
+    "lat": 9.4981,
+    "lng": 76.3388,
+    "images": [],
+    "bestTimeToVisit": "November–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-in-4",
+    "name": "Jaisalmer Fort",
+    "country": "India",
+    "city": "Jaisalmer",
+    "category": "Historical",
+    "description": "Rising from the Thar Desert like a golden mirage, Jaisalmer Fort is one of the world's few living forts — roughly 3,000 people still inhabit its honey-coloured sandstone ramparts built in 1156 AD. The intricately carved havelis (merchant mansions), Jain temples, and rooftop restaurants within the walls make it one of Rajasthan's most enchanting destinations. At sunset the entire fort glows amber, and a camel safari into the surrounding Sam Sand Dunes completes one of India's most cinematic experiences.",
+    "lat": 26.9124,
+    "lng": 70.9152,
+    "images": [],
+    "bestTimeToVisit": "October–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-in-5",
+    "name": "Hampi",
+    "country": "India",
+    "city": "Hampi",
+    "category": "Historical",
+    "description": "A UNESCO World Heritage site in Karnataka scattered with the magnificent ruins of Vijayanagara, once the second-largest city in the world with a population of half a million in the 14th and 15th centuries. The 26-square-kilometre site contains the spectacular Virupaksha Temple (still an active place of worship), the Vittala Temple with its famous stone chariot, elephant stables, and market ruins — all set among a landscape of giant boulders that look stacked by mythical hands. Cycling or exploring by coracle (round basket boat) on the Tungabhadra River reveals the site's full dramatic scale.",
+    "lat": 15.335,
+    "lng": 76.46,
+    "images": [],
+    "bestTimeToVisit": "October–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-th-1",
+    "name": "Wat Phra Kaew (Temple of the Emerald Buddha)",
+    "country": "Thailand",
+    "city": "Bangkok",
+    "category": "Cultural",
+    "description": "Thailand's most sacred Buddhist temple complex, located within the grounds of the Grand Palace in Bangkok and home to the Emerald Buddha — a 66-centimetre seated figure carved from a single block of jade, clothed in one of three golden seasonal costumes that the King of Thailand changes with the seasons. The surrounding complex dazzles with golden spires, mirrored mosaics, and guardian mythical statues. The adjacent Grand Palace was the official residence of the Kings of Siam from 1782 to 1925 and remains an active ceremonial venue.",
+    "lat": 13.7516,
+    "lng": 100.4927,
+    "images": [],
+    "bestTimeToVisit": "November–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-th-2",
+    "name": "Phi Phi Islands",
+    "country": "Thailand",
+    "city": "Krabi",
+    "category": "Beach",
+    "description": "A cluster of six islands in the Andaman Sea framed by dramatic limestone karsts and fringed with some of Thailand's most brilliantly turquoise water and white-sand beaches. Ko Phi Phi Don is the only inhabited island with restaurants and nightlife, while the uninhabited Ko Phi Phi Leh — setting for the film 'The Beach' — shelters the famous Maya Bay lagoon. Snorkelling among reef sharks and colourful fish, rock climbing the karsts, and watching the sunset from the island viewpoint are the essential activities.",
+    "lat": 7.7407,
+    "lng": 98.7784,
+    "images": [],
+    "bestTimeToVisit": "November–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Krabi Airport (KBV)",
+        "code": "KBV",
+        "distanceKm": 50,
+        "travelTime": "1h boat from Krabi pier"
+      },
+      "nearestRailways": [
+        {
+          "name": "Trang Railway Station",
+          "distanceKm": 90,
+          "travelTime": "2h bus plus ferry",
+          "lines": [
+            "Southern Line from Bangkok"
+          ]
+        }
+      ],
+      "byAir": "Fly into Krabi (KBV) or Phuket (HKT). From Krabi, take a speedboat (1h, approx $20) or longtail boat (1.5-2h, approx $10) to Phi Phi Don.",
+      "byTrain": "Take the overnight train from Bangkok to Surat Thani or Trang (11-13h), then bus and ferry connection to the islands.",
+      "byRoad": "No road access — Phi Phi is car-free. Take a speedboat from Krabi, Phuket, or Ko Lanta pier.",
+      "localTransport": [
+        "Longtail boats between islands",
+        "Walking (island is small)",
+        "Chartered boat for Maya Bay"
+      ],
+      "travelTimeFromCapital": "1h flight Bangkok-Krabi plus 1h speedboat"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$20-50",
+        "options": [
+          "Phi Phi Backpacker",
+          "Beach bungalows on Phi Phi Don"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Koh+Phi+Phi+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$80-160",
+        "options": [
+          "Phi Phi Island Village Beach Resort",
+          "Holiday Inn Resort Phi Phi Island",
+          "Phi Phi The Beach Resort"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Koh+Phi+Phi+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$300+",
+        "options": [
+          "Zeavola Resort",
+          "SAii Phi Phi Island Village"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Koh+Phi+Phi+Don+luxury"
+      }
+    ],
+    "food": [
+      {
+        "name": "Pad Thai",
+        "description": "Classic stir-fried rice noodles — dozens of beachfront stalls serve it fresh",
+        "avgCost": "$3-6",
+        "type": "Street food"
+      },
+      {
+        "name": "Tom Yum Goong",
+        "description": "Spicy sour shrimp soup with lemongrass and galangal — best with freshly caught seafood",
+        "avgCost": "$5-10",
+        "type": "Local dish"
+      },
+      {
+        "name": "Grilled Seafood BBQ",
+        "description": "Beachfront BBQ stalls with giant prawns, fish, and squid grilled to order at sunset",
+        "avgCost": "$10-20",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "THB/USD",
+      "budget": {
+        "perDay": "$30-50",
+        "notes": "Fan bungalow, street food, snorkelling"
+      },
+      "midRange": {
+        "perDay": "$80-150",
+        "notes": "AC resort, restaurant meals, island tours"
+      },
+      "luxury": {
+        "perDay": "$300+",
+        "notes": "Luxury resort, private boat charter, diving"
+      },
+      "entryFee": "Free; Maya Bay entrance 400 THB",
+      "totalTripEstimate": "$200-800 for a 5-day Phi Phi trip"
+    },
+    "contact": {
+      "touristOffice": "Tourism Authority of Thailand Krabi Office",
+      "phone": "+66-75-622-163",
+      "website": "https://www.tourismthailand.org/",
+      "email": null,
+      "emergencyNumber": "191 (Police) / 1669 (Medical)"
+    },
+    "nearbySpotIds": [
+      "seed-th-1",
+      "seed-th-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Maya Bay",
+        "description": "The legendary beach from The Beach film — accessible by boat tour",
+        "distanceKm": 3,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.thairailways.com/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Koh+Phi+Phi+Don"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-th-3",
+    "name": "Chiang Mai Night Bazaar & Old City",
+    "country": "Thailand",
+    "city": "Chiang Mai",
+    "category": "Cultural",
+    "description": "Chiang Mai's moated Old City is a square kilometre packed with over 300 ancient Buddhist temples, most notably Wat Chedi Luang and Wat Phra Singh, dating back to the 13th-century Lanna Kingdom. Each Sunday a pedestrian night bazaar takes over Wualai Road with hundreds of stalls selling hand-crafted silver jewellery, silk, carvings, and street food — an immersive experience in northern Thai culture. The surrounding mountains host elephant sanctuaries, cooking schools, and the sacred Doi Suthep temple overlooking the city.",
+    "lat": 18.7883,
+    "lng": 98.9853,
+    "images": [],
+    "bestTimeToVisit": "November–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-th-4",
+    "name": "Pai Canyon",
+    "country": "Thailand",
+    "city": "Pai",
+    "category": "Nature",
+    "description": "A series of narrow sandstone ridges with vertiginous drops on both sides, located just outside the bohemian mountain town of Pai in Mae Hong Son Province near the Myanmar border. Walking the knife-edge paths at sunset — when the canyon turns copper-orange and the valley below fills with mist — is one of northern Thailand's most exhilarating free experiences. The Pai region itself is beloved by backpackers for its waterfalls, hot springs, and the 762-curve mountain road from Chiang Mai.",
+    "lat": 19.382,
+    "lng": 98.4412,
+    "images": [],
+    "bestTimeToVisit": "November–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-us-1",
+    "name": "Grand Canyon National Park",
+    "country": "USA",
+    "city": "Grand Canyon Village",
+    "category": "Nature",
+    "description": "One of the planet's most awe-inspiring geological wonders: a 446-kilometre gorge carved by the Colorado River revealing two billion years of Earth's geological history in its layered canyon walls reaching 1,800 metres deep. The South Rim is open year-round and offers the most iconic viewpoints, while the North Rim is accessible only May through October. Hiking the Bright Angel Trail down to the Colorado River and camping at Phantom Ranch remains one of the defining outdoor adventures in North America.",
+    "lat": 36.1069,
+    "lng": -112.1129,
+    "images": [],
+    "bestTimeToVisit": "March–May, September–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Flagstaff Pulliam Airport (FLG)",
+        "code": "FLG",
+        "distanceKm": 88,
+        "travelTime": "1h 30min by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Flagstaff Amtrak Station",
+          "distanceKm": 88,
+          "travelTime": "1h 30min drive to South Rim",
+          "lines": [
+            "Amtrak Southwest Chief Chicago to LA"
+          ]
+        }
+      ],
+      "byAir": "Fly into Flagstaff (FLG), Las Vegas (LAS, 4h drive), or Phoenix (PHX, 3h30m drive). Grand Canyon Coach shuttle runs from Flagstaff ($30).",
+      "byTrain": "Amtrak Southwest Chief stops in Flagstaff. The Grand Canyon Railway runs from Williams AZ to the South Rim (2h15m, $65-230) — a historic steam-era experience.",
+      "byRoad": "From Las Vegas: I-40 East to AZ-64 North — 4h. From Phoenix: I-17 North to AZ-64 — 3h30m. Free South Rim shuttle buses within the park.",
+      "localTransport": [
+        "Free South Rim shuttle buses (orange/blue/red routes)",
+        "Mule rides (book months ahead)",
+        "Rim Trail walking 21km"
+      ],
+      "travelTimeFromCapital": "3h 30min from Phoenix state capital"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$20-60",
+        "options": [
+          "Mather Campground in-park",
+          "Trailer Village RV Park",
+          "Flagstaff hostels"
+        ],
+        "bookingLink": "https://www.grandcanyonlodges.com/"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$100-200",
+        "options": [
+          "Yavapai Lodge in-park",
+          "Bright Angel Lodge",
+          "Flagstaff hotels"
+        ],
+        "bookingLink": "https://www.grandcanyonlodges.com/"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$300+",
+        "options": [
+          "El Tovar Hotel historic in-park lodge",
+          "Canyon Suites at Squire Inn"
+        ],
+        "bookingLink": "https://www.grandcanyonlodges.com/lodging/el-tovar/"
+      }
+    ],
+    "food": [
+      {
+        "name": "El Tovar Dining Room",
+        "description": "Historic in-park restaurant serving American cuisine with canyon views — reserve ahead",
+        "avgCost": "$30-50",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Bright Angel Restaurant",
+        "description": "Casual in-park diner — burgers, sandwiches, hearty trail food after a hike",
+        "avgCost": "$12-20",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Phantom Ranch Canteen",
+        "description": "The only food at the canyon bottom — steak dinner after the Bright Angel Trail descent",
+        "avgCost": "$35-55 reserve months ahead",
+        "type": "Restaurant"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "USD",
+      "budget": {
+        "perDay": "$40-80",
+        "notes": "Campsite, packed food, free shuttles"
+      },
+      "midRange": {
+        "perDay": "$150-250",
+        "notes": "Lodge, restaurant meals, ranger tours"
+      },
+      "luxury": {
+        "perDay": "$400+",
+        "notes": "El Tovar, helicopter tour, mule ride"
+      },
+      "entryFee": "$35 per vehicle (7-day pass)",
+      "totalTripEstimate": "$200-800 for a 3-day Grand Canyon visit"
+    },
+    "contact": {
+      "touristOffice": "Grand Canyon Visitor Center South Rim",
+      "phone": "+1-928-638-7888",
+      "website": "https://www.nps.gov/grca/",
+      "email": null,
+      "emergencyNumber": "911"
+    },
+    "nearbySpotIds": [
+      "seed-us-2",
+      "seed-us-5"
+    ],
+    "routeSpots": [
+      {
+        "name": "Antelope Canyon",
+        "description": "Slot canyon with divine light beams — 2h drive from South Rim via Page AZ",
+        "distanceKm": 220,
+        "id": "seed-us-2"
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.amtrak.com/",
+      "hotels": "https://www.grandcanyonlodges.com/"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-us-2",
+    "name": "Antelope Canyon",
+    "country": "USA",
+    "city": "Page, Arizona",
+    "category": "Nature",
+    "description": "A stunning slot canyon on Navajo land near Page, Arizona, formed by flash floods and wind erosion cutting through Navajo sandstone over millions of years to create sinuous, wave-like walls that glow in shades of orange, red, and purple. Upper Antelope Canyon (The Crack) is most famous for the light beams that pierce through the narrow opening above between 11am and 1pm from spring through summer, creating photographs that look almost digital in their saturated beauty. Tours are operated exclusively by Navajo guides.",
+    "lat": 36.8619,
+    "lng": -111.3743,
+    "images": [],
+    "bestTimeToVisit": "March–October (light beams: March–October midday)",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-us-3",
+    "name": "Yellowstone National Park",
+    "country": "USA",
+    "city": "Yellowstone",
+    "category": "Wildlife",
+    "description": "America's first national park and the world's largest active geothermal system, home to more than half of the planet's geysers including Old Faithful which erupts roughly every 90 minutes. The park's 2.2 million acres of wilderness harbour the densest concentration of megafauna in the lower 48 states — wolves, bison herds, grizzly bears, elk, and pronghorn all roam freely. The Grand Prismatic Spring, with its rainbow of microbial mats surrounding a deep blue boiling pool, is America's largest hot spring and one of the most vivid natural colours on earth.",
+    "lat": 44.428,
+    "lng": -110.5885,
+    "images": [],
+    "bestTimeToVisit": "May–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-us-4",
+    "name": "New Orleans French Quarter",
+    "country": "USA",
+    "city": "New Orleans",
+    "category": "Food",
+    "description": "The oldest neighbourhood in New Orleans is a living museum of Creole architecture, with wrought-iron-balconied townhouses lining streets that vibrate day and night with jazz spilling from clubs, the smell of beignets from Café Du Monde, and the revelry of Bourbon Street. The French Quarter's food culture is extraordinary — from classic gumbo and crawfish étouffée to oyster po'boys and bananas Foster, invented at Brennan's restaurant in 1951. The area is also the heartbeat of Mardi Gras each February, one of the world's great street festivals.",
+    "lat": 29.9584,
+    "lng": -90.0644,
+    "images": [],
+    "bestTimeToVisit": "February–April, October–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-us-5",
+    "name": "Zion Narrows",
+    "country": "USA",
+    "city": "Springdale, Utah",
+    "category": "Adventure",
+    "description": "The Narrows is the most celebrated hike in Zion National Park — a 16-mile slot canyon where you wade and scramble up the Virgin River between 300-metre sandstone walls that close to as little as 6 metres wide. The continuously changing light on the orange and red canyon walls and the sensation of wading through chest-deep water in some sections make it utterly unlike any other hike. Waterproof gear, neoprene socks, and canyon walking sticks can be rented in Springdale; permits for the full top-down route are required.",
+    "lat": 37.2982,
+    "lng": -112.9476,
+    "images": [],
+    "bestTimeToVisit": "May–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-br-1",
+    "name": "Iguazu Falls",
+    "country": "Brazil",
+    "city": "Foz do Iguaçu",
+    "category": "Nature",
+    "description": "The world's largest waterfall system by volume, comprising 275 individual falls spread across a 2.7-kilometre arc on the border between Brazil and Argentina, with a thunderous roar audible kilometres away and a perpetual rainbow hanging in the mist. The Brazilian side offers the widest panoramic view of the entire horseshoe, while the Argentine side's walkways bring you to the lip of the Devil's Throat drop — both national parks are UNESCO World Heritage sites. Boat rides directly beneath the falls drench passengers and provide the most visceral experience of the water's raw power.",
+    "lat": -25.6953,
+    "lng": -54.4367,
+    "images": [],
+    "bestTimeToVisit": "August–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-br-2",
+    "name": "Amazon Rainforest, Manaus",
+    "country": "Brazil",
+    "city": "Manaus",
+    "category": "Wildlife",
+    "description": "Manaus sits at the confluence of the Rio Negro and the Amazon — where the black-water and brown-water rivers run side by side for kilometres without mixing in the spectacle known as the Meeting of the Waters. From Manaus, jungle lodges penetrate primary rainforest where river dolphins, anacondas, sloths, toucans, and thousands of insect and plant species live in extraordinary density. The Teatro Amazonas, an opulent opera house built at the height of the rubber boom in 1896, stands as a surreal monument to colonial-era excess in the middle of the jungle.",
+    "lat": -3.119,
+    "lng": -60.0217,
+    "images": [],
+    "bestTimeToVisit": "June–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-br-3",
+    "name": "Christ the Redeemer & Sugarloaf Mountain",
+    "country": "Brazil",
+    "city": "Rio de Janeiro",
+    "category": "City",
+    "description": "Rio de Janeiro's two iconic viewpoints deliver the world's most spectacular urban panoramas. Christ the Redeemer — the 38-metre Art Deco statue atop Corcovado Mountain — spreads its arms over a city wedged between green mountains and a curving coastline of beaches. Sugarloaf Mountain, reached by a two-stage cable car, provides an equally dramatic 360-degree view over Guanabara Bay, the Copacabana and Ipanema beaches, and the distant Serra dos Órgãos mountains. Together they frame the defining image of Brazil.",
+    "lat": -22.9519,
+    "lng": -43.2105,
+    "images": [],
+    "bestTimeToVisit": "December–March, July–August",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Rio de Janeiro Galeao Airport (GIG)",
+        "code": "GIG",
+        "distanceKm": 40,
+        "travelTime": "50 min by taxi/BRT"
+      },
+      "nearestRailways": [
+        {
+          "name": "Cosme Velho Station (Corcovado Rack Railway)",
+          "distanceKm": 1,
+          "travelTime": "2 min walk",
+          "lines": [
+            "Trem do Corcovado"
+          ]
+        },
+        {
+          "name": "Botafogo Metro Station",
+          "distanceKm": 3,
+          "travelTime": "10 min by taxi",
+          "lines": [
+            "Metro Line 1"
+          ]
+        }
+      ],
+      "byAir": "Fly into Galeao (GIG) or Santos Dumont (SDU) for domestic. From Galeao: BRT to Jardim Oceânico then metro, or taxi (50 min, R$80-120).",
+      "byTrain": "Take Metro Line 1 to Largo do Machado, then taxi to Cosme Velho for the rack railway. The Corcovado Rack Railway climbs to Christ the Redeemer in 20 min.",
+      "byRoad": "Drive to Cosme Velho, Rua Cosme Velho 513. Limited parking — taxi from Laranjeiras or Botafogo is easier. You cannot drive to the summit.",
+      "localTransport": [
+        "Corcovado Rack Railway (20 min up)",
+        "Minivan from Paineiras (alternative)",
+        "Metro plus taxi"
+      ],
+      "travelTimeFromCapital": "In Rio de Janeiro — 30 min from city center"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$25-50",
+        "options": [
+          "Mango Tree Hostel Ipanema",
+          "El Misti Hostel",
+          "Budget pousadas in Santa Teresa"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rio+de+Janeiro+budget+hostel"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$80-160",
+        "options": [
+          "Ipanema Inn",
+          "Hotel Arpoador",
+          "Santa Teresa Hotel Rio MGallery"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rio+de+Janeiro+hotel+Ipanema"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$400+",
+        "options": [
+          "Belmond Copacabana Palace",
+          "Hotel Fasano Rio",
+          "Emiliano Rio"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Rio+de+Janeiro+luxury+hotel"
+      }
+    ],
+    "food": [
+      {
+        "name": "Churrasco (Brazilian BBQ)",
+        "description": "Rodizio-style all-you-can-eat grilled meats served tableside on skewers",
+        "avgCost": "$25-45",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Acai Bowl",
+        "description": "Thick Amazon berry smoothie bowl topped with granola and banana — a Rio staple",
+        "avgCost": "$5-10",
+        "type": "Street food"
+      },
+      {
+        "name": "Coxinha",
+        "description": "Teardrop-shaped deep-fried dough filled with shredded chicken — street food perfection",
+        "avgCost": "$1-3",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "BRL/USD",
+      "budget": {
+        "perDay": "$35-60",
+        "notes": "Hostel, street food, metro/bus"
+      },
+      "midRange": {
+        "perDay": "$100-180",
+        "notes": "Hotel, restaurant meals, Uber"
+      },
+      "luxury": {
+        "perDay": "$400+",
+        "notes": "Palace hotel, fine dining, private tours"
+      },
+      "entryFee": "R$119 (~$24) adults for Christ plus rack railway",
+      "totalTripEstimate": "$300-1,200 for a 5-day Rio trip"
+    },
+    "contact": {
+      "touristOffice": "Rio Tourism Riotur",
+      "phone": "+55-21-2271-7000",
+      "website": "https://www.visitrio.com.br/",
+      "email": null,
+      "emergencyNumber": "190 (Police) / 192 (Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-br-1",
+      "seed-br-2"
+    ],
+    "routeSpots": [
+      {
+        "name": "Sugarloaf Mountain",
+        "description": "Iconic granite peak with cable car and panoramic views of Guanabara Bay",
+        "distanceKm": 5,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://metrorio.com.br/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Rio+de+Janeiro+hotel"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-br-4",
+    "name": "Chapada Diamantina",
+    "country": "Brazil",
+    "city": "Lençóis",
+    "category": "Adventure",
+    "description": "A spectacular national park in the Bahia highlands featuring sandstone table mountains (chapadas), crystal-clear natural swimming holes, underground caves with luminescent creatures, and some of Brazil's finest waterfall trekking — including the 86-metre Fumaça Falls, one of the country's highest. The Poço Encantado (Enchanted Well) cave pool glows an impossible shade of electric blue when sunlight enters at the right angle between April and September. The town of Lençóis, built during the 19th-century diamond rush, is a charming base with excellent local guides.",
+    "lat": -12.5611,
+    "lng": -41.3972,
+    "images": [],
+    "bestTimeToVisit": "April–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ke-1",
+    "name": "Masai Mara National Reserve",
+    "country": "Kenya",
+    "city": "Narok",
+    "category": "Wildlife",
+    "description": "The northern extension of the Serengeti ecosystem and arguably Africa's greatest wildlife reserve, the Masai Mara hosts the annual Great Migration — one of the natural world's most dramatic spectacles — when 1.5 million wildebeest, 200,000 zebra, and 350,000 Thomson's gazelle cross the crocodile-infested Mara River between July and October. Year-round game viewing is outstanding, with exceptional lion and cheetah densities and frequent leopard sightings in the riverine forest. Hot-air balloon safaris at dawn offer a silent, bird's-eye perspective over the golden savanna.",
+    "lat": -1.5095,
+    "lng": 35.1437,
+    "images": [],
+    "bestTimeToVisit": "July–October (migration), January–February (calving)",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Jomo Kenyatta International (NBO)",
+        "code": "NBO",
+        "distanceKm": 240,
+        "travelTime": "5h by road from Nairobi"
+      },
+      "nearestRailways": [
+        {
+          "name": "Narok Town (nearest town)",
+          "distanceKm": 75,
+          "travelTime": "2h by safari vehicle",
+          "lines": [
+            "No rail — road access only"
+          ]
+        }
+      ],
+      "byAir": "Fly into Nairobi (NBO) then charter a light aircraft to Masai Mara airstrips (Ol Kiombo, Kichwa Tembo) — approx 45 min. Several scheduled flights depart Wilson Airport daily.",
+      "byTrain": "Take the SGR from Nairobi to Naivasha (1h45m), then continue by road 3h to the Mara. Alternatively, bus to Narok (3h) then private safari transfer.",
+      "byRoad": "Drive from Nairobi via Narok Road (B3): 5-6h. The last section on unpaved roads requires a 4WD vehicle. Most tour operators provide transport.",
+      "localTransport": [
+        "4WD game drive vehicles included in lodges",
+        "Bush walks with ranger",
+        "Hot air balloon at sunrise"
+      ],
+      "travelTimeFromCapital": "5-6h by road or 45 min by light aircraft from Nairobi"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$50-100",
+        "options": [
+          "Mara Crossings Camp",
+          "Narok budget guesthouses",
+          "Community campsites"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Masai+Mara+budget+camp"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$200-450",
+        "options": [
+          "Fig Tree Camp",
+          "Basecamp Masai Mara",
+          "Mara Intrepids Camp"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Masai+Mara+tented+camp"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$800+",
+        "options": [
+          "Angama Mara (cliff-top views)",
+          "andBeyond Bateleur Camp",
+          "Mahali Mzuri by Virgin"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Masai+Mara+luxury+lodge"
+      }
+    ],
+    "food": [
+      {
+        "name": "Nyama Choma",
+        "description": "Roasted goat or beef — Kenya's national dish, eaten with ugali and kachumbari salsa",
+        "avgCost": "$8-20",
+        "type": "Local dish"
+      },
+      {
+        "name": "Safari Camp Buffet",
+        "description": "Most lodges offer full board — hearty breakfast before dawn drives, bush lunches, 3-course dinners",
+        "avgCost": "Included in lodge rate",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Ugali with Sukuma Wiki",
+        "description": "Stiff maize flour porridge with sauteed collard greens — cheap, filling, everywhere",
+        "avgCost": "$1-3",
+        "type": "Local dish"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "KES/USD",
+      "budget": {
+        "perDay": "$80-130",
+        "notes": "Budget camp, shared game drives"
+      },
+      "midRange": {
+        "perDay": "$300-500",
+        "notes": "Full-board tented camp, 2 game drives per day"
+      },
+      "luxury": {
+        "perDay": "$800+",
+        "notes": "All-inclusive luxury lodge, private drives, balloon safari"
+      },
+      "entryFee": "$200 park fee per day (foreigners) plus accommodation",
+      "totalTripEstimate": "$600-3,000 for a 4-day Mara safari"
+    },
+    "contact": {
+      "touristOffice": "Kenya Wildlife Service",
+      "phone": "+254-20-600-0800",
+      "website": "https://www.kws.go.ke/",
+      "email": null,
+      "emergencyNumber": "999 or 112 (Emergency)"
+    },
+    "nearbySpotIds": [
+      "seed-ke-2",
+      "seed-ke-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Amboseli National Park",
+        "description": "Elephant herds with Mt Kilimanjaro backdrop — 5h from Masai Mara",
+        "distanceKm": 200,
+        "id": "seed-ke-2"
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.krc.co.ke/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Masai+Mara+lodge"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-ke-2",
+    "name": "Amboseli National Park",
+    "country": "Kenya",
+    "city": "Amboseli",
+    "category": "Wildlife",
+    "description": "Amboseli offers one of Africa's most iconic wildlife compositions: large free-ranging elephant herds photographed against the snow-capped backdrop of Mount Kilimanjaro across the Tanzanian border. The park is home to some of the longest-studied elephant families on earth, meaning many individuals can be identified by name by experienced guides. Flamingos gather on the seasonal lake in the centre of the park, and lion, buffalo, cheetah, and over 400 bird species make this a compact but extraordinarily productive safari destination.",
+    "lat": -2.6527,
+    "lng": 37.2606,
+    "images": [],
+    "bestTimeToVisit": "June–October, January–February",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ke-3",
+    "name": "Mount Kenya",
+    "country": "Kenya",
+    "city": "Nanyuki",
+    "category": "Adventure",
+    "description": "Africa's second-highest peak at 5,199 metres, Mount Kenya is a UNESCO Biosphere Reserve and a technically challenging trekking and mountaineering destination with multiple routes of varying difficulty. The Sirimon-Naro Moru traverse takes four to six days through moorland zones of giant heather and lobelia, alpine bogs, and glaciated terrain to Lenana Point — the highest non-technical summit at 4,985 metres. The mountain straddles the equator and its glaciers, though retreating rapidly, create one of the most surreal equatorial landscapes imaginable.",
+    "lat": -0.1521,
+    "lng": 37.3084,
+    "images": [],
+    "bestTimeToVisit": "January–March, July–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ke-4",
+    "name": "Lamu Old Town",
+    "country": "Kenya",
+    "city": "Lamu",
+    "category": "Cultural",
+    "description": "Lamu Old Town on the Kenyan coast is the oldest continuously inhabited Swahili settlement in East Africa and a UNESCO World Heritage site, its coral-stone architecture and labyrinthine lanes unchanged in essence for seven centuries. The town has no cars — donkeys are the main transport — and the narrow alleys open into carved-door mansions, mosques, and a waterfront where traditional dhow sailing boats have traded across the Indian Ocean for a thousand years. The annual Lamu Cultural Festival celebrates Swahili music, poetry, and dhow racing.",
+    "lat": -2.2694,
+    "lng": 40.9027,
+    "images": [],
+    "bestTimeToVisit": "July–August, November–March",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-au-1",
+    "name": "Great Barrier Reef",
+    "country": "Australia",
+    "city": "Cairns",
+    "category": "Nature",
+    "description": "The world's largest coral reef system, stretching 2,300 kilometres along the Queensland coast and comprising over 2,900 individual reefs and 900 islands — the only living structure visible from space. It supports an extraordinary 1,500 fish species, 4,000 mollusc species, 240 bird species, and 6 of the world's 7 marine turtle species. Despite significant bleaching events driven by warming oceans, the Outer Reef sections accessible by liveaboard dive boats from Cairns and Port Douglas remain among the most spectacular diving and snorkelling experiences on earth.",
+    "lat": -18.2871,
+    "lng": 147.6992,
+    "images": [],
+    "bestTimeToVisit": "June–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Cairns Airport (CNS)",
+        "code": "CNS",
+        "distanceKm": 15,
+        "travelTime": "20 min to reef tour departure"
+      },
+      "nearestRailways": [
+        {
+          "name": "Cairns Central Station",
+          "distanceKm": 1,
+          "travelTime": "5 min walk",
+          "lines": [
+            "Sunlander to Brisbane",
+            "Inlander to Longreach"
+          ]
+        }
+      ],
+      "byAir": "Fly to Cairns (CNS). Reef tour boats depart daily from Cairns Reef Fleet Terminal (15 min from airport). Most tours include hotel pickup.",
+      "byTrain": "The Sunlander and Spirit of Queensland run from Brisbane to Cairns (25-33 hours). Cairns station is 1 km from the reef terminal.",
+      "byRoad": "Drive to Cairns from Townsville (4.5h) or Port Douglas (1h). Park at the Reef Fleet Terminal and join a day tour.",
+      "localTransport": [
+        "Reef tour boats (day trips)",
+        "Liveaboard dive vessels",
+        "Helicopter flightseeing"
+      ],
+      "travelTimeFromCapital": "3h flight from Sydney or Melbourne"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$25-60",
+        "options": [
+          "Gilligan's Backpacker Hotel",
+          "Global Village Travellers Lodge",
+          "Nomads Cairns"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Cairns+budget+hostel"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$100-200",
+        "options": [
+          "Pullman Cairns International",
+          "Rydges Esplanade",
+          "Crystalbrook Riley"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Cairns+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$350+",
+        "options": [
+          "Silky Oaks Lodge Daintree",
+          "Qualia Hamilton Island",
+          "Lizard Island Resort"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Great+Barrier+Reef+luxury+resort"
+      }
+    ],
+    "food": [
+      {
+        "name": "Barramundi Fish and Chips",
+        "description": "Queensland's iconic fish, battered and fried — a classic coastal meal",
+        "avgCost": "$12-20",
+        "type": "Local dish"
+      },
+      {
+        "name": "Mud Crab",
+        "description": "Queensland mud crabs — best at Ochre Restaurant or the Night Markets",
+        "avgCost": "$30-50",
+        "type": "Restaurant"
+      },
+      {
+        "name": "Cairns Night Markets",
+        "description": "80+ stalls with global street food in the heart of Cairns",
+        "avgCost": "$8-15",
+        "type": "Street food"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "AUD/USD",
+      "budget": {
+        "perDay": "$80-120 AUD",
+        "notes": "Hostel, backpacker meals, day reef tour"
+      },
+      "midRange": {
+        "perDay": "$200-350 AUD",
+        "notes": "Hotel, reef tours, restaurants"
+      },
+      "luxury": {
+        "perDay": "$600+ AUD",
+        "notes": "Island resort, private dive charter, helicopter"
+      },
+      "entryFee": "Day tour $200-280 AUD including snorkelling/diving",
+      "totalTripEstimate": "$500-1,500 AUD for a 4-day Cairns reef trip"
+    },
+    "contact": {
+      "touristOffice": "Reef and Rainforest Centre, Cairns",
+      "phone": "+61-7-4051-7594",
+      "website": "https://www.gbrmpa.gov.au/",
+      "email": null,
+      "emergencyNumber": "000 (Emergency)"
+    },
+    "nearbySpotIds": [
+      "seed-au-2",
+      "seed-au-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Daintree Rainforest",
+        "description": "World's oldest tropical rainforest, north of Cairns",
+        "distanceKm": 110,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.queenslandrail.com.au/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Cairns+Great+Barrier+Reef"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-au-2",
+    "name": "Uluru (Ayers Rock)",
+    "country": "Australia",
+    "city": "Yulara",
+    "category": "Cultural",
+    "description": "A monumental sandstone inselberg rising 348 metres above the flat red plain of Australia's Red Centre, sacred to the Anangu people who have inhabited this landscape for at least 30,000 years. Uluru's colour shifts with the light from terracotta to deep burgundy to glowing orange at sunrise and sunset — colours that have made it one of the world's most recognised natural landmarks. The Cultural Centre and guided tours with Anangu rangers provide deep insight into the Tjukurpa (Dreaming) stories that make this a living spiritual landscape, not merely a rock formation.",
+    "lat": -25.3444,
+    "lng": 131.0369,
+    "images": [],
+    "bestTimeToVisit": "April–September",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-au-3",
+    "name": "Sydney Opera House",
+    "country": "Australia",
+    "city": "Sydney",
+    "category": "City",
+    "description": "Jørn Utzon's expressionist masterpiece of interlocking concrete shells overlooking Sydney Harbour is not only Australia's most iconic building but one of the 20th century's greatest works of architecture, completed in 1973 after 14 turbulent years of construction. The Opera House hosts over 1,800 performances annually across five theatres, and its sails are best appreciated from a ferry crossing the harbour or from the bridge above. The venue's Concert Hall, with its extraordinary acoustic adjustable ceiling, is one of the finest in the world.",
+    "lat": -33.8568,
+    "lng": 151.2153,
+    "images": [],
+    "bestTimeToVisit": "September–November, March–May",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-au-4",
+    "name": "The Twelve Apostles",
+    "country": "Australia",
+    "city": "Port Campbell",
+    "category": "Nature",
+    "description": "A collection of limestone stacks — now eight rather than twelve, following ongoing erosion — rising up to 45 metres from the Southern Ocean along Victoria's dramatic Great Ocean Road, carved over 10–20 million years by wave erosion. The viewing platforms at Port Campbell National Park provide close-up perspectives of the rock formations, and a helicopter flight overhead reveals the full sweep of the coastline's golden cliffs and the power of the Southern Ocean battering the base. The Great Ocean Road itself, winding 243 kilometres from Torquay, is one of the world's great coastal drives.",
+    "lat": -38.6623,
+    "lng": 143.1052,
+    "images": [],
+    "bestTimeToVisit": "October–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ma-1",
+    "name": "Marrakech Medina & Jemaa el-Fna",
+    "country": "Morocco",
+    "city": "Marrakech",
+    "category": "Cultural",
+    "description": "The ancient walled medina of Marrakech, a UNESCO World Heritage site, is a sensory overload of narrow souks selling spices, leather, carpets, and metalwork surrounding the central Jemaa el-Fna square — one of Africa's great public spaces. By day the square hosts snake charmers, fortune tellers, and orange juice vendors; after dark it transforms into a vast open-air theatre of storytellers, musicians, and dozens of food stalls cooking everything from sheep's head to harira soup. The nearby Bahia Palace, Saadian Tombs, and the Majorelle Garden provide refined counterpoints to the bustling chaos.",
+    "lat": 31.6295,
+    "lng": -7.9811,
+    "images": [],
+    "bestTimeToVisit": "March–May, September–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Marrakesh Menara Airport (RAK)",
+        "code": "RAK",
+        "distanceKm": 6,
+        "travelTime": "15 min by taxi"
+      },
+      "nearestRailways": [
+        {
+          "name": "Marrakesh Train Station",
+          "distanceKm": 3,
+          "travelTime": "10 min by taxi",
+          "lines": [
+            "ONCF to Casablanca",
+            "ONCF to Rabat"
+          ]
+        }
+      ],
+      "byAir": "Fly directly to Marrakesh (RAK) from European cities. Taxi from airport to medina: 60-100 MAD ($6-10). No bus service directly to the medina.",
+      "byTrain": "ONCF trains connect Marrakesh to Casablanca (3h) and Rabat (4h30). Taxis from the station to Jemaa el-Fna take 10 minutes.",
+      "byRoad": "From Casablanca by car: 3h on A7. Driving into the medina is restricted — park outside and walk or take a horse-drawn calèche.",
+      "localTransport": [
+        "Petit taxi (small red taxi)",
+        "Caleche horse-drawn carriage",
+        "Walking",
+        "Donkey carts in medina souks"
+      ],
+      "travelTimeFromCapital": "3h by train from Casablanca"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$15-35",
+        "options": [
+          "Budget riads near Bab Doukkala",
+          "Hostels in Medina"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Marrakech+Medina+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$60-150",
+        "options": [
+          "Riad Yasmine",
+          "Riad Farnatchi",
+          "Les Jardins de la Koutoubia"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Marrakech+riad+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$400+",
+        "options": [
+          "La Mamounia (legendary palatial hotel)",
+          "Royal Mansour Marrakech",
+          "Amanjena"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Marrakech+luxury+riad"
+      }
+    ],
+    "food": [
+      {
+        "name": "Tagine",
+        "description": "Slow-cooked Moroccan stew in a conical clay pot — lamb, chicken, or vegetable varieties",
+        "avgCost": "$5-15",
+        "type": "Local dish"
+      },
+      {
+        "name": "Djemaa el-Fna food stalls",
+        "description": "The legendary night market with dozens of stalls: harira soup, merguez, snails, fresh orange juice",
+        "avgCost": "$3-10",
+        "type": "Street food"
+      },
+      {
+        "name": "Moroccan Mint Tea",
+        "description": "Sweet gunpowder green tea poured dramatically from height — a cultural ritual",
+        "avgCost": "$1-3",
+        "type": "Local dish"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "MAD/USD",
+      "budget": {
+        "perDay": "$25-45",
+        "notes": "Budget riad, street food, walking"
+      },
+      "midRange": {
+        "perDay": "$80-150",
+        "notes": "Boutique riad, restaurant meals, guide"
+      },
+      "luxury": {
+        "perDay": "$400+",
+        "notes": "La Mamounia, private tour, rooftop dining"
+      },
+      "entryFee": "Free medina access; Saadian Tombs 70 MAD",
+      "totalTripEstimate": "$200-800 for a 4-day Marrakech trip"
+    },
+    "contact": {
+      "touristOffice": "Office National Marocain du Tourisme",
+      "phone": "+212-524-43-6131",
+      "website": "https://www.tourism.gov.ma/",
+      "email": null,
+      "emergencyNumber": "190 (Police) / 150 (Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-ma-2",
+      "seed-ma-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Majorelle Garden",
+        "description": "Vivid cobalt-blue botanical garden designed by French painter Jacques Majorelle",
+        "distanceKm": 2,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.oncf.ma/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Marrakech+Medina+riad"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-ma-2",
+    "name": "Sahara Desert, Merzouga",
+    "country": "Morocco",
+    "city": "Merzouga",
+    "category": "Adventure",
+    "description": "The Erg Chebbi dunes near Merzouga are Morocco's most spectacular section of Sahara, with star-shaped orange dunes rising up to 150 metres — among the highest in the Sahara. Camel trekking to a Berber camp in the dunes to sleep under an absolutely overwhelming canopy of stars is one of the classic North African experiences; the silence and scale of the desert at night is profoundly moving. The dunes are at their most beautiful at sunrise and sunset when raking light creates sharp shadow lines across the rippled sand.",
+    "lat": 31.08,
+    "lng": -4.013,
+    "images": [],
+    "bestTimeToVisit": "October–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ma-3",
+    "name": "Chefchaouen",
+    "country": "Morocco",
+    "city": "Chefchaouen",
+    "category": "Cultural",
+    "description": "The 'Blue Pearl' of Morocco is a mountain town in the Rif Mountains where virtually every wall, stairway, and flowerpot is painted in shades of powder blue and indigo — a tradition begun in the 1930s when Jewish refugees settled here and painted the town blue to symbolise the sky and heaven. The medina's photogenic alleys are small enough to be genuinely uncrowded compared to Marrakech, and the town produces excellent fresh goat's cheese and cannabis resin that are local specialities. A hike to the Spanish Mosque ruins above town at sunset reveals the full beauty of the blue cityscape against the surrounding green hills.",
+    "lat": 35.1688,
+    "lng": -5.2636,
+    "images": [],
+    "bestTimeToVisit": "March–May, September–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-ma-4",
+    "name": "Fès el-Bali Tanneries",
+    "country": "Morocco",
+    "city": "Fez",
+    "category": "Cultural",
+    "description": "Fès el-Bali is the world's largest living medieval Islamic city and the best-preserved in the Arab world, its 9,000 narrow lanes largely unchanged since the 9th century. The Chouara Tannery — operating since the 11th century — is the most photographed sight: a grid of stone vessels filled with dye and lime where workers still cure hides using traditional methods, viewed from the surrounding leather shop balconies. The city's Al-Qarawiyyin University, founded in 859 AD, is considered the world's oldest continuously operating university.",
+    "lat": 34.0633,
+    "lng": -4.9733,
+    "images": [],
+    "bestTimeToVisit": "March–May, September–November",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-gr-1",
+    "name": "Acropolis of Athens",
+    "country": "Greece",
+    "city": "Athens",
+    "category": "Historical",
+    "description": "The supreme monument of classical Greek civilisation, a rocky citadel rising 150 metres above Athens and crowned by the Parthenon — a Doric temple dedicated to the goddess Athena, built between 447 and 438 BC with mathematical precision that includes subtle upward curves in the platform to counteract optical illusion. The site also includes the Erechtheion with its Porch of the Caryatids, the Temple of Athena Nike, and the Propylaea gateway. The Acropolis Museum at the base of the hill houses original friezes and sculptures in a superb modern building.",
+    "lat": 37.9715,
+    "lng": 23.7267,
+    "images": [],
+    "bestTimeToVisit": "April–May, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-gr-2",
+    "name": "Santorini Caldera",
+    "country": "Greece",
+    "city": "Fira",
+    "category": "Nature",
+    "description": "The caldera of Santorini — one of the world's most dramatic volcanic landscapes — was formed by a catastrophic eruption around 1600 BC that may have contributed to the fall of the Minoan civilisation and inspired the Atlantis myth. The cliffs of Thira island rise 300 metres straight from the submerged caldera, topped by the iconic white-cube Cycladic architecture of Oia and Fira clinging to the rim. Oia's sunset over the caldera, watched from the castle ruins, is one of the most celebrated sunsets in the world.",
+    "lat": 36.4618,
+    "lng": 25.3753,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Santorini Airport (JTR)",
+        "code": "JTR",
+        "distanceKm": 6,
+        "travelTime": "15 min by taxi"
+      },
+      "nearestRailways": [],
+      "byAir": "Fly directly to Santorini (JTR) from Athens (45 min) or international charters. Taxi from airport to Fira: 20 euros. To Oia: 35 euros.",
+      "byTrain": "No railway on Santorini. Ferry from Athens Piraeus (8h) or fast ferry (5h). From Heraklion Crete: 2h by ferry.",
+      "byRoad": "Rent an ATV (25 euros/day), car, or scooter on the island. Local KTEL buses connect Fira to Oia and Perissa beach.",
+      "localTransport": [
+        "ATV/scooter rental",
+        "Local KTEL buses",
+        "Taxi",
+        "Water taxi between beaches (summer)"
+      ],
+      "travelTimeFromCapital": "45 min flight from Athens"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$60-100",
+        "options": [
+          "Hostel Santorini Fira",
+          "Studios in Perissa",
+          "Rooms in Kamari"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Santorini+budget"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$180-350",
+        "options": [
+          "Chelidonia Villas",
+          "Santorini Princess Spa Hotel",
+          "Hotel Galini"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Santorini+caldera+view+hotel"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$800+",
+        "options": [
+          "Canaves Oia Suites",
+          "Andronis Luxury Suites",
+          "Grace Santorini"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Oia+Santorini+luxury+cave+suite"
+      }
+    ],
+    "food": [
+      {
+        "name": "Santorinian Tomato Fritters",
+        "description": "Unique cherry tomatoes from volcanic soil fried into crispy fritters — a local specialty",
+        "avgCost": "$6-10",
+        "type": "Local dish"
+      },
+      {
+        "name": "Fava Dip",
+        "description": "Smooth yellow split pea puree — the island's signature dish served with capers and onion",
+        "avgCost": "$7-12",
+        "type": "Local dish"
+      },
+      {
+        "name": "Grilled Octopus at Ammoudi Bay",
+        "description": "Sun-dried then grilled octopus at the waterfront tavernas below Oia",
+        "avgCost": "$18-28",
+        "type": "Restaurant"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "EUR/USD",
+      "budget": {
+        "perDay": "$80-130",
+        "notes": "Studio/hostel, supermarket meals, buses"
+      },
+      "midRange": {
+        "perDay": "$200-350",
+        "notes": "Caldera hotel, taverna dinners, ATV rental"
+      },
+      "luxury": {
+        "perDay": "$800+",
+        "notes": "Cave suite with pool, private tours, fine dining"
+      },
+      "entryFee": "Free island access",
+      "totalTripEstimate": "$600-3,000 for a 5-day Santorini trip"
+    },
+    "contact": {
+      "touristOffice": "Santorini Tourism Bureau",
+      "phone": "+30-22860-23231",
+      "website": "https://www.santorini.gr/",
+      "email": null,
+      "emergencyNumber": "100 (Police) / 166 (Ambulance)"
+    },
+    "nearbySpotIds": [
+      "seed-gr-1",
+      "seed-gr-3"
+    ],
+    "routeSpots": [
+      {
+        "name": "Oia Village",
+        "description": "The world's most photographed sunset with white-washed buildings on the caldera rim",
+        "distanceKm": 12,
+        "id": null
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.ferries.gr/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Santorini+caldera+view"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-gr-3",
+    "name": "Meteora Monasteries",
+    "country": "Greece",
+    "city": "Kalambaka",
+    "category": "Cultural",
+    "description": "Six Eastern Orthodox monasteries perched atop extraordinary natural sandstone pillars that erupt from the Thessaly plain, originally reached only by retractable ladders and rope nets that the monks used to haul up supplies — a system that lasted until the 1920s when stairs were cut into the rock. The monasteries date from the 14th to 16th centuries and the entire complex is a UNESCO World Heritage site. Sunrise over the pillars when morning mist fills the valley between them is a transcendent sight; some monasteries allow visits in specific dress code.",
+    "lat": 39.7217,
+    "lng": 21.6307,
+    "images": [],
+    "bestTimeToVisit": "April–May, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-gr-4",
+    "name": "Delphi",
+    "country": "Greece",
+    "city": "Delphi",
+    "category": "Historical",
+    "description": "Considered the centre of the world by ancient Greeks, Delphi was the site of the Oracle of Apollo — the most important prophetic institution of the ancient world — perched on the slopes of Mount Parnassus above a vast gorge of silver-green olive trees. The site preserves the Temple of Apollo, the Tholos, the Castalian Spring, the ancient theatre, and the stadium that hosted the Pythian Games (predecessor to the Olympics). The Delphi Archaeological Museum next door houses the finest collection of ancient Greek sculpture outside of Athens.",
+    "lat": 38.4824,
+    "lng": 22.501,
+    "images": [],
+    "bestTimeToVisit": "April–June, September–October",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-nz-1",
+    "name": "Milford Sound",
+    "country": "New Zealand",
+    "city": "Fiordland",
+    "category": "Nature",
+    "description": "Carved by glaciers and described by Rudyard Kipling as the eighth wonder of the world, Milford Sound is a 15-kilometre fiord in Fiordland National Park where sheer rock walls rise 1,200 metres above the dark water, draped in vegetation and threaded with waterfalls that cascade directly into the sea. Mitre Peak, rising 1,692 metres from the waterline, is New Zealand's most photographed mountain. Kayaking at dawn before the tour boats arrive and the resident pod of bottlenose dolphins surfing the bow wave are quintessential Milford experiences.",
+    "lat": -44.6413,
+    "lng": 167.8974,
+    "images": [],
+    "bestTimeToVisit": "October–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-nz-2",
+    "name": "Tongariro Alpine Crossing",
+    "country": "New Zealand",
+    "city": "Tongariro",
+    "category": "Adventure",
+    "description": "Consistently rated one of the world's best one-day hikes, the 19.4-kilometre Tongariro Alpine Crossing traverses an active volcanic landscape of emerald and blue crater lakes, lava flows, steam vents, and the dramatic Red Crater — all filmed as Mount Doom in Peter Jackson's Lord of the Rings trilogy. The hike crosses three volcanic peaks including Mount Ngauruhoe (the perfect cone that became Doom) and ends with a descent through beech forest. The Emerald Lakes, coloured by minerals leached from the volcanic rock, are the day's most extraordinary sight.",
+    "lat": -39.1549,
+    "lng": 175.6427,
+    "images": [],
+    "bestTimeToVisit": "November–April",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-nz-3",
+    "name": "Abel Tasman National Park",
+    "country": "New Zealand",
+    "city": "Nelson",
+    "category": "Beach",
+    "description": "New Zealand's smallest national park is also its most visited, a golden-sanded coastal paradise in the top of the South Island where the Abel Tasman Coast Track — one of the Great Walks — threads 60 kilometres of granite headlands, turquoise bays, and native bush above beaches that rival the tropics. Sea kayaking between beaches, spotting fur seals on rocky outcrops, and spotting little penguins at dusk are the park's highlights. The Split Apple Rock, a perfectly bisected granite boulder sitting in the bay, is one of the park's most photogenic oddities.",
+    "lat": -40.9152,
+    "lng": 172.9958,
+    "images": [],
+    "bestTimeToVisit": "December–March",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  },
+  {
+    "id": "seed-nz-4",
+    "name": "Queenstown & Remarkables",
+    "country": "New Zealand",
+    "city": "Queenstown",
+    "category": "Adventure",
+    "description": "Self-styled adventure capital of the world, Queenstown sits at the southern end of Lake Wakatipu with the jagged Remarkables Range rising sharply on the opposite shore — a setting so theatrical it seems designed by a film production company. Bungy jumping from the Kawarau Bridge (the world's first commercial bungy site), skydiving above the lake, and jet-boating through Shotover Canyon are the headline activities. In winter the Remarkables and nearby Coronet Peak offer excellent skiing, while the Otago wine region's pinot noir makes Queenstown a surprisingly sophisticated culinary destination.",
+    "lat": -45.0312,
+    "lng": 168.6626,
+    "images": [],
+    "bestTimeToVisit": "December–March (summer), June–August (skiing)",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": {
+        "name": "Queenstown Airport (ZQN)",
+        "code": "ZQN",
+        "distanceKm": 8,
+        "travelTime": "15 min by taxi"
+      },
+      "nearestRailways": [],
+      "byAir": "Fly directly to Queenstown (ZQN) from Auckland (1h50m), Sydney (3h), or Melbourne (3h). Taxi from airport to town center: approx NZ$30.",
+      "byTrain": "No passenger rail to Queenstown. The closest terminal is Dunedin (3h drive). Use Intercity bus from Dunedin or Christchurch.",
+      "byRoad": "From Christchurch: 4.5h on SH1 and SH8. From Dunedin: 3h on SH6. From Wanaka: 1h. Scenic mountain drives — check for snow chains in winter.",
+      "localTransport": [
+        "Free Orbus bus (town center)",
+        "Taxi and Uber",
+        "Rental car/campervan",
+        "Gondola to Skyline viewpoint"
+      ],
+      "travelTimeFromCapital": "1h 30min flight from Wellington or 1h 50min from Auckland"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "pricePerNight": "$35-70 NZD",
+        "options": [
+          "YHA Queenstown Central",
+          "Base Backpackers",
+          "Nomads Queenstown"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Queenstown+New+Zealand+hostel"
+      },
+      {
+        "type": "Mid-range",
+        "pricePerNight": "$160-280 NZD",
+        "options": [
+          "Crowne Plaza Queenstown",
+          "Copthorne Hotel Queenstown",
+          "Mercure Queenstown Resort"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Queenstown+NZ+hotel+lake+view"
+      },
+      {
+        "type": "Luxury",
+        "pricePerNight": "$600+ NZD",
+        "options": [
+          "Eichardt's Private Hotel",
+          "Matakauri Lodge",
+          "The Spire Hotel"
+        ],
+        "bookingLink": "https://www.booking.com/searchresults.html?ss=Queenstown+luxury+lodge"
+      }
+    ],
+    "food": [
+      {
+        "name": "Fergburger",
+        "description": "World-famous Queenstown institution — massive gourmet burgers with queues around the block",
+        "avgCost": "$15-22 NZD",
+        "type": "Street food"
+      },
+      {
+        "name": "Whitebait Fritter",
+        "description": "New Zealand delicacy — tiny whitebait bound in egg batter, best in Central Otago",
+        "avgCost": "$20-35 NZD",
+        "type": "Local dish"
+      },
+      {
+        "name": "Cardrona Distillery Whisky Tasting",
+        "description": "Award-winning NZ single malt — tasting room 30 min from Queenstown",
+        "avgCost": "$15-25 NZD",
+        "type": "Local dish"
+      }
+    ],
+    "estimatedCost": {
+      "currency": "NZD/USD",
+      "budget": {
+        "perDay": "$80-120 NZD",
+        "notes": "Hostel, Fergburger, free lakefront activities"
+      },
+      "midRange": {
+        "perDay": "$200-320 NZD",
+        "notes": "Hotel, 1 adventure activity, restaurant dinner"
+      },
+      "luxury": {
+        "perDay": "$600+ NZD",
+        "notes": "Lodge, private helicopter, fine dining"
+      },
+      "entryFee": "Free town access; bungee NZ$275, skydive NZ$399",
+      "totalTripEstimate": "$600-2,000 NZD for a 4-day Queenstown trip"
+    },
+    "contact": {
+      "touristOffice": "Queenstown i-SITE Visitor Centre",
+      "phone": "+64-3-442-4100",
+      "website": "https://www.queenstownnz.co.nz/",
+      "email": null,
+      "emergencyNumber": "111 (Emergency)"
+    },
+    "nearbySpotIds": [
+      "seed-nz-1",
+      "seed-nz-2"
+    ],
+    "routeSpots": [
+      {
+        "name": "Milford Sound",
+        "description": "Fiordland's most famous fiord — 3h drive or scenic flight from Queenstown",
+        "distanceKm": 270,
+        "id": "seed-nz-1"
+      }
+    ],
+    "bookingLinks": {
+      "flights": "https://www.google.com/flights",
+      "trains": "https://www.intercity.co.nz/",
+      "hotels": "https://www.booking.com/searchresults.html?ss=Queenstown+New+Zealand"
+    },
+    "hasDetailedInfo": true
+  },
+  {
+    "id": "seed-nz-5",
+    "name": "Waitomo Glowworm Caves",
+    "country": "New Zealand",
+    "city": "Waitomo",
+    "category": "Nature",
+    "description": "An extraordinary system of limestone caves in the Waikato region whose ceilings are studded with thousands of Arachnocampa luminosa — a bioluminescent species of fungus gnat larva found only in New Zealand — creating a living Milky Way of blue-green light overhead. Boat trips through the underground Cathedral Cave in total darkness while looking up at the starry ceiling of glowworms is one of the most otherworldly natural spectacles in the Southern Hemisphere. Black-water rafting and abseiling into the cave system are available for more adventurous visitors.",
+    "lat": -38.2619,
+    "lng": 175.1038,
+    "images": [],
+    "bestTimeToVisit": "Year-round",
+    "addedBy": "Seed",
+    "isSeeded": true,
+    "createdAt": 1700000000000,
+    "hasDetailedInfo": false
+  }
+]
