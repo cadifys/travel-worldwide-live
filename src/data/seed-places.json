@@ -362,7 +362,49 @@
     "addedBy": "Seed",
     "isSeeded": true,
     "createdAt": 1700000000000,
-    "hasDetailedInfo": false
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": { "name": "Genoa Cristoforo Colombo Airport", "code": "GOA", "distanceKm": 85, "travelTime": "1h 30m by train" },
+      "nearestRailways": [
+        { "name": "La Spezia Centrale", "distanceKm": 12, "travelTime": "12 min Cinque Terre Express", "lines": ["Cinque Terre Express (La Spezia–Levanto)", "Frecciabianca from Rome (3.5h)"] },
+        { "name": "Riomaggiore Station", "distanceKm": 0, "travelTime": "Inside the village — first stop from La Spezia", "lines": ["Cinque Terre Express (every 30 min, €5 day pass covers all 5 villages)"] },
+        { "name": "Vernazza Station", "distanceKm": 0, "travelTime": "Inside village (3rd stop on the line)", "lines": ["Cinque Terre Express"] }
+      ],
+      "localTransport": ["Cinque Terre Express train (between all 5 villages, €5/day)", "Ferry boat (between coastal villages, Apr–Oct)", "Hiking trail network (Via dell'Amore + Sentiero Azzurro)", "Local bus (Corniglia hillside only)"],
+      "travelTimeFromCapital": "3.5h from Rome by Frecciabianca to La Spezia, then 12 min train to Riomaggiore",
+      "byAir": "Fly to Genoa (GOA) or Pisa (PSA). From Pisa Centrale: direct regional train to La Spezia (1h 15m, €10). From Genoa: train to La Spezia (1h, €12). At La Spezia Centrale buy a Cinque Terre Card (€5–€19) covering train + trails.",
+      "byTrain": "Rome Termini → La Spezia Centrale by Frecciabianca (3h 30m, €40). Milan Centrale → La Spezia (2h 30m, €25). Each of the 5 villages has its own railway station on the scenic Genova–La Spezia coastal line. Cinque Terre Express runs every 30 min connecting all villages.",
+      "byRoad": "Cars are NOT permitted inside the Cinque Terre villages. Drive to La Spezia (from Milan: A7/A12, 220km, 2.5h) and park at La Spezia station car park (€12/day). Take the Cinque Terre Express from La Spezia (12 min to Riomaggiore)."
+    },
+    "stay": [
+      { "type": "Budget", "name": "Guesthouses in Riomaggiore or Manarola", "description": "Smallest, quietest villages — most authentic feel", "priceRange": "€60–€100/night", "perDay": "€80", "bookingLink": "" },
+      { "type": "Mid-range", "name": "B&Bs with sea view in Vernazza", "description": "Most scenic village, central location", "priceRange": "€130–€220/night", "perDay": "€175", "bookingLink": "" },
+      { "type": "Luxury", "name": "Boutique hotels in Monterosso al Mare", "description": "Largest village with the best beach, most hotels", "priceRange": "€250–€500/night", "perDay": "€380", "bookingLink": "" }
+    ],
+    "food": [
+      { "name": "Trofie al pesto (pasta with Ligurian pesto)", "type": "Ligurian Signature — Cinque Terre's own basil", "avgCost": "€12–€20" },
+      { "name": "Focaccia di Recco (cheese-stuffed flatbread)", "type": "Ligurian Specialty", "avgCost": "€4–€8" },
+      { "name": "Acciughe (fresh anchovies marinated in lemon)", "type": "Local Seafood", "avgCost": "€8–€14" },
+      { "name": "Sciacchetrà (local sweet wine)", "type": "Cinque Terre DOC Wine", "avgCost": "€8–€15/glass" }
+    ],
+    "estimatedCost": {
+      "entryFee": "Cinque Terre Card: €7.50/day (trails only) · €19.50/day (train + trails)",
+      "budget": { "perDay": "€80–€120", "includes": "Guesthouse + Cinque Terre Card + pesto pasta" },
+      "midRange": { "perDay": "€200–€320", "includes": "Sea-view B&B + ferry + restaurant + wine" },
+      "luxury": { "perDay": "€500+", "includes": "Boutique hotel + private boat tour + fine dining" }
+    },
+    "contact": {
+      "touristOffice": "Cinque Terre National Park",
+      "phone": "+39-0187-762-600",
+      "website": "https://www.parconazionale5terre.it/",
+      "email": "",
+      "emergencyNumber": "112"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/region/it/cinque-terre.html",
+      "flights": "https://www.ita-airways.com/",
+      "trains": "https://www.trenitalia.com/"
+    }
   },
   {
     "id": "seed-it-3",

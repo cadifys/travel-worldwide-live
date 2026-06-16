@@ -1,0 +1,2045 @@
+[
+  {
+    "id": "seed-br-1",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Foz do Iguaçu International Airport",
+        "code": "IGU",
+        "distanceKm": 18,
+        "travelTime": "25 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Foz do Iguaçu Bus Terminal (no direct rail)",
+          "distanceKm": 17,
+          "travelTime": "20 minutes",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "Local bus lines",
+        "Taxis",
+        "Rental cars",
+        "Park shuttle buses"
+      ],
+      "travelTimeFromCapital": "2 hours by air from Brasília",
+      "byAir": "Direct flights from São Paulo (GRU/CGH), Rio de Janeiro (GIG/SDU), and Brasília (BSB) to IGU",
+      "byTrain": "No direct train service; nearest major rail hub is Curitiba (~600 km away)",
+      "byRoad": "BR-277 highway from Curitiba (~620 km, approx 7 hours drive)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Hostel Natura",
+        "description": "Simple hostel with dorms and private rooms near the park entrance",
+        "priceRange": "BRL 80–150 per night",
+        "perDay": "BRL 115",
+        "bookingLink": "https://www.booking.com/city/br/foz-do-iguacu.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Hotel Rafain Centro",
+        "description": "Comfortable hotel with pool and breakfast included, central location",
+        "priceRange": "BRL 300–550 per night",
+        "perDay": "BRL 425",
+        "bookingLink": "https://www.booking.com/hotel/br/rafain-centro.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Belmond Hotel das Cataratas",
+        "description": "Only hotel inside the national park, colonial-style with direct falls access",
+        "priceRange": "BRL 2,000–4,500 per night",
+        "perDay": "BRL 3,250",
+        "bookingLink": "https://www.belmond.com/hotels/south-america/brazil/iguassu-falls/belmond-hotel-das-cataratas/"
+      }
+    ],
+    "food": [
+      {
+        "name": "Churrasco (Brazilian BBQ)",
+        "type": "Local",
+        "avgCost": "BRL 60–120"
+      },
+      {
+        "name": "Pirarucu fish dishes",
+        "type": "Regional",
+        "avgCost": "BRL 50–90"
+      },
+      {
+        "name": "Açaí bowl",
+        "type": "Snack",
+        "avgCost": "BRL 15–30"
+      },
+      {
+        "name": "Empadas (savory pastries)",
+        "type": "Street food",
+        "avgCost": "BRL 8–15"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "BRL 120 per person (Brazilian side); USD 20 (Argentine side)",
+      "budget": {
+        "perDay": "BRL 250–400",
+        "includes": "Hostel, local meals, park entry, bus transport"
+      },
+      "midRange": {
+        "perDay": "BRL 600–1,000",
+        "includes": "Mid-range hotel, restaurant meals, guided tours"
+      },
+      "luxury": {
+        "perDay": "BRL 3,500–6,000",
+        "includes": "Belmond hotel, fine dining, private tours, helicopter ride"
+      }
+    },
+    "contact": {
+      "touristOffice": "Foz do Iguaçu Tourism Secretariat",
+      "phone": "+55 45 3521-4101",
+      "website": "https://www.pmfi.pr.gov.br",
+      "email": "turismo@pmfi.pr.gov.br",
+      "emergencyNumber": "192 (SAMU) / 190 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/br/foz-do-iguacu.html",
+      "flights": "https://www.kayak.com/flights/to/IGU",
+      "trains": "https://www.rome2rio.com/s/Curitiba/Foz-do-Iguacu"
+    }
+  },
+  {
+    "id": "seed-br-2",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Eduardo Gomes International Airport",
+        "code": "MAO",
+        "distanceKm": 14,
+        "travelTime": "20 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Manaus does not have passenger rail service",
+          "distanceKm": 0,
+          "travelTime": "N/A",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "Taxis",
+        "Rideshare apps",
+        "River boats",
+        "Tourist minibuses"
+      ],
+      "travelTimeFromCapital": "3.5 hours by air from Brasília",
+      "byAir": "Direct flights from São Paulo, Rio de Janeiro, Brasília, and Belém to MAO",
+      "byTrain": "No rail service to Manaus; city is accessible only by air or river",
+      "byRoad": "BR-174 connects Manaus to Boa Vista (~780 km north); roads to southern Brazil are largely unpaved jungle tracks"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Hostel Manaus",
+        "description": "Budget guesthouse near the historic centre with basic amenities",
+        "priceRange": "BRL 90–180 per night",
+        "perDay": "BRL 135",
+        "bookingLink": "https://www.booking.com/city/br/manaus.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Hotel Mercure Manaus",
+        "description": "Modern hotel with pool and restaurant in central Manaus",
+        "priceRange": "BRL 350–600 per night",
+        "perDay": "BRL 475",
+        "bookingLink": "https://www.booking.com/hotel/br/mercure-manaus.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Anavilhanas Jungle Lodge",
+        "description": "Eco-luxury lodge deep in the Amazon with guided wildlife tours included",
+        "priceRange": "BRL 2,500–5,000 per night",
+        "perDay": "BRL 3,750",
+        "bookingLink": "https://www.anavilhanaslodge.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Tacacá soup",
+        "type": "Regional",
+        "avgCost": "BRL 15–25"
+      },
+      {
+        "name": "Pirarucu ao molho (giant Amazonian fish)",
+        "type": "Local",
+        "avgCost": "BRL 60–100"
+      },
+      {
+        "name": "Maniçoba (pork and manioc stew)",
+        "type": "Traditional",
+        "avgCost": "BRL 40–70"
+      },
+      {
+        "name": "Cupuaçu juice",
+        "type": "Beverage",
+        "avgCost": "BRL 8–15"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free to enter Manaus; jungle tours BRL 200–600 per day",
+      "budget": {
+        "perDay": "BRL 300–500",
+        "includes": "Guesthouse, local meals, basic jungle day tour"
+      },
+      "midRange": {
+        "perDay": "BRL 700–1,200",
+        "includes": "Mid-range hotel, guided Amazon tour, restaurant meals"
+      },
+      "luxury": {
+        "perDay": "BRL 3,500–6,000",
+        "includes": "Jungle lodge, all-inclusive Amazon experiences, private guides"
+      }
+    },
+    "contact": {
+      "touristOffice": "Amazonastur (Amazonas Tourism Authority)",
+      "phone": "+55 92 3182-5990",
+      "website": "https://www.amazonastur.am.gov.br",
+      "email": "info@amazonastur.am.gov.br",
+      "emergencyNumber": "192 (SAMU) / 190 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/br/manaus.html",
+      "flights": "https://www.kayak.com/flights/to/MAO",
+      "trains": "https://www.rome2rio.com/s/Sao-Paulo/Manaus"
+    }
+  },
+  {
+    "id": "seed-br-4",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Horácio de Matos Airport (Lençóis)",
+        "code": "LEC",
+        "distanceKm": 2,
+        "travelTime": "5 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Feira de Santana railway station",
+          "distanceKm": 310,
+          "travelTime": "4 hours",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "Local buses",
+        "Taxis",
+        "4WD jeep tours",
+        "Rental cars"
+      ],
+      "travelTimeFromCapital": "1.5 hours by air from Salvador (SSA), then 5 hours by road from Salvador",
+      "byAir": "Flights from Salvador (SSA) to LEC (limited schedule); most visitors fly to SSA then drive",
+      "byTrain": "No direct train service to Lençóis",
+      "byRoad": "BR-242 from Salvador (~430 km, approx 5–6 hours); from Feira de Santana ~310 km"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Pousada dos Duendes",
+        "description": "Charming budget pousada with garden in Lençóis town centre",
+        "priceRange": "BRL 100–200 per night",
+        "perDay": "BRL 150",
+        "bookingLink": "https://www.booking.com/city/br/lencois.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Canto das Águas Hotel",
+        "description": "Riverside mid-range hotel with pool and park tour packages",
+        "priceRange": "BRL 280–500 per night",
+        "perDay": "BRL 390",
+        "bookingLink": "https://www.booking.com/hotel/br/pousada-canto-das-aguas.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Fazenda Villa Forte",
+        "description": "Boutique eco-lodge near the park with spa and guided hikes",
+        "priceRange": "BRL 900–1,800 per night",
+        "perDay": "BRL 1,350",
+        "bookingLink": "https://www.booking.com/city/br/lencois.html"
+      }
+    ],
+    "food": [
+      {
+        "name": "Frango ao molho de licuri",
+        "type": "Regional",
+        "avgCost": "BRL 35–60"
+      },
+      {
+        "name": "Baião de dois (rice and beans)",
+        "type": "Traditional",
+        "avgCost": "BRL 20–40"
+      },
+      {
+        "name": "Tapioca with local cheese",
+        "type": "Street food",
+        "avgCost": "BRL 8–15"
+      },
+      {
+        "name": "Cachaça artesanal",
+        "type": "Beverage",
+        "avgCost": "BRL 10–20"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "BRL 55 park entry per person",
+      "budget": {
+        "perDay": "BRL 200–350",
+        "includes": "Budget pousada, local meals, park entry, guided trail"
+      },
+      "midRange": {
+        "perDay": "BRL 500–900",
+        "includes": "Mid-range hotel, restaurant meals, guided jeep tours"
+      },
+      "luxury": {
+        "perDay": "BRL 1,500–3,000",
+        "includes": "Boutique lodge, private guide, all meals, spa"
+      }
+    },
+    "contact": {
+      "touristOffice": "Lençóis Tourist Information Centre",
+      "phone": "+55 75 3334-1297",
+      "website": "https://www.chapadadiamantina.com.br",
+      "email": "turismo@lencois.ba.gov.br",
+      "emergencyNumber": "192 (SAMU) / 190 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/br/lencois.html",
+      "flights": "https://www.kayak.com/flights/to/LEC",
+      "trains": "https://www.rome2rio.com/s/Salvador/Lencois"
+    }
+  },
+  {
+    "id": "seed-ke-2",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Amboseli Airport",
+        "code": "ASV",
+        "distanceKm": 5,
+        "travelTime": "10 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Nairobi Railway Station (SGR – Madaraka Express)",
+          "distanceKm": 230,
+          "travelTime": "3.5 hours by road",
+          "lines": [
+            "Madaraka Express (Nairobi–Mombasa)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Safari jeeps (4WD)",
+        "Park-operated vehicles",
+        "Taxis from Namanga"
+      ],
+      "travelTimeFromCapital": "4–5 hours by road from Nairobi; 45 minutes by charter flight",
+      "byAir": "Charter flights from Wilson Airport (WIL) Nairobi to ASV",
+      "byTrain": "No direct train; nearest SGR station is Nairobi then road transfer",
+      "byRoad": "A104 Nairobi–Namanga highway, then turn-off to park gate (~230 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Amboseli Sopa Lodge (budget wing)",
+        "description": "Affordable tented camps outside the park boundary",
+        "priceRange": "KES 8,000–15,000 per night",
+        "perDay": "KES 11,500",
+        "bookingLink": "https://www.booking.com/city/ke/amboseli-national-park.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Amboseli Serena Safari Lodge",
+        "description": "Comfortable lodge with Kilimanjaro views and swimming pool",
+        "priceRange": "KES 20,000–40,000 per night",
+        "perDay": "KES 30,000",
+        "bookingLink": "https://www.serenahotels.com/amboseli"
+      },
+      {
+        "type": "Luxury",
+        "name": "Tortilis Camp",
+        "description": "Award-winning luxury tented camp with private veranda and wildlife views",
+        "priceRange": "KES 80,000–160,000 per night all-inclusive",
+        "perDay": "KES 120,000",
+        "bookingLink": "https://www.tortilis.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Nyama choma (grilled meat)",
+        "type": "Local",
+        "avgCost": "KES 800–1,500"
+      },
+      {
+        "name": "Ugali with sukuma wiki",
+        "type": "Traditional",
+        "avgCost": "KES 300–600"
+      },
+      {
+        "name": "Safari lodge buffet",
+        "type": "International",
+        "avgCost": "KES 2,500–4,500"
+      },
+      {
+        "name": "Masai mara tea (chai)",
+        "type": "Beverage",
+        "avgCost": "KES 100–200"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "USD 60 per adult per day (non-resident); KES 500 (resident Kenyan)",
+      "budget": {
+        "perDay": "KES 15,000–25,000",
+        "includes": "Budget camp, park fees, shared game drives, basic meals"
+      },
+      "midRange": {
+        "perDay": "KES 35,000–60,000",
+        "includes": "Serena lodge, park fees, twice-daily game drives, full board"
+      },
+      "luxury": {
+        "perDay": "KES 100,000–200,000",
+        "includes": "Luxury tented camp, all-inclusive, private game drives, bush meals"
+      }
+    },
+    "contact": {
+      "touristOffice": "Kenya Wildlife Service – Amboseli",
+      "phone": "+254 20 2379407",
+      "website": "https://www.kws.go.ke",
+      "email": "amboseli@kws.go.ke",
+      "emergencyNumber": "999 / 112"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ke/amboseli-national-park.html",
+      "flights": "https://www.airkenya.com",
+      "trains": "https://www.rome2rio.com/s/Nairobi/Amboseli"
+    }
+  },
+  {
+    "id": "seed-ke-3",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Nanyuki Airport",
+        "code": "NYK",
+        "distanceKm": 30,
+        "travelTime": "40 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Nanyuki Railway Station",
+          "distanceKm": 30,
+          "travelTime": "40 minutes",
+          "lines": [
+            "Nairobi–Nanyuki (limited service)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Matatus (minibuses)",
+        "Taxis",
+        "4WD hire",
+        "Porter services"
+      ],
+      "travelTimeFromCapital": "3–4 hours by road from Nairobi via A2 highway",
+      "byAir": "Charter flights from Wilson Airport (WIL) Nairobi to Nanyuki (NYK)",
+      "byTrain": "Occasional train service Nairobi–Nanyuki (~4 hours); confirm schedule in advance",
+      "byRoad": "A2 highway north from Nairobi through Thika and Karatina to Nanyuki (~190 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Mountain Rock Lodge",
+        "description": "Basic guesthouse at park gate area popular with trekkers",
+        "priceRange": "KES 3,000–6,000 per night",
+        "perDay": "KES 4,500",
+        "bookingLink": "https://www.booking.com/city/ke/nanyuki.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Serena Mountain Lodge",
+        "description": "Treehouse-style lodge overlooking a waterhole with big-game views",
+        "priceRange": "KES 18,000–35,000 per night",
+        "perDay": "KES 26,500",
+        "bookingLink": "https://www.serenahotels.com/mountain"
+      },
+      {
+        "type": "Luxury",
+        "name": "Fairmont Mount Kenya Safari Club",
+        "description": "Historic colonial estate and luxury resort on the equator",
+        "priceRange": "KES 50,000–120,000 per night",
+        "perDay": "KES 85,000",
+        "bookingLink": "https://www.fairmont.com/mount-kenya-safari-club"
+      }
+    ],
+    "food": [
+      {
+        "name": "Irio (mashed peas and potatoes)",
+        "type": "Traditional Kikuyu",
+        "avgCost": "KES 400–700"
+      },
+      {
+        "name": "Mukimo with stew",
+        "type": "Local",
+        "avgCost": "KES 500–900"
+      },
+      {
+        "name": "Grilled trout from mountain streams",
+        "type": "Regional",
+        "avgCost": "KES 900–1,500"
+      },
+      {
+        "name": "Mandazi (fried dough)",
+        "type": "Snack",
+        "avgCost": "KES 50–100"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "USD 55 per adult per day (non-resident); KES 215 (citizen)",
+      "budget": {
+        "perDay": "KES 8,000–15,000",
+        "includes": "Basic lodge, park fees, guided trail, simple meals"
+      },
+      "midRange": {
+        "perDay": "KES 25,000–50,000",
+        "includes": "Mountain lodge, park fees, guided trekking, full board"
+      },
+      "luxury": {
+        "perDay": "KES 70,000–140,000",
+        "includes": "Fairmont resort, private guide, gourmet meals, all activities"
+      }
+    },
+    "contact": {
+      "touristOffice": "Kenya Wildlife Service – Mount Kenya",
+      "phone": "+254 62 31423",
+      "website": "https://www.kws.go.ke",
+      "email": "mtkenya@kws.go.ke",
+      "emergencyNumber": "999 / 112"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ke/nanyuki.html",
+      "flights": "https://www.airkenya.com",
+      "trains": "https://www.rome2rio.com/s/Nairobi/Nanyuki"
+    }
+  },
+  {
+    "id": "seed-ke-4",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Manda Airport",
+        "code": "LAU",
+        "distanceKm": 3,
+        "travelTime": "10 minutes by dhow/ferry"
+      },
+      "nearestRailways": [
+        {
+          "name": "Mombasa Railway Station (SGR)",
+          "distanceKm": 340,
+          "travelTime": "1 hour by air or overnight ferry",
+          "lines": [
+            "Madaraka Express (Nairobi–Mombasa)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Donkeys (traditional)",
+        "Dhows (wooden boats)",
+        "Tuk-tuks",
+        "Walking"
+      ],
+      "travelTimeFromCapital": "1 hour by air from Nairobi to Manda Airport",
+      "byAir": "Daily flights from Wilson Airport and Jomo Kenyatta (NBO) to Lamu (LAU)",
+      "byTrain": "No direct rail; take SGR to Mombasa then connecting bus/flight to Lamu",
+      "byRoad": "B8 road Nairobi–Malindi–Mokowe (~700 km, 8–10 hours); ferry from Mokowe to Lamu Island"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Lamu Guest House",
+        "description": "Traditional Swahili guesthouse with rooftop terrace in the old town",
+        "priceRange": "KES 3,500–7,000 per night",
+        "perDay": "KES 5,250",
+        "bookingLink": "https://www.booking.com/city/ke/lamu.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Lamu House Hotel",
+        "description": "Restored 19th-century Swahili mansion with courtyards and pool",
+        "priceRange": "KES 15,000–30,000 per night",
+        "perDay": "KES 22,500",
+        "bookingLink": "https://www.booking.com/hotel/ke/lamu-house.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Majlis Resort",
+        "description": "Boutique beachfront resort on Manda Island with dhow excursions",
+        "priceRange": "KES 50,000–100,000 per night",
+        "perDay": "KES 75,000",
+        "bookingLink": "https://www.majlisresorts.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Biryani ya samaki (fish biryani)",
+        "type": "Swahili",
+        "avgCost": "KES 700–1,200"
+      },
+      {
+        "name": "Urojo (Lamu mix soup)",
+        "type": "Local specialty",
+        "avgCost": "KES 300–500"
+      },
+      {
+        "name": "Mkate wa ufuta (sesame bread)",
+        "type": "Traditional",
+        "avgCost": "KES 100–200"
+      },
+      {
+        "name": "Fresh coconut juice",
+        "type": "Beverage",
+        "avgCost": "KES 80–150"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "UNESCO World Heritage Site – no entry fee; guided tours KES 1,000–2,500",
+      "budget": {
+        "perDay": "KES 6,000–12,000",
+        "includes": "Guesthouse, local meals, self-guided town walk, dhow ride"
+      },
+      "midRange": {
+        "perDay": "KES 20,000–40,000",
+        "includes": "Boutique hotel, restaurant meals, guided heritage tour, dhow trip"
+      },
+      "luxury": {
+        "perDay": "KES 70,000–130,000",
+        "includes": "Resort, fine dining, private dhow, snorkelling, cultural experiences"
+      }
+    },
+    "contact": {
+      "touristOffice": "Lamu Cultural Centre & Museum",
+      "phone": "+254 42 4633027",
+      "website": "https://www.museums.or.ke",
+      "email": "lamu@museums.or.ke",
+      "emergencyNumber": "999 / 112"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ke/lamu.html",
+      "flights": "https://www.safarilink.co.ke",
+      "trains": "https://www.rome2rio.com/s/Nairobi/Lamu"
+    }
+  },
+  {
+    "id": "seed-au-3",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Sydney Kingsford Smith Airport",
+        "code": "SYD",
+        "distanceKm": 9,
+        "travelTime": "20–30 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Circular Quay Railway Station",
+          "distanceKm": 0.5,
+          "travelTime": "5 minutes walk",
+          "lines": [
+            "City Circle",
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "T8"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Trains (Opal card)",
+        "Buses",
+        "Ferries",
+        "Light rail",
+        "Taxis",
+        "Rideshare"
+      ],
+      "travelTimeFromCapital": "3.5 hours by road from Canberra; 1.5 hours by air",
+      "byAir": "Major international and domestic hub – direct flights from all Australian cities and worldwide",
+      "byTrain": "XPT train from Melbourne (~11 hours); intercity rail from Canberra (~4 hours)",
+      "byRoad": "M31 from Canberra (~290 km, 3.5 hours); Hume Highway from Melbourne (~880 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Sydney Harbour YHA",
+        "description": "Iconic hostel at The Rocks with harbour and Opera House views",
+        "priceRange": "AUD 45–120 per night",
+        "perDay": "AUD 80",
+        "bookingLink": "https://www.yha.com.au/hostels/nsw/sydney-region/sydney-harbour/"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Pullman Quay Grand Sydney Harbour",
+        "description": "Serviced apartments with Opera House views and full kitchen",
+        "priceRange": "AUD 250–450 per night",
+        "perDay": "AUD 350",
+        "bookingLink": "https://www.booking.com/hotel/au/quay-grand-suites-sydney.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Park Hyatt Sydney",
+        "description": "Iconic luxury hotel with direct Opera House and Harbour Bridge views",
+        "priceRange": "AUD 900–2,500 per night",
+        "perDay": "AUD 1,700",
+        "bookingLink": "https://www.hyatt.com/park-hyatt/en-US/sydph-park-hyatt-sydney"
+      }
+    ],
+    "food": [
+      {
+        "name": "Sydney rock oysters",
+        "type": "Seafood",
+        "avgCost": "AUD 24–48 (dozen)"
+      },
+      {
+        "name": "Barramundi fish & chips",
+        "type": "Local",
+        "avgCost": "AUD 18–30"
+      },
+      {
+        "name": "Avocado toast brunch",
+        "type": "Café",
+        "avgCost": "AUD 18–28"
+      },
+      {
+        "name": "Tim Tam biscuits (souvenir snack)",
+        "type": "Snack",
+        "avgCost": "AUD 4–6"
+      },
+      {
+        "name": "Flat white coffee",
+        "type": "Beverage",
+        "avgCost": "AUD 4–6"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Opera House exterior free; guided tour AUD 40; performance tickets AUD 50–350",
+      "budget": {
+        "perDay": "AUD 120–200",
+        "includes": "Hostel, café meals, public transport, exterior visit"
+      },
+      "midRange": {
+        "perDay": "AUD 350–600",
+        "includes": "Mid-range hotel, restaurant meals, guided tour, harbour ferry"
+      },
+      "luxury": {
+        "perDay": "AUD 1,500–3,500",
+        "includes": "Park Hyatt, fine dining, Opera House performance, private tour"
+      }
+    },
+    "contact": {
+      "touristOffice": "Destination NSW Visitor Centre",
+      "phone": "+61 2 9240 8788",
+      "website": "https://www.sydneyoperahouse.com",
+      "email": "visitorservices@sydneyoperahouse.com",
+      "emergencyNumber": "000"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/au/sydney.html",
+      "flights": "https://www.kayak.com/flights/to/SYD",
+      "trains": "https://transportnsw.info"
+    }
+  },
+  {
+    "id": "seed-au-4",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Melbourne Airport (Tullamarine)",
+        "code": "MEL",
+        "distanceKm": 255,
+        "travelTime": "3 hours by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Warrnambool Railway Station",
+          "distanceKm": 65,
+          "travelTime": "1 hour by car",
+          "lines": [
+            "V/Line Warrnambool service from Melbourne Southern Cross"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Rental car (recommended)",
+        "Great Ocean Road bus tours",
+        "Organised coach tours"
+      ],
+      "travelTimeFromCapital": "4 hours drive from Melbourne (state capital); 8 hours drive from Canberra",
+      "byAir": "Fly to Melbourne (MEL) then drive Great Ocean Road (~3 hours)",
+      "byTrain": "V/Line train to Warrnambool then car hire (~1 hour to Port Campbell)",
+      "byRoad": "Great Ocean Road (B100) from Melbourne – iconic coastal drive through Geelong and Lorne"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Port Campbell Hostel",
+        "description": "Small hostel in Port Campbell township near the Apostles viewpoint",
+        "priceRange": "AUD 35–80 per night",
+        "perDay": "AUD 55",
+        "bookingLink": "https://www.booking.com/city/au/port-campbell.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Port Campbell Motor Inn",
+        "description": "Comfortable motel with sea views and easy park access",
+        "priceRange": "AUD 150–280 per night",
+        "perDay": "AUD 215",
+        "bookingLink": "https://www.booking.com/hotel/au/port-campbell-motor-inn.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Southern Ocean Lodge, Kangaroo Island",
+        "description": "World-class clifftop luxury lodge on Kangaroo Island (nearby region)",
+        "priceRange": "AUD 1,500–2,800 per night all-inclusive",
+        "perDay": "AUD 2,150",
+        "bookingLink": "https://southernoceanlodge.com.au"
+      }
+    ],
+    "food": [
+      {
+        "name": "Freshly shucked oysters from Coffin Bay",
+        "type": "Seafood",
+        "avgCost": "AUD 20–40"
+      },
+      {
+        "name": "Fish and chips at Port Campbell",
+        "type": "Local",
+        "avgCost": "AUD 15–25"
+      },
+      {
+        "name": "Lamb rack (Victorian produce)",
+        "type": "Restaurant",
+        "avgCost": "AUD 35–55"
+      },
+      {
+        "name": "Warrnambool cheese and wine tasting",
+        "type": "Regional",
+        "avgCost": "AUD 20–40"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free (Parks Victoria national park entry free for day visitors); helicopter tour AUD 145–220",
+      "budget": {
+        "perDay": "AUD 100–180",
+        "includes": "Budget accommodation, petrol/rental share, self-drive, fish & chips"
+      },
+      "midRange": {
+        "perDay": "AUD 250–450",
+        "includes": "Motor inn, meals out, guided Great Ocean Road tour, boat tour"
+      },
+      "luxury": {
+        "perDay": "AUD 1,800–3,500",
+        "includes": "Luxury lodge, fine dining, helicopter tour over the Apostles, wine experiences"
+      }
+    },
+    "contact": {
+      "touristOffice": "Port Campbell Visitor Information Centre",
+      "phone": "+61 3 5598 6089",
+      "website": "https://www.visitgreatoceanroad.org.au",
+      "email": "info@visitgreatoceanroad.org.au",
+      "emergencyNumber": "000"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/au/port-campbell.html",
+      "flights": "https://www.kayak.com/flights/to/MEL",
+      "trains": "https://www.vline.com.au"
+    }
+  },
+  {
+    "id": "seed-ma-2",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Errachidia Moulay Ali Cherif Airport",
+        "code": "ERH",
+        "distanceKm": 80,
+        "travelTime": "1.5 hours by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Erfoud (no rail); nearest ONCF station is Figuig area",
+          "distanceKm": 150,
+          "travelTime": "2.5 hours by road",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "4WD desert vehicles",
+        "Camel trekking",
+        "Local taxis",
+        "Shared minibuses (grand taxis)"
+      ],
+      "travelTimeFromCapital": "10 hours by road from Rabat; 1.5 hours by air to Errachidia then 1.5 hours road",
+      "byAir": "Flights from Casablanca or Marrakech to Errachidia (ERH), then road transfer to Merzouga",
+      "byTrain": "ONCF train to Ouarzazate area not available directly; train to Marrakech then CTM bus onward",
+      "byRoad": "N10 from Ouarzazate through Boumalne Dadès and Tinghir, then south on N13 to Merzouga (~350 km from Ouarzazate)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Auberge Dunes d'Or",
+        "description": "Simple desert auberge with traditional Berber tent camping option",
+        "priceRange": "MAD 200–450 per night",
+        "perDay": "MAD 325",
+        "bookingLink": "https://www.booking.com/city/ma/merzouga.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Kasbah Mohayut",
+        "description": "Traditional kasbah-style riad with rooftop terrace and desert views",
+        "priceRange": "MAD 600–1,200 per night",
+        "perDay": "MAD 900",
+        "bookingLink": "https://www.booking.com/hotel/ma/kasbah-mohayut.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Luxury Desert Camp Erg Chebbi",
+        "description": "Glamping luxury tents with private facilities, gourmet dinner, and stargazing",
+        "priceRange": "MAD 2,500–5,000 per night",
+        "perDay": "MAD 3,750",
+        "bookingLink": "https://www.booking.com/city/ma/merzouga.html"
+      }
+    ],
+    "food": [
+      {
+        "name": "Tagine (lamb or vegetable)",
+        "type": "Traditional Moroccan",
+        "avgCost": "MAD 80–150"
+      },
+      {
+        "name": "Couscous Berber style",
+        "type": "Local",
+        "avgCost": "MAD 60–120"
+      },
+      {
+        "name": "Harira soup",
+        "type": "Traditional",
+        "avgCost": "MAD 20–40"
+      },
+      {
+        "name": "Mint tea (atay)",
+        "type": "Beverage",
+        "avgCost": "MAD 10–20"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "No entry fee for Merzouga dunes; camel trek MAD 300–600; quad bike MAD 300–800",
+      "budget": {
+        "perDay": "MAD 400–700",
+        "includes": "Auberge stay, local meals, camel ride, overnight in dunes"
+      },
+      "midRange": {
+        "perDay": "MAD 1,000–2,000",
+        "includes": "Kasbah riad, restaurant meals, guided desert excursion"
+      },
+      "luxury": {
+        "perDay": "MAD 4,000–7,000",
+        "includes": "Luxury camp, private dining, private camel trek, 4WD desert tour"
+      }
+    },
+    "contact": {
+      "touristOffice": "Office National Marocain du Tourisme – Errachidia",
+      "phone": "+212 535 572275",
+      "website": "https://www.visitmorocco.com",
+      "email": "info@visitmorocco.com",
+      "emergencyNumber": "19 (Police) / 15 (SAMU)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ma/merzouga.html",
+      "flights": "https://www.kayak.com/flights/to/ERH",
+      "trains": "https://www.oncf.ma"
+    }
+  },
+  {
+    "id": "seed-ma-3",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Tangier Ibn Battuta Airport",
+        "code": "TNG",
+        "distanceKm": 110,
+        "travelTime": "1.5 hours by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Tangier Ville Station (ONCF)",
+          "distanceKm": 110,
+          "travelTime": "1.5 hours by grand taxi",
+          "lines": [
+            "Tangier–Casablanca high-speed (Al Boraq)",
+            "Tangier–Fès"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Walking (medina is pedestrian)",
+        "Grand taxis",
+        "Local buses",
+        "Donkeys (goods)"
+      ],
+      "travelTimeFromCapital": "3.5 hours by road from Rabat; 1.5 hours from Tangier",
+      "byAir": "Fly to Tangier (TNG) then 1.5-hour road transfer; or Fès (FEZ) then 3 hours",
+      "byTrain": "Take ONCF to Tangier then CTM/grand taxi to Chefchaouen (~1.5 hours)",
+      "byRoad": "N2 from Tangier through Tetouan (~110 km); or from Fès via N13 (~200 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Hostal Gernika",
+        "description": "Popular budget hostel in the blue medina with rooftop views",
+        "priceRange": "MAD 120–250 per night",
+        "perDay": "MAD 185",
+        "bookingLink": "https://www.booking.com/city/ma/chefchaouen.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Dar Meziana",
+        "description": "Charming riad in the medina with traditional décor and courtyard",
+        "priceRange": "MAD 500–1,000 per night",
+        "perDay": "MAD 750",
+        "bookingLink": "https://www.booking.com/hotel/ma/dar-meziana.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Lina Ryad & Spa",
+        "description": "Luxury riad with spa, hammam and panoramic medina views",
+        "priceRange": "MAD 1,500–3,000 per night",
+        "perDay": "MAD 2,250",
+        "bookingLink": "https://www.linaryad.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Bissara (fava bean soup)",
+        "type": "Local breakfast",
+        "avgCost": "MAD 15–25"
+      },
+      {
+        "name": "Briouats (stuffed pastry triangles)",
+        "type": "Street food",
+        "avgCost": "MAD 5–15"
+      },
+      {
+        "name": "Kefta tagine",
+        "type": "Traditional",
+        "avgCost": "MAD 70–130"
+      },
+      {
+        "name": "Fresh-squeezed orange juice",
+        "type": "Beverage",
+        "avgCost": "MAD 10–20"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free to explore the medina; guided tour MAD 150–300",
+      "budget": {
+        "perDay": "MAD 250–450",
+        "includes": "Hostel dorm, street food, self-guided walk, mint tea"
+      },
+      "midRange": {
+        "perDay": "MAD 800–1,500",
+        "includes": "Riad stay, restaurant meals, guided medina tour, hammam"
+      },
+      "luxury": {
+        "perDay": "MAD 2,500–5,000",
+        "includes": "Luxury riad, fine dining, spa, private photography tour"
+      }
+    },
+    "contact": {
+      "touristOffice": "Chefchaouen Tourist Office",
+      "phone": "+212 539 986153",
+      "website": "https://www.visitmorocco.com",
+      "email": "tourisme@chefchaouen.ma",
+      "emergencyNumber": "19 (Police) / 15 (SAMU)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ma/chefchaouen.html",
+      "flights": "https://www.kayak.com/flights/to/TNG",
+      "trains": "https://www.oncf.ma"
+    }
+  },
+  {
+    "id": "seed-ma-4",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Fès–Saïs Airport",
+        "code": "FEZ",
+        "distanceKm": 15,
+        "travelTime": "25 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Fès Railway Station (ONCF)",
+          "distanceKm": 1,
+          "travelTime": "10 minutes walk",
+          "lines": [
+            "Casablanca–Fès–Oujda",
+            "Fès–Tangier",
+            "Fès–Marrakech"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Petit taxis",
+        "Walking in medina",
+        "Horse-drawn carriages",
+        "Local buses"
+      ],
+      "travelTimeFromCapital": "4.5 hours by road from Rabat; 2.5 hours by ONCF train from Casablanca",
+      "byAir": "Flights from Casablanca (CMN), Paris, Madrid, and other European cities to FEZ",
+      "byTrain": "ONCF train from Casablanca (~3 hours); Rabat (~2.5 hours); Marrakech (~7 hours)",
+      "byRoad": "A2 motorway from Rabat (~210 km, 2.5 hours); N6 from Meknès (~60 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Dar Bouanania Hostel",
+        "description": "Budget guesthouse in the heart of Fès el-Bali medina",
+        "priceRange": "MAD 130–280 per night",
+        "perDay": "MAD 205",
+        "bookingLink": "https://www.booking.com/city/ma/fes.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Riad Fès Maya",
+        "description": "Beautifully restored riad near the tanneries with traditional zellij décor",
+        "priceRange": "MAD 600–1,200 per night",
+        "perDay": "MAD 900",
+        "bookingLink": "https://www.booking.com/city/ma/fes.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Palais Faraj Suites & Spa",
+        "description": "5-star palatial riad with panoramic medina views, spa and rooftop restaurant",
+        "priceRange": "MAD 2,500–6,000 per night",
+        "perDay": "MAD 4,250",
+        "bookingLink": "https://www.palaisfaraj.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Pastilla (pigeon and almond pie)",
+        "type": "Fassi specialty",
+        "avgCost": "MAD 80–150"
+      },
+      {
+        "name": "Rfissa (chicken with lentils and msemen)",
+        "type": "Traditional",
+        "avgCost": "MAD 60–100"
+      },
+      {
+        "name": "Mechoui (slow-roasted lamb)",
+        "type": "Local",
+        "avgCost": "MAD 80–140"
+      },
+      {
+        "name": "Chebakia (sesame cookies)",
+        "type": "Sweet",
+        "avgCost": "MAD 10–20 per piece"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free to view tanneries from leather shop terraces; guided medina tour MAD 200–400",
+      "budget": {
+        "perDay": "MAD 300–500",
+        "includes": "Budget guesthouse, street food, self-guided medina walk"
+      },
+      "midRange": {
+        "perDay": "MAD 900–1,800",
+        "includes": "Riad, restaurant meals, guided tannery and medina tour, hammam"
+      },
+      "luxury": {
+        "perDay": "MAD 4,000–8,000",
+        "includes": "Palace riad, fine Fassi dining, private guide, cooking class, spa"
+      }
+    },
+    "contact": {
+      "touristOffice": "Délégation du Tourisme de Fès",
+      "phone": "+212 535 623460",
+      "website": "https://www.visitmorocco.com",
+      "email": "tourisme.fes@onmt.ma",
+      "emergencyNumber": "19 (Police) / 15 (SAMU)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/ma/fes.html",
+      "flights": "https://www.kayak.com/flights/to/FEZ",
+      "trains": "https://www.oncf.ma"
+    }
+  },
+  {
+    "id": "seed-gr-1",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Athens Eleftherios Venizelos International Airport",
+        "code": "ATH",
+        "distanceKm": 35,
+        "travelTime": "40 minutes by Metro Line 3"
+      },
+      "nearestRailways": [
+        {
+          "name": "Athens Larissa Station (Athina)",
+          "distanceKm": 2,
+          "travelTime": "10 minutes by taxi",
+          "lines": [
+            "Intercity to Thessaloniki",
+            "Regional OSE services"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Athens Metro (Line 1, 2, 3)",
+        "Buses",
+        "Trams",
+        "Taxis",
+        "Walking"
+      ],
+      "travelTimeFromCapital": "Athens IS the capital; Acropolis is centrally located",
+      "byAir": "ATH is a major European hub with direct flights from worldwide",
+      "byTrain": "Hellenic Train (OSE) to Athens Larissa Station from Thessaloniki (~4 hours) and other cities",
+      "byRoad": "A1 (E75) motorway connects Athens to Thessaloniki; central Athens is easily reached by highway"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Athens Backpackers",
+        "description": "Lively hostel with rooftop Acropolis views in Monastiraki district",
+        "priceRange": "EUR 20–55 per night",
+        "perDay": "EUR 37",
+        "bookingLink": "https://www.booking.com/hotel/gr/athens-backpackers.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Hotel Grande Bretagne",
+        "description": "Historic 5-star hotel on Syntagma Square – mid-tier rooms available",
+        "priceRange": "EUR 180–380 per night",
+        "perDay": "EUR 280",
+        "bookingLink": "https://www.booking.com/hotel/gr/grande-bretagne.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Hotel Grande Bretagne (Acropolis Suite)",
+        "description": "Legendary luxury with Acropolis-view suites, rooftop pool and fine dining",
+        "priceRange": "EUR 600–2,500 per night",
+        "perDay": "EUR 1,550",
+        "bookingLink": "https://www.grandebretagne.gr"
+      }
+    ],
+    "food": [
+      {
+        "name": "Souvlaki pita wrap",
+        "type": "Street food",
+        "avgCost": "EUR 3–5"
+      },
+      {
+        "name": "Moussaka",
+        "type": "Traditional Greek",
+        "avgCost": "EUR 12–20"
+      },
+      {
+        "name": "Spanakopita (spinach pie)",
+        "type": "Local",
+        "avgCost": "EUR 3–6"
+      },
+      {
+        "name": "Greek salad (horiatiki)",
+        "type": "Traditional",
+        "avgCost": "EUR 8–14"
+      },
+      {
+        "name": "Frappe or Greek coffee",
+        "type": "Beverage",
+        "avgCost": "EUR 2–4"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "EUR 30 (Acropolis + 6 sites combo ticket); EUR 20 Acropolis only",
+      "budget": {
+        "perDay": "EUR 60–100",
+        "includes": "Hostel, street food, public transport, site entry"
+      },
+      "midRange": {
+        "perDay": "EUR 180–320",
+        "includes": "Mid-range hotel, taverna meals, guided Acropolis tour, museum"
+      },
+      "luxury": {
+        "perDay": "EUR 800–2,500",
+        "includes": "Luxury hotel, fine dining, private guide, VIP after-hours Acropolis access"
+      }
+    },
+    "contact": {
+      "touristOffice": "Athens Tourism Office (EOT)",
+      "phone": "+30 210 3310392",
+      "website": "https://www.visitgreece.gr",
+      "email": "info@gnto.gr",
+      "emergencyNumber": "112 / 100 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/gr/athens.html",
+      "flights": "https://www.kayak.com/flights/to/ATH",
+      "trains": "https://www.hellenic-train.gr"
+    }
+  },
+  {
+    "id": "seed-gr-3",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Thessaloniki Macedonia Airport",
+        "code": "SKG",
+        "distanceKm": 215,
+        "travelTime": "2.5 hours by road"
+      },
+      "nearestRailways": [
+        {
+          "name": "Kalambaka Railway Station",
+          "distanceKm": 1,
+          "travelTime": "5 minutes walk",
+          "lines": [
+            "Palaiofarsalos–Kalambaka branch line from Athens/Thessaloniki"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Local taxis",
+        "Buses to monastery areas",
+        "Rental cars",
+        "Walking trails"
+      ],
+      "travelTimeFromCapital": "4.5 hours by road from Athens; 3 hours by train from Athens to Kalambaka",
+      "byAir": "Fly to Athens (ATH) or Thessaloniki (SKG) then road/rail transfer",
+      "byTrain": "Hellenic Train Athens–Palaiofarsalos–Kalambaka (~4.5 hours with connection)",
+      "byRoad": "E65 motorway from Athens through Lamia and Trikala to Kalambaka (~350 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Guesthouse Tsikeli",
+        "description": "Family-run guesthouse in Kalambaka with views of the Meteora rocks",
+        "priceRange": "EUR 35–70 per night",
+        "perDay": "EUR 52",
+        "bookingLink": "https://www.booking.com/city/gr/kalambaka.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Hotel Meteora",
+        "description": "Comfortable hotel in Kalambaka with balconies facing the Meteora cliffs",
+        "priceRange": "EUR 80–160 per night",
+        "perDay": "EUR 120",
+        "bookingLink": "https://www.booking.com/hotel/gr/meteora.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Doupiani House",
+        "description": "Boutique guesthouse at the foot of the Meteora with stunning monastery views",
+        "priceRange": "EUR 180–350 per night",
+        "perDay": "EUR 265",
+        "bookingLink": "https://www.doupianehouse.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Pites (local savoury pies)",
+        "type": "Regional Thessaly",
+        "avgCost": "EUR 4–8"
+      },
+      {
+        "name": "Grilled lamb chops (paidakia)",
+        "type": "Traditional",
+        "avgCost": "EUR 15–25"
+      },
+      {
+        "name": "Trachanas soup",
+        "type": "Local",
+        "avgCost": "EUR 6–10"
+      },
+      {
+        "name": "Local Trikala honey and walnuts",
+        "type": "Dessert/snack",
+        "avgCost": "EUR 3–7"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "EUR 3 per monastery (6 monasteries open to visitors)",
+      "budget": {
+        "perDay": "EUR 70–120",
+        "includes": "Budget guesthouse, taverna meals, monastery entries, local bus"
+      },
+      "midRange": {
+        "perDay": "EUR 150–280",
+        "includes": "Comfortable hotel, restaurant meals, guided monastery tour, sunset hike"
+      },
+      "luxury": {
+        "perDay": "EUR 350–650",
+        "includes": "Boutique hotel, fine dining, private guide, sunrise photography tour"
+      }
+    },
+    "contact": {
+      "touristOffice": "Kalambaka Municipal Tourist Office",
+      "phone": "+30 24320 22207",
+      "website": "https://www.visitgreece.gr",
+      "email": "info@meteora-greece.com",
+      "emergencyNumber": "112 / 100 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/gr/kalambaka.html",
+      "flights": "https://www.kayak.com/flights/to/ATH",
+      "trains": "https://www.hellenic-train.gr"
+    }
+  },
+  {
+    "id": "seed-gr-4",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Athens Eleftherios Venizelos International Airport",
+        "code": "ATH",
+        "distanceKm": 175,
+        "travelTime": "2 hours by road"
+      },
+      "nearestRailways": [
+        {
+          "name": "Livadia Railway Station",
+          "distanceKm": 55,
+          "travelTime": "50 minutes by taxi",
+          "lines": [
+            "Athens–Thessaloniki mainline (stop at Livadia)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Local taxis from Livadia",
+        "KTEL buses from Athens",
+        "Rental cars"
+      ],
+      "travelTimeFromCapital": "2 hours by road from Athens via E962/A1 motorway",
+      "byAir": "Fly to Athens (ATH) then drive or take KTEL bus (~2.5 hours) to Delphi",
+      "byTrain": "Train to Livadia then taxi (~55 km, 50 mins) to Delphi; no direct rail",
+      "byRoad": "E962 from Athens via Livadia to Delphi (~175 km, 2 hours)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Hotel Pythia",
+        "description": "Simple guesthouse in Delphi village with mountain valley views",
+        "priceRange": "EUR 40–75 per night",
+        "perDay": "EUR 57",
+        "bookingLink": "https://www.booking.com/city/gr/delphi.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Hotel Acropole Delphi",
+        "description": "Traditional hotel with Pleistos valley views and comfortable facilities",
+        "priceRange": "EUR 85–160 per night",
+        "perDay": "EUR 122",
+        "bookingLink": "https://www.booking.com/hotel/gr/acropole-delphi.html"
+      },
+      {
+        "type": "Luxury",
+        "name": "Amalia Hotel Delphi",
+        "description": "Elegant hillside hotel with panoramic valley and sea views, pool",
+        "priceRange": "EUR 180–380 per night",
+        "perDay": "EUR 280",
+        "bookingLink": "https://www.amalia.gr/delphi"
+      }
+    ],
+    "food": [
+      {
+        "name": "Horta (wild greens with olive oil)",
+        "type": "Traditional",
+        "avgCost": "EUR 5–9"
+      },
+      {
+        "name": "Stifado (beef stew with onions)",
+        "type": "Greek taverna",
+        "avgCost": "EUR 13–20"
+      },
+      {
+        "name": "Tiropita (cheese pie)",
+        "type": "Snack",
+        "avgCost": "EUR 2–4"
+      },
+      {
+        "name": "Retsina wine",
+        "type": "Beverage",
+        "avgCost": "EUR 4–8 per glass"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "EUR 12 (archaeological site + museum combo); EUR 6 site only",
+      "budget": {
+        "perDay": "EUR 70–120",
+        "includes": "Budget hotel, taverna meals, site entry, bus transport"
+      },
+      "midRange": {
+        "perDay": "EUR 160–280",
+        "includes": "Comfortable hotel, restaurant meals, guided tour, museum"
+      },
+      "luxury": {
+        "perDay": "EUR 350–600",
+        "includes": "Amalia Hotel, fine dining, private archaeologist-led tour"
+      }
+    },
+    "contact": {
+      "touristOffice": "Delphi Archaeological Site Administration",
+      "phone": "+30 22650 82313",
+      "website": "https://odysseus.culture.gr",
+      "email": "protocol@efd.gr",
+      "emergencyNumber": "112 / 100 (Police)"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/gr/delphi.html",
+      "flights": "https://www.kayak.com/flights/to/ATH",
+      "trains": "https://www.hellenic-train.gr"
+    }
+  },
+  {
+    "id": "seed-nz-1",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Queenstown Airport",
+        "code": "ZQN",
+        "distanceKm": 290,
+        "travelTime": "4 hours by scenic road"
+      },
+      "nearestRailways": [
+        {
+          "name": "No railway to Milford Sound; nearest is Invercargill",
+          "distanceKm": 270,
+          "travelTime": "3.5 hours by road",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "Scenic cruise boats",
+        "Kayaks",
+        "Coach tours from Te Anau",
+        "Helicopter tours"
+      ],
+      "travelTimeFromCapital": "Approx 2 hours by air to Queenstown from Wellington, then 4 hours drive",
+      "byAir": "Fly to Queenstown (ZQN) or Invercargill (IVC), then drive via Te Anau",
+      "byTrain": "No rail service; drive or join coach from Queenstown or Te Anau",
+      "byRoad": "SH94 from Te Anau through Fiordland National Park (~120 km, 2 hours one-way scenic drive)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Te Anau YHA Hostel",
+        "description": "Budget hostel in Te Anau township – base for Milford Sound day trips",
+        "priceRange": "NZD 35–90 per night",
+        "perDay": "NZD 62",
+        "bookingLink": "https://www.yha.co.nz/hostels/south-island/te-anau/"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Fiordland Lodge",
+        "description": "Stunning lodge on Lake Te Anau with mountain views and guided activities",
+        "priceRange": "NZD 350–700 per night",
+        "perDay": "NZD 525",
+        "bookingLink": "https://www.fiordlandlodge.co.nz"
+      },
+      {
+        "type": "Luxury",
+        "name": "Milford Sound Lodge",
+        "description": "Only accommodation at Milford Sound itself – chalets on the river with fiord views",
+        "priceRange": "NZD 500–1,200 per night",
+        "perDay": "NZD 850",
+        "bookingLink": "https://www.milfordlodge.com"
+      }
+    ],
+    "food": [
+      {
+        "name": "Blue cod fish and chips",
+        "type": "Local",
+        "avgCost": "NZD 18–28"
+      },
+      {
+        "name": "Bluff oysters (seasonal)",
+        "type": "Seafood",
+        "avgCost": "NZD 30–50 per half dozen"
+      },
+      {
+        "name": "Venison burger",
+        "type": "Regional",
+        "avgCost": "NZD 20–32"
+      },
+      {
+        "name": "Manuka honey flat white",
+        "type": "Café",
+        "avgCost": "NZD 6–8"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free entry to Fiordland NP; Milford Sound cruise NZD 85–160 per person",
+      "budget": {
+        "perDay": "NZD 120–200",
+        "includes": "Te Anau hostel, packed lunch, coach day trip, basic cruise"
+      },
+      "midRange": {
+        "perDay": "NZD 450–800",
+        "includes": "Fiordland Lodge, restaurant meals, full-day cruise, guided kayak"
+      },
+      "luxury": {
+        "perDay": "NZD 1,200–2,500",
+        "includes": "Milford Lodge, fine dining, overnight cruise, scenic flight"
+      }
+    },
+    "contact": {
+      "touristOffice": "Fiordland National Park Visitor Centre (DOC)",
+      "phone": "+64 3 249 7924",
+      "website": "https://www.doc.govt.nz/fiordland",
+      "email": "fiordlandvc@doc.govt.nz",
+      "emergencyNumber": "111"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/nz/te-anau.html",
+      "flights": "https://www.kayak.com/flights/to/ZQN",
+      "trains": "https://www.rome2rio.com/s/Queenstown/Milford-Sound"
+    }
+  },
+  {
+    "id": "seed-nz-2",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Taupo Airport",
+        "code": "TUO",
+        "distanceKm": 50,
+        "travelTime": "45 minutes by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "National Park Village (no passenger rail stops nearby)",
+          "distanceKm": 15,
+          "travelTime": "20 minutes",
+          "lines": [
+            "Northern Explorer (Auckland–Wellington) stops at National Park Station – limited service"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Shuttle buses from Whakapapa Village",
+        "Rental cars",
+        "Mountain bikes (off trail)"
+      ],
+      "travelTimeFromCapital": "4.5 hours by road from Wellington; 4.5 hours from Auckland",
+      "byAir": "Fly to Taupo (TUO) or Rotorua (ROT); then drive ~1 hour to trailhead",
+      "byTrain": "Northern Explorer train to National Park Station (~5 hours from Auckland, limited days)",
+      "byRoad": "SH1 from Auckland (~340 km, 4 hours); SH1 from Wellington (~340 km, 4.5 hours)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Powderhorn Chateau – Dorm",
+        "description": "Budget rooms and dorms at the base of Whakapapa ski area near the crossing",
+        "priceRange": "NZD 40–90 per night",
+        "perDay": "NZD 65",
+        "bookingLink": "https://www.booking.com/city/nz/national-park.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Chateau Tongariro Hotel",
+        "description": "Historic grand hotel at Whakapapa Village in the national park",
+        "priceRange": "NZD 200–450 per night",
+        "perDay": "NZD 325",
+        "bookingLink": "https://www.chateau.co.nz"
+      },
+      {
+        "type": "Luxury",
+        "name": "Skotel Alpine Resort",
+        "description": "Alpine resort with spa and volcano views, close to crossing trailhead",
+        "priceRange": "NZD 350–700 per night",
+        "perDay": "NZD 525",
+        "bookingLink": "https://www.skotel.co.nz"
+      }
+    ],
+    "food": [
+      {
+        "name": "Hangi (Maori earth oven feast)",
+        "type": "Traditional Maori",
+        "avgCost": "NZD 45–75"
+      },
+      {
+        "name": "Venison pie",
+        "type": "Local",
+        "avgCost": "NZD 8–15"
+      },
+      {
+        "name": "Smoked trout salad",
+        "type": "Regional",
+        "avgCost": "NZD 18–28"
+      },
+      {
+        "name": "L&P lemon drink",
+        "type": "Beverage",
+        "avgCost": "NZD 3–5"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free (Tongariro NP); shuttle bus to trailhead NZD 30–50 return",
+      "budget": {
+        "perDay": "NZD 100–180",
+        "includes": "Budget accommodation, packed lunch, shuttle, self-guided crossing"
+      },
+      "midRange": {
+        "perDay": "NZD 350–600",
+        "includes": "Chateau Tongariro, guided crossing, meals, transport"
+      },
+      "luxury": {
+        "perDay": "NZD 800–1,500",
+        "includes": "Resort stay, private guide, fine dining, helicopter return from crossing"
+      }
+    },
+    "contact": {
+      "touristOffice": "Tongariro National Park Visitor Centre (DOC)",
+      "phone": "+64 7 892 3729",
+      "website": "https://www.doc.govt.nz/tongariro",
+      "email": "tongarirovc@doc.govt.nz",
+      "emergencyNumber": "111"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/nz/national-park.html",
+      "flights": "https://www.kayak.com/flights/to/TUO",
+      "trains": "https://www.greatjourneysofnz.co.nz/northern-explorer/"
+    }
+  },
+  {
+    "id": "seed-nz-3",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Nelson Airport",
+        "code": "NSN",
+        "distanceKm": 68,
+        "travelTime": "1 hour by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "No passenger rail in Nelson/Tasman region",
+          "distanceKm": 0,
+          "travelTime": "N/A",
+          "lines": []
+        }
+      ],
+      "localTransport": [
+        "Water taxis to park beaches",
+        "Kayaks and guided sea kayak tours",
+        "Abel Tasman Coastal Track (walking)",
+        "Water taxis from Marahau"
+      ],
+      "travelTimeFromCapital": "1 hour by air to Nelson from Wellington, then 1 hour drive to Marahau",
+      "byAir": "Fly to Nelson (NSN) from Auckland or Wellington, then drive SH60 to Marahau",
+      "byTrain": "No rail service; drive or take InterCity bus from Nelson to Marahau",
+      "byRoad": "SH6 from Nelson to Motueka, then SH60 to Marahau (~68 km, 1 hour)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "The Barn – Marahau",
+        "description": "Popular backpacker lodge at the park entrance with camping and dorms",
+        "priceRange": "NZD 30–80 per night",
+        "perDay": "NZD 55",
+        "bookingLink": "https://www.booking.com/city/nz/marahau.html"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Marahau Beach Camp",
+        "description": "Beachside self-contained cottages at the park gateway",
+        "priceRange": "NZD 150–300 per night",
+        "perDay": "NZD 225",
+        "bookingLink": "https://www.marahaubeachcamp.co.nz"
+      },
+      {
+        "type": "Luxury",
+        "name": "Torrent Bay Lodge",
+        "description": "Private solar-powered lodge within the park accessible only by water taxi or foot",
+        "priceRange": "NZD 600–1,200 per night all-inclusive",
+        "perDay": "NZD 900",
+        "bookingLink": "https://www.abeltasman.co.nz"
+      }
+    ],
+    "food": [
+      {
+        "name": "Greenshell mussels (Nelson Bays)",
+        "type": "Seafood",
+        "avgCost": "NZD 18–28"
+      },
+      {
+        "name": "Sauvignon blanc from Marlborough",
+        "type": "Beverage",
+        "avgCost": "NZD 10–18 per glass"
+      },
+      {
+        "name": "Fresh crayfish (rock lobster)",
+        "type": "Seafood",
+        "avgCost": "NZD 45–80"
+      },
+      {
+        "name": "Kumara and lamb pie",
+        "type": "Local",
+        "avgCost": "NZD 8–15"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Free park entry; water taxi from Marahau NZD 40–75 one way; kayak hire NZD 80–140 per day",
+      "budget": {
+        "perDay": "NZD 100–180",
+        "includes": "Campsite/dorm, packed food, self-guided coastal track, water taxi"
+      },
+      "midRange": {
+        "perDay": "NZD 300–550",
+        "includes": "Beachside cottage, guided kayak tour, restaurant meals, water taxi"
+      },
+      "luxury": {
+        "perDay": "NZD 900–1,800",
+        "includes": "Park lodge all-inclusive, private guided activities, gourmet meals, seaplane"
+      }
+    },
+    "contact": {
+      "touristOffice": "Abel Tasman National Park Visitor Centre (DOC)",
+      "phone": "+64 3 528 1810",
+      "website": "https://www.doc.govt.nz/abeltasman",
+      "email": "abeltasmanvc@doc.govt.nz",
+      "emergencyNumber": "111"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/nz/marahau.html",
+      "flights": "https://www.kayak.com/flights/to/NSN",
+      "trains": "https://www.rome2rio.com/s/Nelson/Marahau"
+    }
+  },
+  {
+    "id": "seed-nz-5",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Hamilton Airport",
+        "code": "HLZ",
+        "distanceKm": 70,
+        "travelTime": "1 hour by car"
+      },
+      "nearestRailways": [
+        {
+          "name": "Te Kuiti Railway Station",
+          "distanceKm": 30,
+          "travelTime": "30 minutes by car",
+          "lines": [
+            "Northern Explorer (Auckland–Wellington, limited days)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Rental cars",
+        "Campervan hire",
+        "Organised cave tour buses"
+      ],
+      "travelTimeFromCapital": "3.5 hours by road from Auckland; 6.5 hours from Wellington",
+      "byAir": "Fly to Auckland (AKL) (~2.5 hours from Waitomo) or Hamilton (HLZ) (~1 hour from Waitomo)",
+      "byTrain": "Northern Explorer to Te Kuiti (limited service) then taxi 30 min to Waitomo",
+      "byRoad": "SH3 south from Hamilton (~70 km, 1 hour); SH3 north from New Plymouth (~220 km)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Waitomo Caves YHA",
+        "description": "YHA hostel steps from the cave entrance with great traveller facilities",
+        "priceRange": "NZD 30–85 per night",
+        "perDay": "NZD 57",
+        "bookingLink": "https://www.yha.co.nz/hostels/north-island/waitomo/"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Waitomo Caves Hotel",
+        "description": "Historic heritage hotel with comfortable rooms overlooking the cave village",
+        "priceRange": "NZD 160–300 per night",
+        "perDay": "NZD 230",
+        "bookingLink": "https://www.waitomocaveshotel.co.nz"
+      },
+      {
+        "type": "Luxury",
+        "name": "Otorohanga Kiwi House & Farmstay",
+        "description": "Unique luxury farmstay experience in Waikato countryside near Waitomo",
+        "priceRange": "NZD 350–650 per night",
+        "perDay": "NZD 500",
+        "bookingLink": "https://www.booking.com/city/nz/waitomo.html"
+      }
+    ],
+    "food": [
+      {
+        "name": "Waikato lamb roast",
+        "type": "Regional",
+        "avgCost": "NZD 22–35"
+      },
+      {
+        "name": "Pavlova",
+        "type": "Classic NZ dessert",
+        "avgCost": "NZD 8–14"
+      },
+      {
+        "name": "Whitebait fritters",
+        "type": "Local specialty",
+        "avgCost": "NZD 18–30"
+      },
+      {
+        "name": "Hokey Pokey ice cream",
+        "type": "Dessert",
+        "avgCost": "NZD 4–7"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "Glowworm Cave tour NZD 55 adult; Black Abyss adventure tour NZD 195–250",
+      "budget": {
+        "perDay": "NZD 100–180",
+        "includes": "YHA dorm, self-catering, standard glowworm cave tour"
+      },
+      "midRange": {
+        "perDay": "NZD 300–500",
+        "includes": "Heritage hotel, meals out, glowworm + black water rafting tour"
+      },
+      "luxury": {
+        "perDay": "NZD 700–1,200",
+        "includes": "Luxury farmstay, gourmet meals, private cave tour, Black Abyss adventure"
+      }
+    },
+    "contact": {
+      "touristOffice": "Waitomo Caves Discovery Centre",
+      "phone": "+64 7 878 8228",
+      "website": "https://www.waitomo.com",
+      "email": "info@waitomo.com",
+      "emergencyNumber": "111"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.booking.com/city/nz/waitomo.html",
+      "flights": "https://www.kayak.com/flights/to/HLZ",
+      "trains": "https://www.greatjourneysofnz.co.nz/northern-explorer/"
+    }
+  },
+  {
+    "id": "seed-au-2",
+    "hasDetailedInfo": true,
+    "transport": {
+      "nearestAirport": {
+        "name": "Ayers Rock Airport (Connellan Airport)",
+        "code": "AYQ",
+        "distanceKm": 8,
+        "travelTime": "15 minutes"
+      },
+      "nearestRailways": [
+        {
+          "name": "Alice Springs Railway Station (The Ghan)",
+          "distanceKm": 460,
+          "travelTime": "5 hours by road",
+          "lines": [
+            "The Ghan (Adelaide–Darwin via Alice Springs)"
+          ]
+        }
+      ],
+      "localTransport": [
+        "Resort shuttle buses",
+        "Rental cars",
+        "Coach tours",
+        "Guided walk tours"
+      ],
+      "travelTimeFromCapital": "3 hours by air from Sydney or Melbourne to AYQ",
+      "byAir": "Direct flights to Ayers Rock (AYQ) from Sydney, Melbourne, Adelaide, and Cairns",
+      "byTrain": "The Ghan to Alice Springs then 460 km drive on Stuart Highway and Lasseter Highway",
+      "byRoad": "Lasseter Highway from Alice Springs (~460 km, 5 hours on sealed road)"
+    },
+    "stay": [
+      {
+        "type": "Budget",
+        "name": "Ayers Rock Resort – The Lost Camel",
+        "description": "Boutique budget option at the resort village with pool and art gallery access",
+        "priceRange": "AUD 150–280 per night",
+        "perDay": "AUD 215",
+        "bookingLink": "https://www.ayersrockresort.com.au/accommodation/the-lost-camel-hotel"
+      },
+      {
+        "type": "Mid-range",
+        "name": "Desert Gardens Hotel",
+        "description": "Mid-range hotel surrounded by native desert gardens with Uluru views",
+        "priceRange": "AUD 350–600 per night",
+        "perDay": "AUD 475",
+        "bookingLink": "https://www.ayersrockresort.com.au/accommodation/desert-gardens-hotel"
+      },
+      {
+        "type": "Luxury",
+        "name": "Longitude 131°",
+        "description": "Award-winning luxury glamping with private Uluru-view tents, gourmet dining under the stars",
+        "priceRange": "AUD 2,000–4,500 per night all-inclusive",
+        "perDay": "AUD 3,250",
+        "bookingLink": "https://www.longitude131.com.au"
+      }
+    ],
+    "food": [
+      {
+        "name": "Kangaroo fillet (bush tucker)",
+        "type": "Australian native",
+        "avgCost": "AUD 35–55"
+      },
+      {
+        "name": "Emu pâté on damper bread",
+        "type": "Bush tucker",
+        "avgCost": "AUD 18–28"
+      },
+      {
+        "name": "Wattleseed pavlova",
+        "type": "Fusion dessert",
+        "avgCost": "AUD 14–22"
+      },
+      {
+        "name": "Outback lamb slow-roast",
+        "type": "Regional",
+        "avgCost": "AUD 38–60"
+      },
+      {
+        "name": "Billy tea (traditional campfire tea)",
+        "type": "Beverage",
+        "avgCost": "AUD 4–6"
+      }
+    ],
+    "estimatedCost": {
+      "entryFee": "AUD 38 per adult (3-day park pass); AUD 25 per adult (1-day pass)",
+      "budget": {
+        "perDay": "AUD 250–400",
+        "includes": "Resort budget hotel, casual dining, park pass, self-guided base walk"
+      },
+      "midRange": {
+        "perDay": "AUD 600–1,000",
+        "includes": "Desert Gardens Hotel, guided cultural tour, sunset/sunrise viewing, meals"
+      },
+      "luxury": {
+        "perDay": "AUD 3,000–5,500",
+        "includes": "Longitude 131° all-inclusive, private Anangu guide, helicopter flight, degustation dinner"
+      }
+    },
+    "contact": {
+      "touristOffice": "Uluru–Kata Tjuta National Park Visitor Centre (Parks Australia)",
+      "phone": "+61 8 8956 1128",
+      "website": "https://parksaustralia.gov.au/uluru",
+      "email": "uluru@environment.gov.au",
+      "emergencyNumber": "000"
+    },
+    "bookingLinks": {
+      "hotels": "https://www.ayersrockresort.com.au",
+      "flights": "https://www.kayak.com/flights/to/AYQ",
+      "trains": "https://www.journeybeyondrail.com.au/the-ghan"
+    }
+  }
+]

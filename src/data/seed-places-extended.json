@@ -1,0 +1,1241 @@
+[
+  {
+    "id": "seed-es-1", "name": "Sagrada Família", "country": "Spain", "city": "Barcelona",
+    "category": "Historical", "lat": 41.4036, "lng": 2.1744,
+    "description": "Antoni Gaudí's unfinished masterpiece and Barcelona's defining landmark. The basilica has been under construction since 1882 and blends Gothic and Art Nouveau styles in a way that defies description. The interior floods with coloured light through forest-like stone columns — one of the most awe-inspiring spaces ever created.",
+    "images": [], "bestTimeToVisit": "Mar–May, Sep–Nov", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Barcelona El Prat", "code": "BCN", "distanceKm": 18, "travelTime": "35m Aerobus" },
+      "nearestRailways": [
+        { "name": "Sagrada Família Metro", "distanceKm": 0.1, "travelTime": "2 min walk", "lines": ["Metro L2 (Purple)", "Metro L5 (Blue)"] },
+        { "name": "Barcelona Sants Station", "distanceKm": 3, "travelTime": "8 min Metro", "lines": ["L5 Blue Line"] }
+      ],
+      "localTransport": ["Metro L2/L5", "Bus 19/33/34", "Tourist Bus", "Taxi"],
+      "travelTimeFromCapital": "2h 30m from Madrid by AVE high-speed train",
+      "byAir": "Fly to Barcelona El Prat (BCN). Take the Aerobus (35 min, €6.75) to Plaça de Catalunya, then Metro L2 (4 stops to Sagrada Família). Total journey: ~55 minutes.",
+      "byTrain": "Madrid to Barcelona Santa Llúcia or Sants by AVE (2h 30m). From Sants take Metro L5 to Sagrada Família (8 min). Renfe tickets from €25.",
+      "byRoad": "A-2 motorway from Madrid (630 km, 5.5h drive). Paid parking scarce near the basilica — park at Sants station and take Metro."
+    },
+    "stay": [
+      { "type": "Budget", "name": "Hostels in Gràcia district", "description": "Lively neighbourhood 10 min walk", "priceRange": "€25–€55/night", "perDay": "€35", "bookingLink": "" },
+      { "type": "Mid-range", "name": "Boutique hotels near Eixample", "description": "Modernisme architecture district, closest to the basilica", "priceRange": "€120–€200/night", "perDay": "€160", "bookingLink": "" },
+      { "type": "Luxury", "name": "Hotel Arts / Mandarin Oriental", "description": "5-star seafront and city-centre luxury", "priceRange": "€350–€800/night", "perDay": "€500", "bookingLink": "" }
+    ],
+    "food": [
+      { "name": "Pan con Tomate", "type": "Catalan Classic", "avgCost": "€3–€5" },
+      { "name": "Paella at La Barceloneta", "type": "Seafood", "avgCost": "€18–€35" },
+      { "name": "Patatas Bravas", "type": "Tapas", "avgCost": "€5–€9" },
+      { "name": "Crema Catalana", "type": "Dessert", "avgCost": "€5–€8" }
+    ],
+    "estimatedCost": { "entryFee": "€26 adult (timed ticket, book weeks ahead)",
+      "budget": { "perDay": "€60–€80", "includes": "Hostel + tapas + Metro" },
+      "midRange": { "perDay": "€150–€200", "includes": "Hotel + restaurants + taxi" },
+      "luxury": { "perDay": "€400+", "includes": "5-star + private guide + fine dining" }
+    },
+    "contact": { "touristOffice": "Turisme de Barcelona", "phone": "+34-93-285-3832", "website": "https://sagradafamilia.org/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/es/barcelona.html", "flights": "https://www.skyscanner.com/", "trains": "https://www.renfe.com/" }
+  },
+  {
+    "id": "seed-es-2", "name": "Alhambra Palace", "country": "Spain", "city": "Granada",
+    "category": "Historical", "lat": 37.1770, "lng": -3.5882,
+    "description": "A 13th-century Moorish palace complex set on a hilltop overlooking Granada, with intricate geometric tilework, reflecting pools, and latticed stucco corridors that are among the greatest achievements of Islamic architecture. The Generalife gardens are magical at dusk. Book tickets months in advance — only 6,600 visitors per day.",
+    "images": [], "bestTimeToVisit": "Mar–May, Sep–Nov", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Federico García Lorca Granada Airport", "code": "GRX", "distanceKm": 15, "travelTime": "20 min taxi" },
+      "nearestRailways": [
+        { "name": "Granada Railway Station", "distanceKm": 2.5, "travelTime": "10 min taxi", "lines": ["Renfe regional to Antequera (AVE connection to Madrid 3.5h)"] }
+      ],
+      "localTransport": ["Bus C3 (Alhambra line from Cathedral)", "Taxi", "Walk uphill from Plaza Nueva (25 min)"],
+      "travelTimeFromCapital": "4h from Madrid by bus / 3.5h train via Antequera-Santa Ana AVE",
+      "byAir": "Fly to Granada (GRX) or Malaga (AGP, 130 km, 1.5h bus). Bus Alsa from Malaga airport to Granada bus station (2h, €12). Then taxi or Bus C3 to Alhambra.",
+      "byTrain": "Madrid Atocha → Antequera-Santa Ana (AVE 2h) → Granada (regional, 1h 15m). Total 3.5h. Alternatively, direct bus from Madrid (4h, €25). Book Alhambra tickets months ahead — they sell out.",
+      "byRoad": "From Madrid via A-4/A-44 (430 km, 4h). Limited parking near Alhambra — use Parking Alhambra (€2/hour) or park in city and take Bus C3."
+    },
+    "estimatedCost": { "entryFee": "€19 adult (Nasrid Palaces timed entry — book months ahead)",
+      "budget": { "perDay": "€50–€75", "includes": "Hostel + tapas (Granada tapas are free with drinks!) + bus" },
+      "midRange": { "perDay": "€130–€200", "includes": "Hotel + Alhambra + flamenco show" },
+      "luxury": { "perDay": "€400+", "includes": "Parador de Granada (inside Alhambra) + private guide" }
+    },
+    "food": [
+      { "name": "Free tapas with drinks", "type": "Granada Tradition (unique in Spain!)", "avgCost": "€0 with €2.50 drink" },
+      { "name": "Tortilla española", "type": "Spanish Classic", "avgCost": "€4–€8" },
+      { "name": "Churros con chocolate", "type": "Breakfast", "avgCost": "€3–€5" }
+    ],
+    "contact": { "touristOffice": "Granada Tourism", "phone": "+34-958-247-128", "website": "https://www.granadatur.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/es/granada.html", "flights": "https://www.vueling.com/", "trains": "https://www.renfe.com/" }
+  },
+  {
+    "id": "seed-gb-1", "name": "Scottish Highlands & Glencoe", "country": "United Kingdom", "city": "Glencoe, Highland",
+    "category": "Nature", "lat": 56.6832, "lng": -4.9865,
+    "description": "The most dramatic landscape in the British Isles — a wide glacially-carved valley of dark mountains and waterfalls that appear to have been torn from the earth. The Three Sisters peaks reflected in the river at golden hour are among the most photographed scenes in Scotland. A must-drive on the A82 from Glasgow.",
+    "images": [], "bestTimeToVisit": "May–Sep (summer) or Feb (snow)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Glasgow International", "code": "GLA", "distanceKm": 130, "travelTime": "1h 45m by car" },
+      "nearestRailways": [
+        { "name": "Rannoch Station", "distanceKm": 45, "travelTime": "40 min drive", "lines": ["West Highland Line (Glasgow–Mallaig)"] },
+        { "name": "Crianlarich Station", "distanceKm": 40, "travelTime": "35 min drive", "lines": ["West Highland Line"] }
+      ],
+      "localTransport": ["Car hire (essential)", "CityLink 916 Bus (Glasgow–Fort William)", "Shearings coach tours"],
+      "travelTimeFromCapital": "2h from Edinburgh by car or 3.5h by bus+walk",
+      "byAir": "Fly to Glasgow (GLA) or Inverness (INV). From Glasgow rent a car or take CityLink bus 916 to Glencoe village (2h 30m, £15). The West Highland Line train is scenic but stops 40min drive away.",
+      "byTrain": "Glasgow Queen Street to Rannoch or Bridge of Orchy on the West Highland Line (one of the world's most scenic train journeys). Then taxi or prearranged pickup to Glencoe (45 min).",
+      "byRoad": "A82 from Glasgow (130 km, 1h 45m). Road passes through Glencoe itself — pull into viewpoint layby just past Glencoe village. The old road is even more scenic and less crowded."
+    },
+    "estimatedCost": { "entryFee": "Free (open landscape)",
+      "budget": { "perDay": "£60–£90", "includes": "Hostel/camping + pub lunch + petrol" },
+      "midRange": { "perDay": "£150–£220", "includes": "B&B + restaurant + car hire share" },
+      "luxury": { "perDay": "£300–£500", "includes": "Castle hotel + private guide + whisky tour" }
+    },
+    "food": [
+      { "name": "Scottish Venison Stew", "type": "Traditional", "avgCost": "£14–£20" },
+      { "name": "Cullen Skink (smoked haddock soup)", "type": "Scottish Classic", "avgCost": "£8–£14" },
+      { "name": "Cranachan (raspberry cream dessert)", "type": "Dessert", "avgCost": "£6–£10" }
+    ],
+    "contact": { "touristOffice": "Visit Scotland Glencoe", "phone": "+44-1855-811307", "website": "https://www.visitscotland.com/", "email": "", "emergencyNumber": "999" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.skyscanner.com/", "trains": "https://www.scotrail.co.uk/" }
+  },
+  {
+    "id": "seed-de-1", "name": "Neuschwanstein Castle", "country": "Germany", "city": "Hohenschwangau, Bavaria",
+    "category": "Historical", "lat": 47.5576, "lng": 10.7498,
+    "description": "The fairy-tale castle that inspired Walt Disney's Sleeping Beauty Castle — a 19th-century Romanesque Revival palace built by King Ludwig II on a rugged cliff above the Bavarian Alps. The panoramic view from Marienbrücke bridge (a 20-minute uphill walk) is one of the most photographed scenes in Germany. Book timed entry 6 weeks ahead in summer.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Munich International", "code": "MUC", "distanceKm": 120, "travelTime": "1h 50m by train+bus" },
+      "nearestRailways": [
+        { "name": "Füssen Station", "distanceKm": 5, "travelTime": "15 min bus", "lines": ["Bayerische Oberlandbahn from Munich Hauptbahnhof"] },
+        { "name": "Munich Hauptbahnhof", "distanceKm": 115, "travelTime": "2h train to Füssen", "lines": ["Regional Express RE9"] }
+      ],
+      "localTransport": ["Bus 78 (Füssen–Hohenschwangau)", "Horse-drawn carriage", "Taxi from Füssen"],
+      "travelTimeFromCapital": "2h from Munich by train + bus",
+      "byAir": "Fly to Munich (MUC). S1/S8 S-Bahn to Munich Hbf (40 min), then RE9 Regional Express to Füssen (2h), then Bus 78 to Hohenschwangau (15 min). Total 3h from airport.",
+      "byTrain": "Munich Hauptbahnhof to Füssen by RE9 (2h, €30 Bayernticket covers entire journey). From Füssen Bus 78 every 15–20 min to castle car park. Walk 30 min uphill or take horse carriage.",
+      "byRoad": "A96 Munich–Lindau then B17 south to Hohenschwangau (120 km, 1h 30m). Paid parking at Alpsee Karree car park (€7)."
+    },
+    "estimatedCost": { "entryFee": "€15 adult timed ticket (book online)",
+      "budget": { "perDay": "€60–€90", "includes": "Hostel in Füssen + day trip + bratwurst lunch" },
+      "midRange": { "perDay": "€150–€200", "includes": "Hotel + castle + Bavarian restaurant" },
+      "luxury": { "perDay": "€400+", "includes": "Schlosshotel Lisl + private tour + helicopter view" }
+    },
+    "food": [
+      { "name": "Käsespätzle (cheese noodles)", "type": "Bavarian Classic", "avgCost": "€9–€14" },
+      { "name": "Weisswurst (white sausage)", "type": "Traditional Breakfast", "avgCost": "€7–€12" },
+      { "name": "Apfelstrudel", "type": "Dessert", "avgCost": "€5–€8" }
+    ],
+    "contact": { "touristOffice": "Tourismusverband Allgäu", "phone": "+49-8362-939050", "website": "https://www.neuschwanstein.de/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.skyscanner.com/", "trains": "https://www.bahn.com/" }
+  },
+  {
+    "id": "seed-tr-1", "name": "Cappadocia Hot Air Balloons", "country": "Turkey", "city": "Göreme, Nevşehir",
+    "category": "Adventure", "lat": 38.6431, "lng": 34.8289,
+    "description": "The most surreal landscape in the world — thousands of ancient volcanic rock chimneys, cave dwellings, and underground cities carved from soft tuff rock over millennia. Floating over it at sunrise in a hot air balloon with 100 other balloons glowing in the dawn sky is one of travel's truly unmissable experiences. Underground cities (Derinkuyu) once sheltered 20,000 people.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Nov", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Nevşehir Kapadokya Airport", "code": "NAV", "distanceKm": 40, "travelTime": "45 min shuttle" },
+      "nearestRailways": [
+        { "name": "Kayseri Railway Station", "distanceKm": 80, "travelTime": "1h 30m bus", "lines": ["Turkish State Railways (TCDD) — from Ankara/Istanbul"] },
+        { "name": "Niğde Railway Station", "distanceKm": 85, "travelTime": "1h 30m bus", "lines": ["TCDD Southern Line"] }
+      ],
+      "localTransport": ["Dolmuş minibus", "ATV quad bikes", "Horse trekking", "Rental car", "Shuttle bus"],
+      "travelTimeFromCapital": "4h from Ankara by bus / 1h by flight",
+      "byAir": "Fly to Nevşehir (NAV) or Kayseri (ASR) — both have connections from Istanbul. Havaş/Süha shuttle meets all flights to Göreme (45 min, 120TL). Alternatively fly Istanbul to Kayseri and take 1h bus.",
+      "byTrain": "Istanbul Haydarpaşa to Kayseri overnight by Erciyes Express (12h, budget option). From Kayseri otogar (bus terminal) hourly coaches to Göreme (90 min, 60TL).",
+      "byRoad": "From Ankara: E88/D260 to Nevşehir (300 km, 3.5h). From Istanbul: D100 via Ankara (740 km, 8h). Road into Göreme valley is narrow and dramatic — worth arriving in daylight."
+    },
+    "estimatedCost": { "entryFee": "Free (open valleys) · Balloon flight: €150–€250",
+      "budget": { "perDay": "€40–€60", "includes": "Cave hostel + local pide + ATV hire" },
+      "midRange": { "perDay": "€100–€160", "includes": "Cave hotel + balloon + restaurant" },
+      "luxury": { "perDay": "€300–€600", "includes": "Premium cave suite + private balloon + Turkish hammam" }
+    },
+    "food": [
+      { "name": "Testi Kebab (clay pot kebab)", "type": "Cappadocian Specialty", "avgCost": "€10–€16" },
+      { "name": "Manti (Turkish dumplings)", "type": "Traditional", "avgCost": "€5–€9" },
+      { "name": "Gözleme (stuffed flatbread)", "type": "Street Food", "avgCost": "€2–€4" },
+      { "name": "Lokum (Turkish delight)", "type": "Sweet", "avgCost": "€3–€8/box" }
+    ],
+    "contact": { "touristOffice": "Göreme Tourist Information", "phone": "+90-384-271-2558", "website": "https://www.goreme.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/region/tr/cappadocia.html", "flights": "https://www.turkishairlines.com/", "trains": "https://www.tcdd.gov.tr/" }
+  },
+  {
+    "id": "seed-is-1", "name": "Northern Lights & Golden Circle", "country": "Iceland", "city": "Þingvellir / Geysir / Gullfoss",
+    "category": "Nature", "lat": 64.2559, "lng": -20.6015,
+    "description": "The Golden Circle is Iceland's most famous day route — three world-class natural wonders within 300 km of Reykjavik: Þingvellir National Park (where two tectonic plates meet), the Great Geysir spouting every 5–10 minutes, and Gullfoss waterfall roaring into a canyon. In winter add the Northern Lights. In summer add the midnight sun. Iceland simply cannot disappoint.",
+    "images": [], "bestTimeToVisit": "Jun–Aug (midnight sun) or Nov–Feb (Northern Lights)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Keflavík International", "code": "KEF", "distanceKm": 50, "travelTime": "45 min to Reykjavik" },
+      "nearestRailways": [],
+      "localTransport": ["Flybus (airport–Reykjavik)", "Rental car (4WD recommended)", "Guided day tour from Reykjavik", "Reykjavik Excursions bus"],
+      "travelTimeFromCapital": "1h 30m from Reykjavik by car",
+      "byAir": "Fly to Keflavík (KEF) — excellent connections from London, Amsterdam, Copenhagen. Flybus to Reykjavik BSÍ (50 min, 3,600 ISK). All Golden Circle tours depart from Reykjavik.",
+      "byTrain": "Iceland has no railways. All land transport is by road.",
+      "byRoad": "From Reykjavik: Route 36 to Þingvellir (50 km), then Route 365 to Geysir (60 km), then Route 35 to Gullfoss (10 km). Classic anti-clockwise loop. Rent a 4WD — F-roads require it."
+    },
+    "estimatedCost": { "entryFee": "Free (Þingvellir National Park pass: ISK 750 for parking)",
+      "budget": { "perDay": "€100–€140", "includes": "Hostel in Reykjavik + bus tour + self-catering" },
+      "midRange": { "perDay": "€200–€300", "includes": "Guesthouse + guided tour + restaurant" },
+      "luxury": { "perDay": "€500–€1000", "includes": "Luxury lodge + private guide + snowmobile/helicopter" }
+    },
+    "food": [
+      { "name": "Skyr with blueberries", "type": "Icelandic Dairy", "avgCost": "ISK 500–900" },
+      { "name": "Lamb Soup (Kjötsúpa)", "type": "Traditional Icelandic", "avgCost": "ISK 2,000–3,500" },
+      { "name": "Plokkfiskur (fish stew)", "type": "Seafood", "avgCost": "ISK 2,500–4,000" }
+    ],
+    "contact": { "touristOffice": "Visit Iceland", "phone": "+354-522-4979", "website": "https://www.visiticeland.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.icelandair.com/", "trains": "" }
+  },
+  {
+    "id": "seed-id-1", "name": "Bali Tegalalang Rice Terraces", "country": "Indonesia", "city": "Ubud, Bali",
+    "category": "Nature", "lat": -8.4316, "lng": 115.2799,
+    "description": "Centuries-old subak irrigation terraces cascading down a valley north of Ubud — a UNESCO cultural landscape where water temples and community farming have coexisted for 1,000 years. Sunrise reveals layers of green, gold, and mist. Combine with Ubud's art market, Monkey Forest, and traditional Kecak dance performances in the evening.",
+    "images": [], "bestTimeToVisit": "Apr–Oct (dry season)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Ngurah Rai International (Bali)", "code": "DPS", "distanceKm": 45, "travelTime": "1h 15m by car" },
+      "nearestRailways": [],
+      "localTransport": ["Grab/Gojek app", "Scooter hire (IDR 60,000/day)", "Private driver (IDR 400,000/day)", "Bemo shared minivan"],
+      "travelTimeFromCapital": "N/A — Bali is the destination. 1h 15m from Ngurah Rai airport by car.",
+      "byAir": "Fly to Ngurah Rai Bali (DPS) — major hub with direct flights from Singapore, Kuala Lumpur, Sydney, and many Asian cities. Grab taxi from airport to Ubud takes 1h–1h30m (IDR 250,000–350,000).",
+      "byTrain": "No train in Bali. Inter-island: PELNI ferry from Java (Banyuwangi) to Gilimanuk, Bali (45 min crossing), then 3h drive to Ubud.",
+      "byRoad": "From Kuta/Seminyak: North via bypass road to Ubud (1h), then north on Jl. Raya Tegalalang (30 min). Total 1h 30m from south Bali. Hire a scooter for maximum flexibility."
+    },
+    "estimatedCost": { "entryFee": "IDR 50,000 (swing photo IDR 150,000 extra)",
+      "budget": { "perDay": "IDR 300,000–500,000 (~$18–30)", "includes": "Guesthouse + warung meals + scooter" },
+      "midRange": { "perDay": "IDR 800,000–1,500,000 (~$50–90)", "includes": "Boutique villa + restaurant + driver" },
+      "luxury": { "perDay": "IDR 3,000,000–8,000,000 (~$180–480)", "includes": "Luxury villa + private chef + spa" }
+    },
+    "food": [
+      { "name": "Nasi Goreng (fried rice)", "type": "Indonesian Classic", "avgCost": "IDR 20,000–50,000" },
+      { "name": "Babi Guling (Bali suckling pig)", "type": "Balinese Specialty", "avgCost": "IDR 40,000–80,000" },
+      { "name": "Lawar (mixed vegetable dish)", "type": "Traditional Balinese", "avgCost": "IDR 20,000–40,000" },
+      { "name": "Jamu (herbal drink)", "type": "Traditional Wellness", "avgCost": "IDR 10,000–20,000" }
+    ],
+    "contact": { "touristOffice": "Bali Tourism Office", "phone": "+62-361-222387", "website": "https://www.balitourismboard.org/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/region/id/bali.html", "flights": "https://www.airasia.com/", "trains": "" }
+  },
+  {
+    "id": "seed-vn-1", "name": "Ha Long Bay", "country": "Vietnam", "city": "Quảng Ninh Province",
+    "category": "Nature", "lat": 20.9101, "lng": 107.1839,
+    "description": "A UNESCO World Heritage seascape of 1,969 limestone karst islands rising from emerald waters in the Gulf of Tonkin. Kayaking through sea caves, watching the sunrise from a junk boat deck with mist swirling through the pinnacles, and swimming in hidden lagoons — Ha Long Bay delivers on every front. The 2-night cruise is the classic way to experience it properly.",
+    "images": [], "bestTimeToVisit": "Oct–Apr (dry season, clear skies)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Noi Bai International (Hanoi)", "code": "HAN", "distanceKm": 160, "travelTime": "3h by road" },
+      "nearestRailways": [
+        { "name": "Hanoi Railway Station", "distanceKm": 155, "travelTime": "No direct train to Ha Long", "lines": ["Train to Hanoi, then bus"] }
+      ],
+      "localTransport": ["Cruise boat (essential)", "Seaplane from Hanoi (45 min)", "Ha Long Express bus from Hanoi (3h)", "Fansipan bus"],
+      "travelTimeFromCapital": "3h from Hanoi by road/bus",
+      "byAir": "Fly to Hanoi (HAN). From airport take Vietnam Airlines seaplane (Hai Au) to Ha Long (45 min, $150) or Ha Long Express bus from Hanoi Old Quarter (3h, $8). The seaplane gives an aerial view of the bay.",
+      "byTrain": "No direct train to Ha Long. Train to Hanoi then bus transfer to Ha Long port.",
+      "byRoad": "Hanoi to Ha Long City: National Route 18 (160 km, 2.5–3h). Board cruise from Tuan Chau Marina or Hon Gai Port. Most cruise operators provide Hanoi pickup."
+    },
+    "estimatedCost": { "entryFee": "Included in cruise price (bay entry fee ~VND 340,000/adult)",
+      "budget": { "perDay": "$35–$60", "includes": "Budget 2-day cruise including meals" },
+      "midRange": { "perDay": "$80–$150", "includes": "Mid-range junk + all meals + kayaking" },
+      "luxury": { "perDay": "$300–$600", "includes": "Premium cruise + private cabin + spa + seafood dining" }
+    },
+    "food": [
+      { "name": "Cha Muc (squid cake)", "type": "Ha Long Specialty", "avgCost": "VND 50,000–120,000" },
+      { "name": "Oysters on the boat", "type": "Fresh Seafood", "avgCost": "VND 80,000–200,000" },
+      { "name": "Pho Bo (beef noodle soup)", "type": "Vietnamese Classic", "avgCost": "VND 30,000–70,000" }
+    ],
+    "contact": { "touristOffice": "Quảng Ninh Tourism", "phone": "+84-203-3620-928", "website": "https://www.halongbay.com.vn/", "email": "", "emergencyNumber": "113" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.vietnamairlines.com/", "trains": "https://dsvn.vn/" }
+  },
+  {
+    "id": "seed-np-1", "name": "Everest Base Camp Trek", "country": "Nepal", "city": "Solukhumbu District",
+    "category": "Adventure", "lat": 28.0026, "lng": 86.8528,
+    "description": "The world's most famous trek — a 12–14 day journey through Sherpa villages, rhododendron forests, and high glacial moraines to stand at 5,364m in the shadow of the world's highest mountain. The views of Ama Dablam, Lhotse, and Everest itself are impossible to prepare for. EBC is not just a trek — it is a complete transformation of perspective.",
+    "images": [], "bestTimeToVisit": "Mar–May, Sep–Nov", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Tenzing-Hillary Airport (Lukla)", "code": "LUA", "distanceKm": 65, "travelTime": "45 min flight from Kathmandu" },
+      "nearestRailways": [],
+      "localTransport": ["Twin Otter flight (Kathmandu–Lukla)", "Helicopter charter", "Foot trail only (no roads to EBC)"],
+      "travelTimeFromCapital": "45 min flight from Kathmandu to Lukla + 12 days trek",
+      "byAir": "Fly to Tribhuvan International (KTM), Kathmandu. Book the Kathmandu–Lukla mountain flight (40 min, $200–$400 return) — one of the world's most spectacular short flights. Tara Air and Summit Air operate daily (weather-dependent).",
+      "byTrain": "Nepal has very limited rail. No train option for EBC — flight to Lukla is the only practical access.",
+      "byRoad": "Kathmandu to Salleri by jeep (8–10h), then trek 3 extra days to Namche Bazar. This is the budget alternative but very rough road."
+    },
+    "estimatedCost": { "entryFee": "Sagarmatha National Park: NPR 3,000 (~$22) + TIMS permit NPR 2,000",
+      "budget": { "perDay": "$35–$55", "includes": "Teahouse bed + dal bhat meals + guide share" },
+      "midRange": { "perDay": "$80–$130", "includes": "Better teahouse + all meals + licensed guide" },
+      "luxury": { "perDay": "$300–$600", "includes": "Luxury camp + private guide + porter + helicopter safety option" }
+    },
+    "food": [
+      { "name": "Dal Bhat (lentil rice plate)", "type": "Nepali Staple (unlimited refills!)", "avgCost": "NPR 700–1,200" },
+      { "name": "Sherpa Stew", "type": "High-altitude Warming Dish", "avgCost": "NPR 600–1,000" },
+      { "name": "Tibetan Bread with honey", "type": "Trail Breakfast", "avgCost": "NPR 300–500" },
+      { "name": "Butter tea (po cha)", "type": "Traditional Sherpa Drink", "avgCost": "NPR 100–200" }
+    ],
+    "contact": { "touristOffice": "Nepal Tourism Board", "phone": "+977-1-4256909", "website": "https://www.welcomenepal.com/", "email": "info@ntb.org.np", "emergencyNumber": "100" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.taraair.com/", "trains": "" }
+  },
+  {
+    "id": "seed-ch-1", "name": "Matterhorn & Zermatt", "country": "Switzerland", "city": "Zermatt, Valais",
+    "category": "Nature", "lat": 45.9766, "lng": 7.6586,
+    "description": "The most recognizable mountain silhouette on Earth — a perfect pyramid of rock and ice rising 4,478m above the car-free village of Zermatt. In summer, hike to Gornergrat (3,089m) for the panoramic view of 29 four-thousand-metre peaks. In winter it becomes one of Europe's finest ski resorts with year-round skiing on the Theodul glacier.",
+    "images": [], "bestTimeToVisit": "Jun–Sep (hiking) or Dec–Mar (skiing)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Geneva International", "code": "GVA", "distanceKm": 220, "travelTime": "3h 10m by train" },
+      "nearestRailways": [
+        { "name": "Zermatt Station", "distanceKm": 0.5, "travelTime": "1 min walk", "lines": ["Matterhorn Gotthard Bahn from Visp/Brig"] },
+        { "name": "Visp Station", "distanceKm": 45, "travelTime": "1h by cog railway", "lines": ["MGBahn — connection to mainline Switzerland"] }
+      ],
+      "localTransport": ["Electric taxis (cars banned)", "Cog railway up to Gornergrat", "Gondolas/cable cars", "Horse-drawn carriages"],
+      "travelTimeFromCapital": "3h from Zurich by train / 3h 10m from Geneva",
+      "byAir": "Fly to Geneva (GVA) or Zurich (ZRH). From Geneva: direct Swiss Federal Railways to Visp (2h 10m), then Matterhorn Gotthard Bahn to Zermatt (1h). Swiss Travel Pass covers all trains.",
+      "byTrain": "Zermatt is car-free — train is the ONLY way in. Zurich HB → Bern → Visp → Zermatt (3h, CHF 70). A journey itself worth experiencing through Swiss mountain scenery.",
+      "byRoad": "Drive to Täsch (5 km below Zermatt) and park (CHF 15/day). Shuttle train to Zermatt (12 min, CHF 8.60 return). No private cars allowed in Zermatt."
+    },
+    "estimatedCost": { "entryFee": "Gornergrat Railway: CHF 94 return",
+      "budget": { "perDay": "CHF 120–180", "includes": "Hostel + supermarket + free hiking" },
+      "midRange": { "perDay": "CHF 250–400", "includes": "Hotel + gondola + mountain restaurant" },
+      "luxury": { "perDay": "CHF 700–1,500", "includes": "5-star hotel + private guide + helicopter to summit" }
+    },
+    "food": [
+      { "name": "Cheese Fondue", "type": "Swiss Classic", "avgCost": "CHF 28–45" },
+      { "name": "Raclette", "type": "Valais Specialty", "avgCost": "CHF 30–50" },
+      { "name": "Rösti (Swiss potato cake)", "type": "Traditional", "avgCost": "CHF 15–25" }
+    ],
+    "contact": { "touristOffice": "Zermatt Tourism", "phone": "+41-27-966-8100", "website": "https://www.zermatt.ch/", "email": "info@zermatt.ch", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/ch/zermatt.html", "flights": "https://www.swiss.com/", "trains": "https://www.sbb.ch/" }
+  },
+  {
+    "id": "seed-mx-1", "name": "Chichen Itza", "country": "Mexico", "city": "Yucatán",
+    "category": "Historical", "lat": 20.6843, "lng": -88.5678,
+    "description": "The ancient Mayan city that dominated the Yucatán Peninsula for centuries — named a New Seven Wonder of the World. The 30-metre El Castillo pyramid aligns with the sun so precisely that on the spring equinox a serpent shadow descends its steps. Equally unmissable: the Great Ball Court, Temple of Warriors, and the Sacred Cenote. Visit before 10am to avoid peak crowds.",
+    "images": [], "bestTimeToVisit": "Nov–Feb (cooler/drier)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Cancún International", "code": "CUN", "distanceKm": 195, "travelTime": "2h 30m by bus" },
+      "nearestRailways": [
+        { "name": "Pisté (Chichen Itza) on Tren Maya", "distanceKm": 3, "travelTime": "5 min taxi", "lines": ["Tren Maya (Palenque–Cancún, opening 2024)"] },
+        { "name": "Valladolid Station", "distanceKm": 43, "travelTime": "45 min bus", "lines": ["Tren Maya"] }
+      ],
+      "localTransport": ["ADO Bus from Cancún/Mérida/Valladolid", "Colectivo shared taxi", "Tren Maya", "Tour bus"],
+      "travelTimeFromCapital": "2h 30m from Cancún / 2h from Mérida by bus",
+      "byAir": "Fly to Cancún (CUN) — excellent connections worldwide. ADO first-class bus Cancún to Chichen Itza (2h 30m, $13 USD). Or fly to Mérida (MID) — 2h bus.",
+      "byTrain": "The Tren Maya now stops at Pisté (Chichen Itza) — one of the most important new rail links in Latin America. From Cancún or Mérida (1.5–2h).",
+      "byRoad": "Cancún to Chichen Itza via Federal Highway 180D (195 km, 2h). Toll highway (~$12). Mérida to Chichen Itza 120 km (1.5h). Large car park at the site (200 MXN)."
+    },
+    "estimatedCost": { "entryFee": "MXN 619 ($35) + INAH federal fee MXN 80",
+      "budget": { "perDay": "$40–$60", "includes": "Hostel in Valladolid + ruins + cenote swim" },
+      "midRange": { "perDay": "$100–$160", "includes": "Hotel near site + guide + lunch" },
+      "luxury": { "perDay": "$300+", "includes": "Private guide + hacienda hotel + sunset dinner" }
+    },
+    "food": [
+      { "name": "Cochinita Pibil (slow-roasted pork)", "type": "Yucatán Specialty", "avgCost": "MXN 60–120" },
+      { "name": "Sopa de Lima (lime soup)", "type": "Traditional Mayan", "avgCost": "MXN 50–100" },
+      { "name": "Papadzules (egg tacos in pumpkin sauce)", "type": "Pre-Hispanic Dish", "avgCost": "MXN 60–100" }
+    ],
+    "contact": { "touristOffice": "Yucatán Tourism Board", "phone": "+52-999-930-3760", "website": "https://www.yucatan.travel/", "email": "", "emergencyNumber": "911" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.aeromexico.com/", "trains": "https://www.trenesdemexico.com/" }
+  },
+  {
+    "id": "seed-pt-1", "name": "Sintra Royal Palaces", "country": "Portugal", "city": "Sintra, Lisbon District",
+    "category": "Historical", "lat": 38.7875, "lng": -9.3906,
+    "description": "A UNESCO World Heritage fairytale town of pastel-coloured palaces, romantic gardens, and medieval Moorish castles tumbling down a forested mountain ridge just 40 minutes from Lisbon. The candy-pink Pena Palace, the Arab-influenced Quinta da Regaleira with its initiation well, and the Moorish Castle ruins are all within walking distance of each other.",
+    "images": [], "bestTimeToVisit": "Mar–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Lisbon Humberto Delgado", "code": "LIS", "distanceKm": 50, "travelTime": "1h 15m by metro+train" },
+      "nearestRailways": [
+        { "name": "Sintra Station", "distanceKm": 1.5, "travelTime": "5 min walk", "lines": ["CP Sintra Line from Lisboa Oriente/Rossio (40 min, €2.30)"] }
+      ],
+      "localTransport": ["Tuk-tuk", "Bus 434 (circular palace route)", "Taxi", "Uber"],
+      "travelTimeFromCapital": "40 min from Lisbon by train",
+      "byAir": "Fly to Lisbon (LIS). Metro Red Line to Oriente (10 min), then CP train to Sintra (40 min, €2.30). Total under 1h from airport. Trains run every 20 minutes.",
+      "byTrain": "From Lisbon Rossio or Oriente: CP Sintra Line direct to Sintra (40–50 min, €2.30). The Cascais–Sintra day trip is one of Europe's great train day-trips.",
+      "byRoad": "Lisbon to Sintra via IC19 (30 km, 40 min). Parking near Pena Palace is limited and expensive — train is strongly preferred."
+    },
+    "estimatedCost": { "entryFee": "Pena Palace: €14 / Quinta da Regaleira: €8 / Moorish Castle: €10",
+      "budget": { "perDay": "€50–€80", "includes": "Day trip from Lisbon hostel + 2 palaces + pastéis" },
+      "midRange": { "perDay": "€120–€180", "includes": "Boutique hotel + all palaces + restaurant" },
+      "luxury": { "perDay": "€400+", "includes": "Tivoli Palácio de Seteais (historic hotel) + private guide" }
+    },
+    "food": [
+      { "name": "Travesseiros de Sintra (almond cream pastry)", "type": "Sintra Specialty", "avgCost": "€2–€3 each" },
+      { "name": "Bacalhau à Brás (salt cod scrambled eggs)", "type": "Portuguese Classic", "avgCost": "€12–€18" },
+      { "name": "Pastel de Nata (custard tart)", "type": "Iconic Portuguese Pastry", "avgCost": "€1.20–€2" }
+    ],
+    "contact": { "touristOffice": "Sintra Tourism", "phone": "+351-21-923-1157", "website": "https://www.visitsintra.travel/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/pt/sintra.html", "flights": "https://www.flytap.com/", "trains": "https://www.cp.pt/" }
+  },
+  {
+    "id": "seed-hr-1", "name": "Plitvice Lakes National Park", "country": "Croatia", "city": "Lika-Senj County",
+    "category": "Nature", "lat": 44.8654, "lng": 15.6219,
+    "description": "Sixteen terraced lakes connected by over 90 thundering waterfalls in a primeval beech and pine forest — a UNESCO World Heritage site so beautiful it barely looks real. The turquoise colour of the water changes shade with every shift in light due to the mineral content. Wooden boardwalks take you through and over the waterfalls. Croatia's most visited attraction.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Zagreb International Airport", "code": "ZAG", "distanceKm": 130, "travelTime": "1.5h by car" },
+      "nearestRailways": [
+        { "name": "Gornji Vakuf / Ogulin Station", "distanceKm": 50, "travelTime": "45 min car (no practical rail)", "lines": ["Zagreb–Split rail line (stops 50 km away — car needed)"] }
+      ],
+      "localTransport": ["Direct bus from Zagreb (2h)", "Direct bus from Split (3h)", "Rental car", "Park shuttle boat and train (free inside park)"],
+      "travelTimeFromCapital": "2h from Zagreb by direct bus",
+      "byAir": "Fly to Zagreb (ZAG) or Split (SPU). Direct bus from Zagreb main bus station to Plitvice Lakes (2h, HRK 100–150). From Split bus station direct to Plitvice (3.5h, HRK 120). Buses stop at Entrance 1 and 2.",
+      "byTrain": "No train station at Plitvice. Bus is the primary public transport. Train Zagreb→Gospić stops 40 km away — impractical without a car.",
+      "byRoad": "Zagreb to Plitvice via A1 motorway south (130 km, 1.5h — exit at Plitvice). Split to Plitvice via A1 north (230 km, 2.5h). Large paid car parks at Entrance 1 (upper lakes) and Entrance 2 (lower lakes, most popular)."
+    },
+    "estimatedCost": { "entryFee": "Summer peak: HRK 250–300 (~€33–40) · Off-season: HRK 80–100",
+      "budget": { "perDay": "€50–€80", "includes": "Hostel in Grabovac + park entry + self-catering" },
+      "midRange": { "perDay": "€150–€230", "includes": "Hotel near entrance + park + restaurant" },
+      "luxury": { "perDay": "€400+", "includes": "Hotel Jezero (inside park) + private guide" }
+    },
+    "food": [
+      { "name": "Janjetina (roast lamb)", "type": "Croatian Traditional", "avgCost": "€12–€22" },
+      { "name": "Strukli (cheese pastry)", "type": "Croatian Classic", "avgCost": "€5–€9" }
+    ],
+    "contact": { "touristOffice": "Plitvice Lakes NP", "phone": "+385-53-751-015", "website": "https://www.np-plitvicka-jezera.hr/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.skyscanner.com/", "trains": "" }
+  },
+  {
+    "id": "seed-ca-1", "name": "Banff National Park", "country": "Canada", "city": "Banff, Alberta",
+    "category": "Nature", "lat": 51.1784, "lng": -115.5708,
+    "description": "Canada's oldest and most iconic national park — a 6,641 km² wilderness of turquoise glacial lakes, snow-capped Rocky Mountain peaks, and abundant wildlife. Lake Louise and Moraine Lake are the most photographed scenes in Canada. In winter, world-class skiing on Sunshine Village and Lake Louise slopes. Wildlife viewing (grizzly bears, moose, elk) is almost guaranteed year-round.",
+    "images": [], "bestTimeToVisit": "Jun–Sep (lakes) or Dec–Mar (skiing)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Calgary International", "code": "YYC", "distanceKm": 128, "travelTime": "1h 30m by road" },
+      "nearestRailways": [
+        { "name": "Banff Train Station (VIA Rail)", "distanceKm": 1, "travelTime": "5 min walk", "lines": ["VIA Rail Canadian (Toronto–Vancouver — 3x/week, not daily)"] },
+        { "name": "Calgary Station", "distanceKm": 128, "travelTime": "No direct train service to Banff", "lines": [""] }
+      ],
+      "localTransport": ["Roam Transit (Banff town bus)", "Banff Gondola", "Lake Louise shuttle (summer)", "Rental car (strongly recommended)"],
+      "travelTimeFromCapital": "1h 30m from Calgary by road / 4h from Edmonton",
+      "byAir": "Fly to Calgary (YYC). Take Banff Airporter shuttle (1h 30m, CAD $74 one way) or rent a car at the airport. Car rental is strongly recommended to reach Lake Louise and Moraine Lake.",
+      "byTrain": "VIA Rail's Canadian transcontinental train stops at Banff 3x/week (Toronto to Vancouver). Spectacular mountain journey but limited scheduling.",
+      "byRoad": "Calgary to Banff via Trans-Canada Highway (128 km, 1h 30m). National Park entry: CAD $25/vehicle/day. Moraine Lake road (2h drive north of Banff) requires early arrival or shuttle reservation."
+    },
+    "estimatedCost": { "entryFee": "CAD $25/vehicle/day (or Discovery Pass CAD $75/year)",
+      "budget": { "perDay": "CAD $80–$130", "includes": "Hostel + cooking own food + hiking free trails" },
+      "midRange": { "perDay": "CAD $250–$400", "includes": "Hotel + gondola + restaurant + car" },
+      "luxury": { "perDay": "CAD $700–$1,500", "includes": "Fairmont Banff Springs + private guide + helicopter tour" }
+    },
+    "food": [
+      { "name": "Elk Burger", "type": "Canadian Wild Game", "avgCost": "CAD $20–$28" },
+      { "name": "Alberta beef steak", "type": "Canadian Classic", "avgCost": "CAD $35–$60" },
+      { "name": "Beaver Tails (fried pastry)", "type": "Canadian Street Food", "avgCost": "CAD $8–$12" },
+      { "name": "Poutine", "type": "Canadian Comfort Food", "avgCost": "CAD $12–$18" }
+    ],
+    "contact": { "touristOffice": "Banff & Lake Louise Tourism", "phone": "+1-403-762-8421", "website": "https://www.banfflakelouise.com/", "email": "", "emergencyNumber": "911" },
+    "bookingLinks": { "hotels": "https://www.booking.com/region/ca/banff-national-park.html", "flights": "https://www.aircanada.com/", "trains": "https://www.viarail.ca/" }
+  },
+  {
+    "id": "seed-ar-1", "name": "Iguazú Falls", "country": "Argentina", "city": "Puerto Iguazú, Misiones",
+    "category": "Nature", "lat": -25.6953, "lng": -54.4367,
+    "description": "The largest waterfall system on Earth — 275 individual falls stretching 2.7 km across the Iguazú River on the Argentina-Brazil border. The Garganta del Diablo (Devil's Throat) drops 82 metres and roars so loud it can be heard kilometres away. Eleanor Roosevelt reportedly said 'Poor Niagara!' upon first seeing it. Visit both the Argentine (more immersive) and Brazilian (panoramic overview) sides.",
+    "images": [], "bestTimeToVisit": "Mar–May, Aug–Nov", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Cataratas del Iguazú Airport", "code": "IGR", "distanceKm": 20, "travelTime": "30 min taxi" },
+      "nearestRailways": [],
+      "localTransport": ["Taxi from Puerto Iguazú town", "Ecological Train (inside Argentine park)", "Bus from Puerto Iguazú to park entrance", "Boat ride to waterfall base"],
+      "travelTimeFromCapital": "2h flight from Buenos Aires Aeroparque (AEP)",
+      "byAir": "Fly Buenos Aires Aeroparque (AEP) to Iguazú (IGR) — 2h, ~$80–150 USD. Aerolíneas Argentinas and LATAM operate daily. Taxi from IGR to park or Puerto Iguazú town (30 min, ARS 3,000). Most visitors fly — the bus from Buenos Aires takes 18h.",
+      "byTrain": "No train to Puerto Iguazú. Buenos Aires overnight bus (18–20h, ARS 8,000–15,000 by Cama class) is the budget land option. Fly is strongly recommended.",
+      "byRoad": "From Buenos Aires via RN 14 (1,300 km, 18h). From Posadas: RN 12 (300 km, 4h). Car park at Argentine park entrance (ARS 2,000). From Brazilian side: cross Tancredo Neves Bridge to Foz do Iguaçu."
+    },
+    "estimatedCost": { "entryFee": "Argentine side: ARS 5,000 (~$15 USD) · Brazilian side: BRL 100 (~$20 USD)",
+      "budget": { "perDay": "$40–$60", "includes": "Hostel in Puerto Iguazú + one park side + meals" },
+      "midRange": { "perDay": "$100–$160", "includes": "Hotel + both park sides + boat ride" },
+      "luxury": { "perDay": "$350+", "includes": "Gran Meliá Iguazú (inside Argentine park) + private guide" }
+    },
+    "food": [
+      { "name": "Asado (Argentine BBQ)", "type": "Argentine Classic", "avgCost": "ARS 3,000–8,000" },
+      { "name": "Empanadas", "type": "Street Food", "avgCost": "ARS 300–600 each" },
+      { "name": "Dulce de leche pancakes", "type": "Argentine Dessert", "avgCost": "ARS 800–1,500" }
+    ],
+    "contact": { "touristOffice": "Iguazú Tourism", "phone": "+54-3757-491-477", "website": "https://www.iguazuargentina.com/", "email": "", "emergencyNumber": "911" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/ar/puerto-iguazu.html", "flights": "https://www.aerolineas.com.ar/", "trains": "" }
+  },
+  {
+    "id": "seed-cn-1", "name": "Zhangjiajie Avatar Mountains", "country": "China", "city": "Zhangjiajie, Hunan",
+    "category": "Nature", "lat": 29.3260, "lng": 110.4350,
+    "description": "The real-world inspiration for the floating Hallelujah Mountains in the film Avatar — thousands of sandstone pillar mountains draped in cloud, subtropical forest, and waterfalls rising from the mist. The world's longest glass-bottomed bridge (430m) and the Tianmen Mountain glass walkway suspended over a 1,400m void make Zhangjiajie as thrilling as it is beautiful.",
+    "images": [], "bestTimeToVisit": "Apr–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Zhangjiajie Hehua Airport", "code": "DYG", "distanceKm": 30, "travelTime": "40 min taxi" },
+      "nearestRailways": [
+        { "name": "Zhangjiajie Railway Station", "distanceKm": 8, "travelTime": "20 min from park entrance", "lines": ["High-speed CRH from Changsha (2h 30m)"] },
+        { "name": "Changsha South Station", "distanceKm": 360, "travelTime": "2h 30m by high-speed train", "lines": ["G-series high-speed rail"] }
+      ],
+      "localTransport": ["Cable car (park internal)", "Eco-bus within park", "Shuttle from Zhangjiajie city", "Taxis outside park"],
+      "travelTimeFromCapital": "2h 30m from Changsha by high-speed train",
+      "byAir": "Fly to Zhangjiajie (DYG) — connections from Beijing, Shanghai, Guangzhou. Taxi from airport to park entrance (30 km, 40 min, CNY 80).",
+      "byTrain": "High-speed from Changsha South (CRH, 2h 30m, CNY 95) or overnight slow train from Guangzhou/Shanghai. From Zhangjiajie station take shuttle to Wulingyuan park entrance.",
+      "byRoad": "From Changsha (360 km, 4h by highway). From Zhangjiajie city to park: 30 km, 40 min by taxi (CNY 60–80)."
+    },
+    "estimatedCost": { "entryFee": "Zhangjiajie Forest Park: CNY 245/4 days · Cable cars: CNY 72 each",
+      "budget": { "perDay": "CNY 200–350 (~$28–48)", "includes": "Hostel in Wulingyuan + local food + park entry" },
+      "midRange": { "perDay": "CNY 600–1,000 (~$85–140)", "includes": "Hotel + cable cars + restaurant" },
+      "luxury": { "perDay": "CNY 2,000–5,000", "includes": "Tianmen Mountain Hotel + private guide + glass bridge experience" }
+    },
+    "food": [
+      { "name": "Xiangxi Bacon (smoked pork)", "type": "Hunan Specialty", "avgCost": "CNY 30–60" },
+      { "name": "Mao-style Braised Pork (Mao's Red Pork)", "type": "Hunan Classic", "avgCost": "CNY 40–80" },
+      { "name": "Wild mushroom hotpot", "type": "Mountain Specialty", "avgCost": "CNY 60–120" }
+    ],
+    "contact": { "touristOffice": "Zhangjiajie Tourism Bureau", "phone": "+86-744-8266-888", "website": "https://www.zhangjiajie.com.cn/", "email": "", "emergencyNumber": "110" },
+    "bookingLinks": { "hotels": "https://www.booking.com/", "flights": "https://www.airchina.com/", "trains": "https://www.12306.cn/" }
+  },
+  {
+    "id": "seed-ae-1", "name": "Burj Khalifa & Dubai Creek", "country": "UAE", "city": "Dubai",
+    "category": "City", "lat": 25.1972, "lng": 55.2744,
+    "description": "The world's tallest building at 828 metres defines the Dubai skyline — the observation decks on levels 124 and 148 give an unreal view of the desert city meeting the Arabian Gulf. But Dubai's real soul is the historic Creek district, the gold souk, and the fragrant spice market reached by abra (traditional wooden boat, AED 1). Juxtaposition of old and hyper-modern in one compact city.",
+    "images": [], "bestTimeToVisit": "Nov–Mar (comfortable temperatures)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Dubai International Airport", "code": "DXB", "distanceKm": 14, "travelTime": "25 min by Metro" },
+      "nearestRailways": [
+        { "name": "Burj Khalifa / Dubai Mall Metro", "distanceKm": 0.1, "travelTime": "2 min walk", "lines": ["Red Line (Rashidiya–UAE Exchange)"] },
+        { "name": "Business Bay Metro", "distanceKm": 0.8, "travelTime": "10 min walk", "lines": ["Red Line"] }
+      ],
+      "localTransport": ["Metro Red Line", "RTA Bus", "Dubai Tram", "Taxi", "Uber/Careem"],
+      "travelTimeFromCapital": "Abu Dhabi to Dubai: 1h 30m by road (130 km)",
+      "byAir": "Fly to Dubai International (DXB) — world's busiest airport. Metro Red Line from Terminal 1/3 direct to Burj Khalifa/Dubai Mall station (25 min, AED 5). No need for taxi.",
+      "byTrain": "Take the Metro Red Line from anywhere in Dubai. The 'Burj Khalifa/Dubai Mall' station exits directly into the Dubai Mall at the base of the tower.",
+      "byRoad": "Sheikh Zayed Road (E11) Financial Centre Road exit for Burj Khalifa. Valet parking at Dubai Mall (AED 20–50/hour). From Abu Dhabi: E11 highway (130 km, 1h 30m)."
+    },
+    "estimatedCost": { "entryFee": "At the Top (Level 124): AED 149 · At the Top Sky (Level 148): AED 379",
+      "budget": { "perDay": "AED 200–350 (~$55–95)", "includes": "Hostel + shawarma + Metro" },
+      "midRange": { "perDay": "AED 700–1,200 (~$190–325)", "includes": "Hotel + tower entry + restaurant" },
+      "luxury": { "perDay": "AED 2,000–8,000 (~$545–2,180)", "includes": "Armani Hotel + sunset observation + fine dining" }
+    },
+    "food": [
+      { "name": "Shawarma", "type": "Street Food", "avgCost": "AED 10–20" },
+      { "name": "Al Harees (wheat & meat)", "type": "Emirati Traditional", "avgCost": "AED 40–80" },
+      { "name": "Mezze platter", "type": "Arabic", "avgCost": "AED 60–120" }
+    ],
+    "contact": { "touristOffice": "Dubai Tourism", "phone": "+971-4-223-0000", "website": "https://www.visitdubai.com/", "email": "", "emergencyNumber": "999" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/ae/dubai.html", "flights": "https://www.emirates.com/", "trains": "" }
+  },
+  {
+    "id": "seed-za-1", "name": "Cape Town Table Mountain", "country": "South Africa", "city": "Cape Town, Western Cape",
+    "category": "Nature", "lat": -33.9575, "lng": 18.4040,
+    "description": "One of the New Seven Wonders of Nature — a flat-topped sandstone massif rising 1,086m directly above a world-class city on the southern tip of Africa. The cable car (or 2-hour Platteklip Gorge hike) delivers views of Cape Peninsula, Robben Island, and two oceans meeting. Combine with the Cape Winelands, Boulders Penguin Colony, and Cape of Good Hope.",
+    "images": [], "bestTimeToVisit": "Oct–Apr", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Cape Town International Airport", "code": "CPT", "distanceKm": 22, "travelTime": "35 min Uber" },
+      "nearestRailways": [
+        { "name": "Cape Town Central Station", "distanceKm": 5, "travelTime": "15 min Uber", "lines": ["Metrorail Western Cape (not recommended for tourists — use Uber)"] }
+      ],
+      "localTransport": ["Uber/Bolt (safest)", "MyCiTi Bus (City Bowl route)", "Table Mountain Aerial Cableway", "Hop-on Hop-off City Sightseeing bus"],
+      "travelTimeFromCapital": "Cape Town is the legislative capital. 2h from Johannesburg by flight.",
+      "byAir": "Fly to Cape Town (CPT) — direct from Johannesburg (2h), London, Frankfurt, Amsterdam, Dubai. Uber from airport to city/Table Mountain (35 min, R250–350). Metrorail is not recommended for tourists.",
+      "byTrain": "The Blue Train (luxury) and Rovos Rail run Johannesburg–Cape Town (27h, heritage experience). From Cape Town station take Uber to the cableway (5 km). MyCiTi Bus Route 107 also serves the area.",
+      "byRoad": "From Johannesburg via N1 (1,400 km, 14h). From George (Garden Route): N2 (440 km, 5h). Cable car is at the end of Tafelberg Road — paid parking available."
+    },
+    "stay": [
+      { "type": "Budget", "name": "Backpackers in De Waterkant / Gardens", "description": "Vibrant areas near the city bowl, 20 min from mountain", "priceRange": "R300–600/night", "perDay": "R450", "bookingLink": "" },
+      { "type": "Mid-range", "name": "Guesthouses in Tamboerskloof", "description": "Best neighbourhood for mountain access and city views", "priceRange": "R1,200–2,500/night", "perDay": "R1,800", "bookingLink": "" },
+      { "type": "Luxury", "name": "Ellerman House / The Silo Hotel", "description": "World-class luxury overlooking the harbour and mountain", "priceRange": "R8,000–30,000/night", "perDay": "R15,000", "bookingLink": "" }
+    ],
+    "estimatedCost": { "entryFee": "Aerial Cableway: R450 (~$25) return",
+      "budget": { "perDay": "R400–700 (~$22–38)", "includes": "Backpackers hostel + hike up free + street food" },
+      "midRange": { "perDay": "R1,500–2,500 (~$82–137)", "includes": "Guesthouse + cableway + restaurant" },
+      "luxury": { "perDay": "R5,000+ (~$275+)", "includes": "Ellerman House + private guide + wine estate dinner" }
+    },
+    "food": [
+      { "name": "Braai (South African BBQ)", "type": "National Tradition", "avgCost": "R80–200" },
+      { "name": "Bobotie (spiced minced meat bake)", "type": "Cape Malay Classic", "avgCost": "R120–200" },
+      { "name": "Snoek fish braai", "type": "Cape Town Specialty", "avgCost": "R100–180" }
+    ],
+    "contact": { "touristOffice": "Cape Town Tourism", "phone": "+27-21-487-6800", "website": "https://www.capetown.travel/", "email": "", "emergencyNumber": "10111" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/za/cape-town.html", "flights": "https://www.flysaa.com/", "trains": "" }
+  },
+  {
+    "id": "seed-lk-1", "name": "Sigiriya Rock Fortress", "country": "Sri Lanka", "city": "Sigiriya, Central Province",
+    "category": "Historical", "lat": 7.9572, "lng": 80.7600,
+    "description": "A 5th-century palace and fortress complex built atop a 200-metre volcanic rock column rising from the Sri Lankan jungle — considered one of the best-preserved urban planning examples from the ancient world. The spiral iron staircase leads past ancient fresco galleries of heavenly maidens to the lion paw entrance and the palace ruins above. The view across the jungle is extraordinary.",
+    "images": [], "bestTimeToVisit": "Dec–Apr", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Bandaranaike International Airport, Colombo", "code": "CMB", "distanceKm": 170, "travelTime": "4h by car" },
+      "nearestRailways": [
+        { "name": "Habarana Railway Station", "distanceKm": 15, "travelTime": "30 min tuk-tuk", "lines": ["Sri Lanka Railways Colombo–Batticaloa line (3.5h from Colombo Fort)"] }
+      ],
+      "localTransport": ["Tuk-tuk from Sigiriya village (essential)", "Rental car", "Tourist bus from Colombo/Kandy", "Bicycle hire"],
+      "travelTimeFromCapital": "4h from Colombo by car / 3h from Kandy",
+      "byAir": "Fly to Colombo (CMB). From Bandaranaike Airport take highway to Sigiriya — 4h drive or tourist bus (LKR 3,000–6,000 per person). Alternatively fly Colombo–Sigiriya by helicopter charter (1h).",
+      "byTrain": "Colombo Fort → Habarana by Intercity Express (3.5h, LKR 200–500). From Habarana railway station take tuk-tuk to Sigiriya (15 km, 30 min, LKR 500–800). Scenic hill country train via Kandy is a longer but beautiful alternative.",
+      "byRoad": "From Colombo via A1 to Kandy then B37/A6 to Sigiriya (170 km, 4h). From Kandy via A9/B37 (90 km, 2.5h). Tuk-tuks available from Sigiriya village entrance to rock base (LKR 100–200)."
+    },
+    "estimatedCost": { "entryFee": "USD 30 foreign tourists (LKR 50 locals)",
+      "budget": { "perDay": "$25–$45", "includes": "Guesthouse + rice & curry + tuk-tuk" },
+      "midRange": { "perDay": "$80–$150", "includes": "Boutique hotel + site entry + driver" },
+      "luxury": { "perDay": "$300+", "includes": "Water Garden Sigiriya (luxury resort at rock base) + private guide" }
+    },
+    "food": [
+      { "name": "Rice & Curry (with 6–8 side dishes)", "type": "Sri Lankan Staple", "avgCost": "LKR 300–800" },
+      { "name": "Kottu Roti (chopped flatbread stir-fry)", "type": "Sri Lankan Street Food", "avgCost": "LKR 400–700" },
+      { "name": "King Coconut water", "type": "Natural Drink", "avgCost": "LKR 100–200" }
+    ],
+    "contact": { "touristOffice": "Sri Lanka Tourism", "phone": "+94-11-243-7059", "website": "https://www.srilanka.travel/", "email": "", "emergencyNumber": "119" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/lk/sigiriya.html", "flights": "https://www.srilankan.com/", "trains": "https://www.railway.gov.lk/" }
+  },
+  {
+    "id": "seed-gb-2", "name": "Stonehenge", "country": "United Kingdom", "city": "Wiltshire, England",
+    "category": "Historical", "lat": 51.1789, "lng": -1.8262,
+    "description": "The most famous prehistoric monument on Earth — a ring of massive standing stones erected 5,000 years ago whose purpose and method of construction remain debated by archaeologists. The summer solstice sunrise aligns perfectly through the stone circle as it has for millennia. Surprisingly remote and atmospheric when visited at opening time before coaches arrive.",
+    "images": [], "bestTimeToVisit": "Apr–Sep", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "London Heathrow", "code": "LHR", "distanceKm": 135, "travelTime": "1.5h by train + bus" },
+      "nearestRailways": [
+        { "name": "Salisbury Railway Station", "distanceKm": 16, "travelTime": "30 min Stonehenge Tour bus", "lines": ["South Western Railway from London Waterloo (90 min, £30–40)"] }
+      ],
+      "localTransport": ["Stonehenge Tour Bus from Salisbury (every 30 min, £16 return)", "Taxi from Salisbury", "Rental car"],
+      "travelTimeFromCapital": "90 min from London Waterloo to Salisbury + 30 min Stonehenge bus",
+      "byAir": "Fly to Heathrow (LHR) or Bristol (BRS). From London Waterloo: South Western Railway to Salisbury (90 min), then Stonehenge Tour bus (30 min, £16 return, includes audio guide).",
+      "byTrain": "London Waterloo → Salisbury (SWT, 90 min, £30–40). From Salisbury station walk 5 min to Stonehenge Tour bus stop. Buses depart every 30 min. This combo is the easiest day trip from London.",
+      "byRoad": "From London via M3 then A303 (140 km, 2h depending on A303 traffic — can be slow in summer). Large English Heritage car park opposite the site (£20, includes entry voucher)."
+    },
+    "estimatedCost": { "entryFee": "£22 adult (book online, includes audio guide)",
+      "budget": { "perDay": "£60–£90", "includes": "Day trip from London + train + site entry" },
+      "midRange": { "perDay": "£150–£200", "includes": "Salisbury B&B overnight + Stone Circle access at dawn" },
+      "luxury": { "perDay": "£500+", "includes": "Private after-hours Stone Circle access + helicopter from London" }
+    },
+    "food": [
+      { "name": "Ploughman's Lunch (cheese + bread)", "type": "English Pub Classic", "avgCost": "£9–£14" },
+      { "name": "Cream Tea (scones + clotted cream)", "type": "English Tradition", "avgCost": "£8–£14" }
+    ],
+    "contact": { "touristOffice": "English Heritage", "phone": "+44-370-333-1181", "website": "https://www.english-heritage.org.uk/stonehenge", "email": "", "emergencyNumber": "999" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/gb/salisbury.html", "flights": "https://www.skyscanner.com/", "trains": "https://www.nationalrail.co.uk/" }
+  },
+  {
+    "id": "seed-id-2", "name": "Borobudur Temple", "country": "Indonesia", "city": "Magelang, Central Java",
+    "category": "Historical", "lat": -7.6079, "lng": 110.2038,
+    "description": "The world's largest Buddhist temple — a 9th-century mandala of 2 million stone blocks rising in 10 levels across a hilltop, decorated with 2,672 relief panels and 504 Buddha statues. Watching the sunrise from the highest stupa platform as mist lifts from the surrounding volcanoes (Merapi visible on clear days) is a deeply moving spiritual experience.",
+    "images": [], "bestTimeToVisit": "Apr–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Yogyakarta International Airport (YIA)", "code": "YIA", "distanceKm": 42, "travelTime": "50 min shuttle" },
+      "nearestRailways": [
+        { "name": "Yogyakarta (Tugu) Station", "distanceKm": 40, "travelTime": "1h bus/taxi", "lines": ["Argo Lawu/Argo Wilis from Jakarta (8h)", "Sancaka from Surabaya (5h)"] }
+      ],
+      "localTransport": ["Tourist shuttle from Yogyakarta (IDR 150,000)", "Grab taxi", "Ojek (motorbike taxi)", "Rental car with driver"],
+      "travelTimeFromCapital": "8h from Jakarta by train to Yogyakarta, then 1h to Borobudur",
+      "byAir": "Fly to Yogyakarta (YIA or JOG). Tourist shuttle from YIA airport to Borobudur (50 min, IDR 150,000) or from Yogyakarta city (1h, IDR 100,000). Book sunrise ticket (5am entry) separately.",
+      "byTrain": "Jakarta Gambir → Yogyakarta Tugu by Argo Lawu (8h, IDR 400,000–700,000 Executive class). From Yogyakarta station take shared shuttle or Grab to Borobudur (40 km, 1h).",
+      "byRoad": "From Yogyakarta city via Jl. Magelang north (40 km, 1h). From Solo: 90 km, 2h. Large paid car park at temple complex entrance."
+    },
+    "estimatedCost": { "entryFee": "IDR 350,000 (~$22) foreign tourists · Sunrise package IDR 500,000",
+      "budget": { "perDay": "IDR 350,000–600,000 (~$22–38)", "includes": "Guesthouse + temple + warung meals" },
+      "midRange": { "perDay": "IDR 900,000–1,500,000 (~$57–95)", "includes": "Hotel + sunrise + driver" },
+      "luxury": { "perDay": "IDR 3,000,000+ (~$190+)", "includes": "Amanjiwo resort (view of Borobudur) + private guide" }
+    },
+    "food": [
+      { "name": "Nasi Gudeg (jackfruit rice)", "type": "Yogyakarta Specialty", "avgCost": "IDR 15,000–35,000" },
+      { "name": "Sate Ayam (chicken satay)", "type": "Indonesian Classic", "avgCost": "IDR 25,000–60,000" }
+    ],
+    "contact": { "touristOffice": "Borobudur National Tourism Authority", "phone": "+62-293-788-266", "website": "https://borobudurpark.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/id/borobudur.html", "flights": "https://www.lionair.co.id/", "trains": "https://kai.id/" }
+  },
+  {
+    "id": "seed-vn-2", "name": "Hội An Ancient Town", "country": "Vietnam", "city": "Hội An, Quảng Nam",
+    "category": "Cultural", "lat": 15.8801, "lng": 108.3380,
+    "description": "The best-preserved ancient trading port in Southeast Asia — a UNESCO World Heritage town of yellow-walled merchant houses, Japanese covered bridge, and Chinese assembly halls from the 15th–19th century. At night the Old Town glows with silk lanterns reflected in the Thu Bon River. The tailors here can make a custom-fit suit in 24 hours, and the local cuisine (Cao Lầu, White Rose dumplings) is uniquely delicious.",
+    "images": [], "bestTimeToVisit": "Feb–Aug", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Da Nang International Airport", "code": "DAD", "distanceKm": 30, "travelTime": "45 min taxi/Grab" },
+      "nearestRailways": [
+        { "name": "Da Nang Railway Station", "distanceKm": 30, "travelTime": "45 min Grab taxi", "lines": ["Reunification Express (Hanoi–Ho Chi Minh City mainline — stops at Da Nang)"] }
+      ],
+      "localTransport": ["Grab from Da Nang (best option)", "Bicycle hire in Old Town (VND 50,000/day)", "Cyclo rickshaw", "Thu Bon River boat"],
+      "travelTimeFromCapital": "1h flight from Hanoi / 30 min flight from Ho Chi Minh City",
+      "byAir": "Fly to Da Nang (DAD) — direct from Hanoi (1h), HCMC (1h), Singapore, Bangkok. Grab taxi Da Nang Airport to Hội An (30 km, 45 min, VND 250,000–350,000). Most hotels arrange pickup.",
+      "byTrain": "Reunification Express: Hanoi to Da Nang (16h, VND 300,000–700,000 sleeper), HCMC to Da Nang (17h). From Da Nang station take Grab to Hội An (45 min). Train is a scenic option, not the fastest.",
+      "byRoad": "Da Nang to Hội An: 30 km south via National Route 1 (45 min taxi). The scenic Marble Mountain route adds 20 min but passes through fascinating sculpture workshops."
+    },
+    "estimatedCost": { "entryFee": "Old Town Heritage Pass: VND 120,000 (5 landmark entries)",
+      "budget": { "perDay": "VND 350,000–600,000 (~$14–24)", "includes": "Guesthouse + Cao Lầu + bicycle hire" },
+      "midRange": { "perDay": "VND 1,200,000–2,500,000 (~$48–100)", "includes": "Boutique hotel + cooking class + restaurant" },
+      "luxury": { "perDay": "VND 5,000,000+ (~$200+)", "includes": "Four Seasons Nam Hai + private tour + tailored suit" }
+    },
+    "food": [
+      { "name": "Cao Lầu (noodle dish unique to Hội An)", "type": "Hội An Signature — made only with local well water", "avgCost": "VND 40,000–80,000" },
+      { "name": "White Rose Dumplings (Bánh Bao Vạc)", "type": "Hội An Specialty", "avgCost": "VND 30,000–60,000" },
+      { "name": "Bánh Mì from Phượng bakery", "type": "World-famous Street Food", "avgCost": "VND 25,000–35,000" }
+    ],
+    "contact": { "touristOffice": "Hội An Tourist Information Centre", "phone": "+84-235-3910-927", "website": "https://www.hoianworldheritage.org.vn/", "email": "", "emergencyNumber": "113" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/vn/hoi-an.html", "flights": "https://www.bambooairways.com/", "trains": "https://dsvn.vn/" }
+  },
+  {
+    "id": "seed-is-2", "name": "Blue Lagoon Geothermal Spa", "country": "Iceland", "city": "Grindavík, Reykjanes",
+    "category": "Nature", "lat": 63.8804, "lng": -22.4495,
+    "description": "Iceland's most iconic experience — a vast outdoor geothermal pool of milky-blue, silica-rich water at 37–39°C set in a lava field, operating year-round including in the snow. The steam, the blue-white water, and the surrounding volcanic landscape create a scene unlike anywhere else on Earth. Book online well in advance — timed entry is mandatory and slots sell out weeks ahead.",
+    "images": [], "bestTimeToVisit": "Year-round (winter snow is magical)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Keflavík International Airport", "code": "KEF", "distanceKm": 22, "travelTime": "20 min by car/bus" },
+      "nearestRailways": [],
+      "localTransport": ["Blue Lagoon Express bus from KEF (20 min, ISK 3,990)", "Flybus from Reykjavik (50 min)", "Rental car", "Private taxi"],
+      "travelTimeFromCapital": "50 min from Reykjavik by bus / 45 min by car",
+      "byAir": "Fly to Keflavík (KEF). The Blue Lagoon Express bus meets flights and goes directly to the Lagoon — perfect for a pre-departure dip before your outbound flight. 20 min, ISK 3,990.",
+      "byTrain": "Iceland has no railways. All transport is by road. The Lagoon's own bus service is the easiest and most popular option.",
+      "byRoad": "From Reykjavik: Route 41 then Route 43 (50 km, 45 min). From Keflavík Airport: Route 41 south (22 km, 20 min). Large free car park at the Lagoon."
+    },
+    "estimatedCost": { "entryFee": "Comfort entry: ISK 11,990 (~€80) · Premium: ISK 20,990 · Retreat: ISK 65,000",
+      "budget": { "perDay": "ISK 15,000–25,000 (~€100–170)", "includes": "Comfort entry + Reykjavik hostel + supermarket" },
+      "midRange": { "perDay": "ISK 35,000–60,000 (~€235–400)", "includes": "Guesthouse + Premium entry + restaurant" },
+      "luxury": { "perDay": "ISK 120,000+ (~€800+)", "includes": "Retreat Hotel at Blue Lagoon + spa suite" }
+    },
+    "food": [
+      { "name": "LAVA Restaurant (in-water bar)", "type": "Unique dining experience", "avgCost": "ISK 3,500–8,000" },
+      { "name": "Algae face mask (included in entry)", "type": "Spa Treatment", "avgCost": "Included" }
+    ],
+    "contact": { "touristOffice": "Blue Lagoon Iceland", "phone": "+354-420-8800", "website": "https://www.bluelagoon.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.bluelagoon.com/accommodation", "flights": "https://www.icelandair.com/", "trains": "" }
+  },
+  {
+    "id": "seed-tr-2", "name": "Pamukkale Cotton Castle", "country": "Turkey", "city": "Denizli Province",
+    "category": "Nature", "lat": 37.9203, "lng": 29.1195,
+    "description": "A surreal landscape of snow-white calcium travertine terraces cascading down a hillside, filled with warm turquoise thermal pools — nicknamed 'Cotton Castle' in Turkish. At the hilltop sits Hierapolis, a well-preserved Greco-Roman spa city. Swimming in the ancient pool among submerged Roman columns at the Antique Pool is one of the most unique bathing experiences in the world.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Denizli Çardak Airport", "code": "DNZ", "distanceKm": 65, "travelTime": "1h shuttle" },
+      "nearestRailways": [
+        { "name": "Denizli Railway Station", "distanceKm": 20, "travelTime": "30 min dolmuş minibus", "lines": ["TCDD from Istanbul (11h Pamukkale Express overnight)", "From Izmir (3h)"] }
+      ],
+      "localTransport": ["Dolmuş from Denizli (every 30 min, TL 15)", "Pamukkale village dolmuş", "Taxi", "Free shuttle within park"],
+      "travelTimeFromCapital": "7h from Ankara / 3h from Izmir by bus",
+      "byAir": "Fly to Denizli (DNZ) or Izmir (ADB, 3h bus). Havaş shuttle from DNZ airport to Denizli city (1h), then dolmuş to Pamukkale (30 min). Or fly to Bodrum/Izmir and take 3h intercity bus.",
+      "byTrain": "Istanbul Haydarpaşa → Denizli by Pamukkale Express overnight (11h, TL 150–300 sleeper). From Denizli station take dolmuş to Pamukkale village (20 km, 30 min). Comfortable overnight option.",
+      "byRoad": "From Izmir via D585 Aydın highway (300 km, 3h). From Bodrum via D330 (200 km, 2.5h). Pamukkale village has free parking — walk uphill to terraces (shoes must be removed at entrance)."
+    },
+    "estimatedCost": { "entryFee": "TL 900 (~€28) for both Pamukkale terraces + Hierapolis ruins",
+      "budget": { "perDay": "€30–€50", "includes": "Guesthouse in village + entry + local food" },
+      "midRange": { "perDay": "€90–€150", "includes": "Thermal hotel + Antique Pool + restaurant" },
+      "luxury": { "perDay": "€250+", "includes": "Thermacity Hotel + private guide + spa treatment" }
+    },
+    "food": [
+      { "name": "Gözleme (hand-rolled flatbread)", "type": "Village Specialty", "avgCost": "TL 60–120" },
+      { "name": "Kebab platter", "type": "Turkish Classic", "avgCost": "TL 200–400" }
+    ],
+    "contact": { "touristOffice": "Pamukkale Tourism", "phone": "+90-258-272-2077", "website": "https://www.pamukkale.gov.tr/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/tr/pamukkale.html", "flights": "https://www.turkishairlines.com/", "trains": "https://www.tcdd.gov.tr/" }
+  },
+  {
+    "id": "seed-pt-2", "name": "Algarve Sea Caves (Benagil)", "country": "Portugal", "city": "Lagoa, Algarve",
+    "category": "Beach", "lat": 37.0882, "lng": -8.4261,
+    "description": "The Benagil Cave is the most photographed sea cave in Europe — a cathedral-like limestone grotto accessible only by boat or swimming, with a circular skylight hole in the ceiling illuminating a private beach inside. The surrounding Algarve coastline features 150km of golden cliffs, turquoise Atlantic coves, and sea stacks that rank among the most beautiful coastal scenery in Europe.",
+    "images": [], "bestTimeToVisit": "May–Sep", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Faro International Airport", "code": "FAO", "distanceKm": 45, "travelTime": "45 min by car" },
+      "nearestRailways": [
+        { "name": "Faro Railway Station", "distanceKm": 45, "travelTime": "45 min car then bus", "lines": ["CP Algarve Line from Lisbon Oriente (3.5h Alfa Pendular)"] }
+      ],
+      "localTransport": ["Rental car (essential — Algarve needs a car)", "Local bus Portimão→Carvoeiro (Benagil nearby)", "Kayak/boat tour from Benagil beach"],
+      "travelTimeFromCapital": "3.5h from Lisbon by Alfa Pendular train to Faro, then 45 min car",
+      "byAir": "Fly to Faro (FAO). Car hire at airport is strongly recommended for Algarve — public transport is limited on the cliffs.",
+      "byTrain": "Lisbon Oriente → Faro by Alfa Pendular (3.5h, €30). From Faro station hire a car or take bus toward Lagos/Portimão. Benagil beach itself requires a car or local taxi.",
+      "byRoad": "Faro to Benagil via A22 Via do Infante (45 km, 45 min). From Lisbon via A2/A22 (280 km, 3h). Small car park at Benagil beach — arrive before 9am or walk 2.5 km from Carvoeiro."
+    },
+    "estimatedCost": { "entryFee": "Free beach · Boat tour to Benagil Cave: €15–€25 per person",
+      "budget": { "perDay": "€60–€90", "includes": "Hostel in Lagos + cave boat tour + beach day" },
+      "midRange": { "perDay": "€150–€230", "includes": "Guesthouse + car hire + seafood restaurant" },
+      "luxury": { "perDay": "€500+", "includes": "Conrad Algarve resort + private boat + fine dining" }
+    },
+    "food": [
+      { "name": "Cataplana de marisco (seafood pot)", "type": "Algarve Specialty", "avgCost": "€25–€45" },
+      { "name": "Grilled sardines (sardinhas assadas)", "type": "Portuguese Classic", "avgCost": "€10–€18" },
+      { "name": "Pastel de Nata", "type": "Portuguese Pastry", "avgCost": "€1.20–€2" }
+    ],
+    "contact": { "touristOffice": "Turismo do Algarve", "phone": "+351-289-800-400", "website": "https://www.visitalgarve.pt/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/region/pt/algarve.html", "flights": "https://www.flytap.com/", "trains": "https://www.cp.pt/" }
+  },
+  {
+    "id": "seed-mx-2", "name": "Tulum Ruins & Cenotes", "country": "Mexico", "city": "Tulum, Quintana Roo",
+    "category": "Historical", "lat": 20.2121, "lng": -87.4358,
+    "description": "The only Mayan walled city built on a cliff edge above the turquoise Caribbean — an ancient seaport whose pyramid temple appears to emerge directly from the sea. Below the ruins, the world's largest underwater cave system (Sistema Dos Ojos) offers unforgettable snorkeling and diving. The surrounding jungle hides hundreds of cenotes — sacred Mayan sinkholes with crystal-clear freshwater.",
+    "images": [], "bestTimeToVisit": "Nov–Apr", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Cancún International Airport", "code": "CUN", "distanceKm": 130, "travelTime": "1.5h by road" },
+      "nearestRailways": [
+        { "name": "Tulum Station (Tren Maya)", "distanceKm": 2, "travelTime": "5 min taxi", "lines": ["Tren Maya (Cancún–Playa del Carmen–Tulum, opened 2024)"] }
+      ],
+      "localTransport": ["Colectivo shared taxi (Playa del Carmen–Tulum, MXN 40, 40 min)", "ADO Bus from Cancún (2h)", "Rental car", "Tren Maya"],
+      "travelTimeFromCapital": "1.5h from Cancún by car or Tren Maya",
+      "byAir": "Fly to Cancún (CUN) — excellent connections worldwide. Take Tren Maya to Tulum (1.5h) or ADO bus (2h, $9 USD) or rental car via Hwy 307 (1.5h). Cancún Airport is a major hub.",
+      "byTrain": "Tren Maya now connects Cancún → Playa del Carmen → Tulum (~1.5h, comfortable air-conditioned train). Tulum station is 2 km from the ruins — short taxi/colectivo.",
+      "byRoad": "Cancún to Tulum via Federal Highway 307 south (130 km, 1.5h). Tulum ruins car park: MXN 100. Cenotes (Gran Cenote, Dos Ojos) are 3–7 km from town on Cobá road."
+    },
+    "estimatedCost": { "entryFee": "Ruins: MXN 95 (~$5) · Cenote entry: MXN 400–600 each",
+      "budget": { "perDay": "$45–$70", "includes": "Hostel + ruins + one cenote + tacos" },
+      "midRange": { "perDay": "$120–$200", "includes": "Eco-hotel + ruins + 2 cenotes + restaurant" },
+      "luxury": { "perDay": "$400+", "includes": "Papaya Playa Project or Azulik + private cenote tour" }
+    },
+    "food": [
+      { "name": "Cochinita Pibil tacos", "type": "Yucatán Specialty", "avgCost": "MXN 50–100" },
+      { "name": "Ceviche", "type": "Mexican Seafood", "avgCost": "MXN 100–180" },
+      { "name": "Agua de Jamaica (hibiscus tea)", "type": "Traditional Drink", "avgCost": "MXN 20–40" }
+    ],
+    "contact": { "touristOffice": "Tulum Tourist Information", "phone": "+52-984-871-2743", "website": "https://www.tulum.com/", "email": "", "emergencyNumber": "911" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/mx/tulum.html", "flights": "https://www.aeromexico.com/", "trains": "https://www.trensdemexico.com/" }
+  },
+  {
+    "id": "seed-hr-2", "name": "Dubrovnik Old City", "country": "Croatia", "city": "Dubrovnik",
+    "category": "Historical", "lat": 42.6410, "lng": 18.1110,
+    "description": "The 'Pearl of the Adriatic' — a perfectly preserved medieval walled city on a limestone peninsula jutting into the crystal-clear Adriatic Sea. Walking the 2km city walls at sunset, with the terracotta rooftops on one side and open sea on the other, is unforgettable. Game of Thrones fans will recognise it as King's Landing. Cable car to Mount Srđ gives the iconic aerial view.",
+    "images": [], "bestTimeToVisit": "May–Jun, Sep–Oct (avoid July–Aug peak)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Dubrovnik Airport (Čilipi)", "code": "DBV", "distanceKm": 22, "travelTime": "35 min Atlas Express bus" },
+      "nearestRailways": [],
+      "localTransport": ["Atlas bus (airport→Pile Gate, HRK 40)", "City Bus 1A/1B (Old Town loop)", "Water taxi", "JADROLINIJA ferry", "Uber/Taxi"],
+      "travelTimeFromCapital": "35 min from Split by plane / 4.5h by catamaran ferry from Split",
+      "byAir": "Fly to Dubrovnik (DBV) — direct from London, Amsterdam, Frankfurt, and most European cities. Atlas Express bus from airport to Pile Gate (Old Town entrance) runs every flight, 35 min, HRK 40.",
+      "byTrain": "Croatia's rail network does not reach Dubrovnik. From Zagreb or Split: take a bus (4–9h depending on origin) or fly. From Split: JADROLINIJA catamaran ferry (4.5h) is the most scenic option.",
+      "byRoad": "From Split via D8 Adriatic coastal road (230 km, 3.5h) — passes through Bosnia at Neum (bring passport). From Zagreb via A1 motorway to Split then D8 (600 km, 7h total). Cars are banned inside Old Town — park at Ilijina Glavica garage."
+    },
+    "estimatedCost": { "entryFee": "City Walls: HRK 200 (€27) adult",
+      "budget": { "perDay": "€70–€110", "includes": "Hostel outside Old Town + city walls + waterfront grill" },
+      "midRange": { "perDay": "€200–€350", "includes": "Old Town hotel + walls + island boat trip" },
+      "luxury": { "perDay": "€600+", "includes": "Villa Dubrovnik + private boat + fine dining" }
+    },
+    "food": [
+      { "name": "Grilled fish (brancin / orada)", "type": "Dalmatian Seafood", "avgCost": "€18–€35" },
+      { "name": "Peka (slow-cooked lamb under bell)", "type": "Traditional Croatian", "avgCost": "€18–€28" },
+      { "name": "Rozata (Croatian crème caramel)", "type": "Dubrovnik Dessert", "avgCost": "€6–€10" }
+    ],
+    "contact": { "touristOffice": "Dubrovnik Tourist Board", "phone": "+385-20-323-887", "website": "https://www.tzdubrovnik.hr/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/hr/dubrovnik.html", "flights": "https://www.skyscanner.com/", "trains": "" }
+  },
+  {
+    "id": "seed-np-2", "name": "Pokhara & Phewa Lake", "country": "Nepal", "city": "Pokhara, Gandaki Province",
+    "category": "Nature", "lat": 28.2096, "lng": 83.9555,
+    "description": "Nepal's adventure capital and most beautiful lakeside city — Phewa Lake's mirror reflection of Machhapuchhre (Fishtail Mountain) and the Annapurna range is one of the most stunning mountain-lake views anywhere. Paragliding from Sarangkot, sunrise walks, and the World Peace Pagoda are complemented by a relaxed lakeside cafe culture that makes Pokhara the perfect Himalayan rest stop.",
+    "images": [], "bestTimeToVisit": "Oct–Nov, Mar–Apr", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Pokhara Regional Airport", "code": "PKR", "distanceKm": 4, "travelTime": "15 min taxi" },
+      "nearestRailways": [],
+      "localTransport": ["Taxi", "Rickshaw", "Rental bicycle", "Boat on Phewa Lake (NPR 300/hr)", "Tourist bus to Kathmandu"],
+      "travelTimeFromCapital": "6h from Kathmandu by tourist bus / 25 min by domestic flight",
+      "byAir": "Fly Kathmandu (TIA) to Pokhara (PKR) by Buddha Air or Yeti Airlines (25 min, NPR 4,000–8,000). Or fly international to Kathmandu and connect. New Pokhara International Airport (scheduled for full commercial use) will add direct international flights.",
+      "byTrain": "Nepal has no rail service between Kathmandu and Pokhara. Take the tourist bus (6h, NPR 700–1,500) from Kathmandu's Thamel district — departs daily at 7am. Road is scenic through river valleys but winding.",
+      "byRoad": "From Kathmandu: Prithvi Highway (200 km, 6–7h). From Chitwan National Park: 3h. Tourist buses depart Thamel at 7am daily. Private car takes 5h. Road is improving but still winding mountain terrain."
+    },
+    "estimatedCost": { "entryFee": "World Peace Pagoda: Free · Phewa Lake boat: NPR 300/hr",
+      "budget": { "perDay": "NPR 1,500–3,000 (~$11–22)", "includes": "Lakeside guesthouse + dal bhat + boat" },
+      "midRange": { "perDay": "NPR 5,000–10,000 (~$37–75)", "includes": "Boutique hotel + paragliding + restaurant" },
+      "luxury": { "perDay": "NPR 25,000+ (~$185+)", "includes": "Tiger Mountain Pokhara Lodge + guided trek day" }
+    },
+    "food": [
+      { "name": "Dal Bhat (lentil rice, unlimited refills)", "type": "Nepali Staple", "avgCost": "NPR 300–600" },
+      { "name": "Newari Samay Baji (beaten rice platter)", "type": "Nepali Cultural Food", "avgCost": "NPR 400–700" },
+      { "name": "Apple cider (Pokhara specialty)", "type": "Local Produce", "avgCost": "NPR 200–400" }
+    ],
+    "contact": { "touristOffice": "Pokhara Tourism Council", "phone": "+977-61-465-709", "website": "https://www.welcomenepal.com/places-to-see/pokhara.html", "email": "", "emergencyNumber": "100" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/np/pokhara.html", "flights": "https://www.buddhaair.com/", "trains": "" }
+  },
+  {
+    "id": "seed-ca-2", "name": "Niagara Falls", "country": "Canada", "city": "Niagara Falls, Ontario",
+    "category": "Nature", "lat": 43.0896, "lng": -79.0849,
+    "description": "Three waterfalls at the border of Canada and the USA, collectively the highest flow rate of any waterfall on Earth — 6 million cubic feet of water per minute. The Horseshoe Falls is so powerful you can feel the ground vibrating. The Maid of the Mist boat ride takes you so close you get drenched. Visit the Canadian side for the panoramic view; the American side for the up-close experience.",
+    "images": [], "bestTimeToVisit": "Jun–Aug, Sep (fall colours)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Buffalo Niagara International (USA) / Toronto Pearson", "code": "BUF", "distanceKm": 40, "travelTime": "45 min car (BUF) / 1.5h car (YYZ)" },
+      "nearestRailways": [
+        { "name": "Niagara Falls VIA Rail Station", "distanceKm": 2, "travelTime": "10 min walk / 5 min taxi", "lines": ["VIA Rail Toronto–Niagara Falls (2h, CAD $25–45)"] }
+      ],
+      "localTransport": ["WEGO hop-on hop-off bus (both sides)", "Niagara Parks Trolley", "Taxi", "Hornblower / Maid of the Mist boat"],
+      "travelTimeFromCapital": "1.5h from Toronto by car / 2h by VIA Rail",
+      "byAir": "Fly to Toronto (YYZ, 1.5h drive) or Buffalo USA (BUF, 45 min drive). No commercial airport in Niagara. Go Transit runs weekend train Toronto Union → Niagara Falls (2h, $15).",
+      "byTrain": "VIA Rail Toronto Union → Niagara Falls (2h, CAD $25–45). GO Transit weekends (cheaper, 2h, CAD $15). Niagara Falls station is 2 km from the falls — WEGO bus or short walk to Table Rock viewpoint.",
+      "byRoad": "From Toronto: QEW Queen Elizabeth Way south (130 km, 1.5h). From New York City: I-90 West then I-190 (550 km, 6h). Rainbow Bridge to cross to Canadian side. Park at Niagara Falls State Park (USA) or Table Rock Complex (Canada)."
+    },
+    "estimatedCost": { "entryFee": "Viewpoints: Free · Hornblower boat: CAD $33 adult · WEGO bus: CAD $12",
+      "budget": { "perDay": "CAD $80–$130", "includes": "Budget motel + boat ride + WEGO bus" },
+      "midRange": { "perDay": "CAD $200–$350", "includes": "Falls-view hotel + Journey Behind the Falls + dinner" },
+      "luxury": { "perDay": "CAD $500+", "includes": "Sheraton/Marriott Falls-view suite + private dining" }
+    },
+    "food": [
+      { "name": "Poutine", "type": "Canadian Comfort Food", "avgCost": "CAD $12–18" },
+      { "name": "Niagara ice wine", "type": "Local Specialty", "avgCost": "CAD $30–80/bottle" }
+    ],
+    "contact": { "touristOffice": "Niagara Falls Tourism", "phone": "+1-905-356-6061", "website": "https://www.niagarafallstourism.com/", "email": "", "emergencyNumber": "911" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/ca/niagara-falls.html", "flights": "https://www.aircanada.com/", "trains": "https://www.viarail.ca/" }
+  },
+  {
+    "id": "seed-cn-2", "name": "Great Wall — Mutianyu Section", "country": "China", "city": "Huairou District, Beijing",
+    "category": "Historical", "lat": 40.4319, "lng": 116.5704,
+    "description": "The most dramatic and best-preserved section of the 21,000km Great Wall — a 2,000-year-old fortification snaking across forested mountain ridges northeast of Beijing. Mutianyu is preferred over Badaling for its authentic feel, fewer crowds, and cable car/toboggan options. The watchtowers every few hundred metres, the carved stone, and the sheer scale of this engineering achievement across impossible terrain are humbling.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Beijing Capital International Airport", "code": "PEK", "distanceKm": 80, "travelTime": "1.5h by car/taxi" },
+      "nearestRailways": [
+        { "name": "Huairou North Bus Terminal", "distanceKm": 0, "travelTime": "Transfer point — take Bus 916 from Dongzhimen", "lines": ["Subway Lines 2/13 to Dongzhimen → Bus 916 to Huairou (1.5h) → minibus to Mutianyu (30min)"] }
+      ],
+      "localTransport": ["Bus 916 from Dongzhimen (Beijing)", "Minibus from Huairou to Mutianyu", "Cable car at Mutianyu", "Toboggan (coming down)", "Hired car with driver (easiest)"],
+      "travelTimeFromCapital": "1.5h from central Beijing by car / 2.5h by public bus",
+      "byAir": "Fly to Beijing (PEK or PKX). From PEK take Airport Express to Dongzhimen (25 min), then Bus 916 to Huairou (1.5h, CNY 12), then minibus to Mutianyu (30 min, CNY 25). Or hire a car (CNY 400–600 return).",
+      "byTrain": "No direct train to Mutianyu. Take Beijing Subway to Dongzhimen station (Line 2 or 13), then Bus 916 express to Huairou North terminal. Walk to minibus stand for Mutianyu.",
+      "byRoad": "From Beijing Second Ring Road via G101 national highway north through Huairou district (80 km, 1.5h). Follow signs to Mutianyu — large free car park at the cable car base."
+    },
+    "estimatedCost": { "entryFee": "CNY 65 adult · Cable car up: CNY 100 · Toboggan down: CNY 100",
+      "budget": { "perDay": "CNY 300–500 (~$42–70)", "includes": "Hostel + bus + Wall entry + cable car" },
+      "midRange": { "perDay": "CNY 800–1,500 (~$110–210)", "includes": "Hotel + hired car + guide + restaurant" },
+      "luxury": { "perDay": "CNY 3,000+ (~$420+)", "includes": "Commune by the Great Wall resort + private Wall access" }
+    },
+    "food": [
+      { "name": "Jianbing (Chinese crêpe)", "type": "Beijing Street Breakfast", "avgCost": "CNY 10–18" },
+      { "name": "Zhajiangmian (noodles with pork sauce)", "type": "Beijing Classic", "avgCost": "CNY 25–50" },
+      { "name": "Peking Duck", "type": "Beijing Signature Dish", "avgCost": "CNY 100–300" }
+    ],
+    "contact": { "touristOffice": "Beijing Tourism Administration", "phone": "+86-10-6522-2991", "website": "https://www.visitbeijing.com.cn/", "email": "", "emergencyNumber": "110" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/cn/beijing.html", "flights": "https://www.airchina.com/", "trains": "https://www.12306.cn/" }
+  },
+  {
+    "id": "seed-de-2", "name": "Brandenburg Gate & Berlin", "country": "Germany", "city": "Berlin",
+    "category": "City", "lat": 52.5163, "lng": 13.3777,
+    "description": "The neoclassical gate that stood at the heart of the Cold War division — where JFK declared 'Ich bin ein Berliner' and Reagan demanded 'Tear down this wall.' Now a symbol of reunification, Berlin is Europe's most dynamic and culturally rich capital: the East Side Gallery (longest open-air gallery of Berlin Wall), Museum Island (UNESCO), and a nightlife and art scene that has no equal in the world.",
+    "images": [], "bestTimeToVisit": "Apr–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Berlin Brandenburg Airport", "code": "BER", "distanceKm": 35, "travelTime": "30 min S-Bahn" },
+      "nearestRailways": [
+        { "name": "Brandenburger Tor U-Bahn", "distanceKm": 0.2, "travelTime": "3 min walk", "lines": ["U55 (Hauptbahnhof–Brandenburger Tor)"] },
+        { "name": "Berlin Hauptbahnhof", "distanceKm": 1, "travelTime": "15 min walk", "lines": ["ICE from Hamburg (1.5h)", "Frankfurt (4h)", "Munich (4h)"] }
+      ],
+      "localTransport": ["U-Bahn U55", "S-Bahn", "Berlin Tram", "Bus 100/200 (tourist route)", "E-scooter"],
+      "travelTimeFromCapital": "Berlin IS the capital. 1.5h from Hamburg, 4h from Munich by ICE.",
+      "byAir": "Fly to Berlin Brandenburg (BER). Take FEX Express or S9 S-Bahn to Hauptbahnhof (30 min, €4.70). Brandenburg Gate is 1 km west on foot.",
+      "byTrain": "ICE from Hamburg Hbf (1.5h), Frankfurt (4h), Munich (4h) all arrive Berlin Hauptbahnhof — 1 km walk to Brandenburg Gate. Europe's finest rail hub.",
+      "byRoad": "A2 from Hanover/Ruhr, A9 from Munich, A24 from Hamburg all lead into Berlin. Park at Tiergarten underground car park (Straße des 17. Juni, 5 min walk to Gate)."
+    },
+    "estimatedCost": { "entryFee": "Free (Brandenburg Gate is open 24h)",
+      "budget": { "perDay": "€50–€80", "includes": "Hostel + döner + U-Bahn day pass" },
+      "midRange": { "perDay": "€150–€250", "includes": "Hotel + museums + restaurant" },
+      "luxury": { "perDay": "€500+", "includes": "Hotel Adlon Kempinski (facing Gate) + fine dining" }
+    },
+    "food": [
+      { "name": "Currywurst", "type": "Berlin Street Food", "avgCost": "€3–€5" },
+      { "name": "Döner Kebab", "type": "Berlin Classic", "avgCost": "€4–€7" },
+      { "name": "Berliner Pfannkuchen (doughnut)", "type": "Traditional Pastry", "avgCost": "€1.50–€3" }
+    ],
+    "contact": { "touristOffice": "Visit Berlin", "phone": "+49-30-25002-333", "website": "https://www.visitberlin.de/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/de/berlin.html", "flights": "https://www.lufthansa.com/", "trains": "https://www.bahn.com/" }
+  },
+  {
+    "id": "seed-es-3", "name": "Camino de Santiago", "country": "Spain", "city": "Santiago de Compostela, Galicia",
+    "category": "Adventure", "lat": 42.8805, "lng": -8.5456,
+    "description": "The world's most famous pilgrimage route — 800km walking path from the French Pyrenees to the Cathedral of Santiago de Compostela, completed by over 400,000 pilgrims per year. The Camino Francés route crosses wine regions, medieval villages, Roman bridges, and meseta plains. Whether walked for religious, spiritual, or athletic reasons, it consistently changes people's lives. The shortest qualifying route (Camino Portugués) is 117km.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep (avoid August crowds)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Santiago de Compostela Airport", "code": "SCQ", "distanceKm": 10, "travelTime": "20 min taxi (to finish/start point)" },
+      "nearestRailways": [
+        { "name": "Santiago de Compostela Station", "distanceKm": 1.5, "travelTime": "10 min walk", "lines": ["Renfe AVE from Madrid (6h)", "Regional from Porto (3.5h)"] }
+      ],
+      "localTransport": ["On foot (the whole point!)", "Taxi for gear transfers between stages", "Local buses between towns on the route", "Albergue (pilgrim hostel) shuttle to first stage"],
+      "travelTimeFromCapital": "6h from Madrid by AVE / 2.5h from Porto",
+      "byAir": "Fly to Santiago (SCQ) to END your Camino, or fly to Biarritz (BIQ)/Pamplona (PNA) to START the Camino Francés, or Porto (OPO) for the Portuguese route.",
+      "byTrain": "Renfe from Madrid Chamartín to Santiago (6h, AVE+regional, €50). From Porto Campanhã to Santiago via Vigo (3.5h, €15). Most pilgrims arrive in Saint-Jean-Pied-de-Port by overnight train from Paris/Bayonne.",
+      "byRoad": "From Madrid via A-6 motorway (640 km, 5.5h). Most pilgrims travel TO the starting point (Saint-Jean-Pied-de-Port, France or Sarria for the minimum 100km) not to Santiago directly."
+    },
+    "estimatedCost": { "entryFee": "Free path · Cathedral entry: Free · Pilgrim credential (credential card): €2",
+      "budget": { "perDay": "€30–€50", "includes": "Albergue bunk bed + pilgrim menu dinner + breakfast" },
+      "midRange": { "perDay": "€80–€130", "includes": "Private room + restaurants + laundry" },
+      "luxury": { "perDay": "€200+", "includes": "Parador hotels on route + luggage transfer service" }
+    },
+    "food": [
+      { "name": "Pulpo a feira (Galician octopus)", "type": "Galician Specialty", "avgCost": "€12–€20" },
+      { "name": "Pilgrim menu (3 courses + wine)", "type": "Camino Tradition", "avgCost": "€12–€15" },
+      { "name": "Tarta de Santiago (almond cake)", "type": "Santiago Dessert", "avgCost": "€4–€7" }
+    ],
+    "contact": { "touristOffice": "Pilgrim Office Santiago de Compostela", "phone": "+34-981-568-846", "website": "https://oficinadelperegrino.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/es/santiago-de-compostela.html", "flights": "https://www.iberia.com/", "trains": "https://www.renfe.com/" }
+  },
+  {
+    "id": "seed-id-3", "name": "Komodo Island & Dragons", "country": "Indonesia", "city": "East Nusa Tenggara",
+    "category": "Wildlife", "lat": -8.5500, "lng": 119.4897,
+    "description": "The only place on Earth where you can see Komodo dragons — the world's largest lizard (3m long, 70kg, venomous) — in their natural habitat. These ancient apex predators patrol the volcanic island beaches with a prehistoric nonchalance that is genuinely thrilling. The island is surrounded by world-class dive sites with manta rays, whale sharks, and the famous 'blue hole' at Batu Bolong.",
+    "images": [], "bestTimeToVisit": "Apr–Aug (dry season)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Komodo Airport (Labuan Bajo)", "code": "LBJ", "distanceKm": 0, "travelTime": "Fly into Labuan Bajo — gateway to Komodo" },
+      "nearestRailways": [],
+      "localTransport": ["Live-aboard boat (most popular option)", "Day-trip speedboat from Labuan Bajo port (2h)", "National Park ranger-guided walks on the island"],
+      "travelTimeFromCapital": "2h flight from Bali (DPS) to Labuan Bajo (LBJ) + 2h speedboat to Komodo",
+      "byAir": "Fly Bali (DPS) → Labuan Bajo (LBJ) — Lion Air/TransNusa (1.5h, IDR 600,000–1,200,000). From Labuan Bajo port, speedboat day trips to Komodo depart daily (2h, IDR 700,000–1,500,000). Or join a 2–3 night liveaboard cruise.",
+      "byTrain": "No railway. This is a remote island group — flight to Labuan Bajo then boat is the only route.",
+      "byRoad": "No road access to Komodo Island. From Labuan Bajo town to port: 10 min walk. Book speedboat or liveaboard from Labuan Bajo harbour operators."
+    },
+    "estimatedCost": { "entryFee": "Komodo National Park: IDR 250,000 + mandatory ranger guide IDR 100,000",
+      "budget": { "perDay": "IDR 600,000–1,000,000 (~$38–63)", "includes": "Budget guesthouse in Labuan Bajo + shared day trip" },
+      "midRange": { "perDay": "IDR 1,500,000–3,000,000 (~$95–190)", "includes": "Hotel + private day boat + park entry + dive" },
+      "luxury": { "perDay": "IDR 8,000,000+ (~$500+)", "includes": "Premium liveaboard 3 nights + diving + private ranger" }
+    },
+    "food": [
+      { "name": "Grilled tuna (fresh from the sea)", "type": "Labuan Bajo Specialty", "avgCost": "IDR 50,000–120,000" },
+      { "name": "Nasi campur (mixed rice plate)", "type": "Indonesian Classic", "avgCost": "IDR 25,000–50,000" }
+    ],
+    "contact": { "touristOffice": "Komodo National Park Authority", "phone": "+62-385-41047", "website": "https://komododragons.or.id/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/id/labuan-bajo.html", "flights": "https://www.lionair.co.id/", "trains": "" }
+  },
+  {
+    "id": "seed-in-3", "name": "Varanasi Ghats at Dawn", "country": "India", "city": "Varanasi, Uttar Pradesh",
+    "category": "Cultural", "lat": 25.3176, "lng": 83.0062,
+    "description": "The oldest continuously inhabited city on Earth and Hinduism's holiest city — 88 ghats lining the Ganges River where pilgrims bathe, priests perform fire rituals (Ganga Aarti) at dusk, and life and death play out simultaneously. Watching the sunrise from a rowing boat as the mist lifts and temple bells ring across the water is one of the most profound travel experiences available anywhere.",
+    "images": [], "bestTimeToVisit": "Oct–Mar", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Lal Bahadur Shastri Airport, Varanasi", "code": "VNS", "distanceKm": 26, "travelTime": "45 min taxi" },
+      "nearestRailways": [
+        { "name": "Varanasi Junction", "distanceKm": 4, "travelTime": "15 min auto-rickshaw", "lines": ["Kashi Express from Delhi (12h)", "Mahanagari from Mumbai (23h)", "Sealdah Express from Kolkata (14h)"] },
+        { "name": "Manduadih (Banaras) Station", "distanceKm": 3, "travelTime": "10 min auto", "lines": ["Vande Bharat Express from Delhi (8.5h)"] }
+      ],
+      "localTransport": ["Auto-rickshaw", "Cycle-rickshaw (for old lanes)", "Boat on Ganges (essential)", "E-rickshaw", "Prepaid taxi"],
+      "travelTimeFromCapital": "8.5h from Delhi by Vande Bharat Express / 1.5h by flight",
+      "byAir": "Fly to Varanasi (VNS) from Delhi (1.5h, ₹3,000–8,000), Mumbai (2h), Kolkata (1h). Prepaid taxi from airport to Ghats (45 min, ₹500–700). No Uber at VNS airport.",
+      "byTrain": "Delhi to Varanasi: Vande Bharat Express (8.5h, ₹1,200) or Kashi Express overnight (12h, ₹300–800 sleeper). From Mumbai: 23h overnight trains. From Varanasi Junction take auto-rickshaw to Dashashwamedh Ghat (15 min, ₹50–80).",
+      "byRoad": "From Delhi via NH19 (800 km, 13h). From Allahabad (Prayagraj): 130 km (2.5h). The old city lanes near the Ghats are too narrow for cars — park at Godaulia crossing and walk."
+    },
+    "estimatedCost": { "entryFee": "Ghats are free · Boat ride at dawn: ₹200–500",
+      "budget": { "perDay": "₹800–1,500 (~$10–18)", "includes": "Guesthouse near Ghats + thali meals + boat ride" },
+      "midRange": { "perDay": "₹3,000–6,000 (~$36–72)", "includes": "Hotel + Aarti boat + guided walk" },
+      "luxury": { "perDay": "₹12,000+ (~$145+)", "includes": "Brijrama Palace (heritage palace on Ghat) + private boat + spiritual guide" }
+    },
+    "food": [
+      { "name": "Banarasi Kachori Sabzi", "type": "Varanasi Breakfast Classic", "avgCost": "₹30–60" },
+      { "name": "Chaat at Kashi Chat Bhandar", "type": "Famous Street Food", "avgCost": "₹50–100" },
+      { "name": "Thandai (spiced milk drink)", "type": "Local Drink", "avgCost": "₹40–80" },
+      { "name": "Banarasi Paan", "type": "After-meal ritual", "avgCost": "₹20–50" }
+    ],
+    "contact": { "touristOffice": "UP Tourism Varanasi", "phone": "+91-542-250-6670", "website": "https://uptourism.gov.in/", "email": "", "emergencyNumber": "100" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/in/varanasi.html", "flights": "https://www.airindia.in/", "trains": "https://www.irctc.co.in/" }
+  },
+  {
+    "id": "seed-in-4", "name": "Rann of Kutch White Desert", "country": "India", "city": "Kutch, Gujarat",
+    "category": "Nature", "lat": 23.8397, "lng": 70.1332,
+    "description": "The world's largest salt desert — 30,000 km² of blinding white salt marshes stretching to the horizon in Gujarat, India. During the Rann Utsav festival (Nov–Feb) the white plain is lit at night with folk music, camel safaris, and artisan markets. Full moon nights turn the entire landscape silver. One of India's most underrated and surreal natural wonders.",
+    "images": [], "bestTimeToVisit": "Nov–Feb (Rann Utsav festival)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Bhuj Airport", "code": "BHJ", "distanceKm": 80, "travelTime": "1.5h by car" },
+      "nearestRailways": [
+        { "name": "Bhuj Railway Station", "distanceKm": 80, "travelTime": "1.5h car to White Rann", "lines": ["Kutch Express from Mumbai (17h overnight)", "From Ahmedabad (7h overnight)"] }
+      ],
+      "localTransport": ["Private car hire from Bhuj (essential)", "Camel safari at White Rann", "Jeep safari", "Festival tent camp shuttle"],
+      "travelTimeFromCapital": "7h from Ahmedabad by train / 1.5h flight Mumbai→Bhuj",
+      "byAir": "Fly Mumbai→Bhuj (BHJ, 1h 15min, ₹4,000–9,000) or Ahmedabad→Bhuj (45min). From Bhuj hire a car to White Rann / Dhordo village (80 km, 1.5h).",
+      "byTrain": "Mumbai→Bhuj by Kutch Express (17h overnight, ₹300–1,200 sleeper). Ahmedabad→Bhuj (7h, ₹200–800). From Bhuj station hire a car — trains don't go to the White Rann.",
+      "byRoad": "From Ahmedabad via NH947 through Gandhidham (310 km, 5h). From Bhuj to Dhordo (White Rann tourist village): 80 km on good road (1.5h). Entry permit required at Dhordo checkpoint (₹100 per person)."
+    },
+    "estimatedCost": { "entryFee": "₹100 permit · Rann Utsav tent stay: ₹8,000–25,000/night (all inclusive)",
+      "budget": { "perDay": "₹2,000–4,000 (~$24–48)", "includes": "Bhuj guesthouse + day trip + camel ride" },
+      "midRange": { "perDay": "₹8,000–15,000 (~$96–180)", "includes": "Festival tent + jeep + folk dinner" },
+      "luxury": { "perDay": "₹25,000+ (~$300+)", "includes": "Premium Rann Utsav tent + private guide + full board" }
+    },
+    "food": [
+      { "name": "Gujarati Thali (10+ dishes, unlimited)", "type": "Gujarat Vegetarian Feast", "avgCost": "₹200–500" },
+      { "name": "Kutchi Dabeli (potato bun sandwich)", "type": "Kutch Street Food", "avgCost": "₹20–40" },
+      { "name": "Buttermilk (Chaas)", "type": "Gujarat Staple Drink", "avgCost": "₹20–50" }
+    ],
+    "contact": { "touristOffice": "Gujarat Tourism (Rann Utsav)", "phone": "+91-79-2328-5155", "website": "https://www.rannutsav.com/", "email": "", "emergencyNumber": "100" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/in/bhuj.html", "flights": "https://www.airindia.in/", "trains": "https://www.irctc.co.in/" }
+  },
+  {
+    "id": "seed-th-3", "name": "Chiang Mai Old City & Hill Tribes", "country": "Thailand", "city": "Chiang Mai",
+    "category": "Cultural", "lat": 18.7904, "lng": 98.9847,
+    "description": "Northern Thailand's cultural capital — a moat-encircled old city of 300 ancient temples, vibrant night markets, and elephant sanctuaries in the surrounding mountains. The Yi Peng Lantern Festival (November full moon) releases thousands of glowing lanterns into the night sky simultaneously. Home to authentic Thai cooking schools, Buddhist meditation retreats, and day treks to hilltribe villages.",
+    "images": [], "bestTimeToVisit": "Nov–Feb", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Chiang Mai International Airport", "code": "CNX", "distanceKm": 5, "travelTime": "15 min by taxi" },
+      "nearestRailways": [
+        { "name": "Chiang Mai Railway Station", "distanceKm": 2.5, "travelTime": "10 min tuk-tuk", "lines": ["State Railway Northern Line from Bangkok Hua Lamphong (12h overnight)"] }
+      ],
+      "localTransport": ["Songthaew red truck taxi (฿30/ride)", "Grab app", "Tuk-tuk", "Bicycle hire", "Scooter hire (฿150/day)"],
+      "travelTimeFromCapital": "1h flight from Bangkok / 12h overnight train (scenic Northern Line)",
+      "byAir": "Fly to Chiang Mai (CNX) — direct from Bangkok (1h, ฿800–3,000), Singapore, Kuala Lumpur. Grab taxi from airport to Old City (15 min, ฿150–200). Airport is very close to town.",
+      "byTrain": "Bangkok Hua Lamphong to Chiang Mai: Sprinter/Express trains (12–15h overnight, ฿200–1,000 sleeper). One of Thailand's great train journeys through river valleys and mountain passes. Book at D-Ticket or at any major station.",
+      "byRoad": "Bangkok to Chiang Mai via Route 1 North (700 km, 10h). Night buses from Bangkok Mo Chit station (10h, ฿400–800). Much of road is dual carriageway through mountainous terrain."
+    },
+    "estimatedCost": { "entryFee": "Temples: ฿40–60 each · Night Bazaar: Free",
+      "budget": { "perDay": "฿600–1,000 (~$17–28)", "includes": "Guesthouse + khao soi + songthaew" },
+      "midRange": { "perDay": "฿2,000–4,000 (~$55–110)", "includes": "Boutique hotel + cooking class + restaurant" },
+      "luxury": { "perDay": "฿8,000+ (~$220+)", "includes": "Luxury resort + elephant sanctuary + private guide" }
+    },
+    "food": [
+      { "name": "Khao Soi (curry noodle soup)", "type": "Chiang Mai Signature Dish", "avgCost": "฿60–120" },
+      { "name": "Sai Oua (northern sausage)", "type": "Northern Thai", "avgCost": "฿80–150" },
+      { "name": "Mango Sticky Rice", "type": "Thai Dessert", "avgCost": "฿60–100" }
+    ],
+    "contact": { "touristOffice": "TAT Chiang Mai Office", "phone": "+66-53-248-604", "website": "https://www.tourismthailand.org/", "email": "", "emergencyNumber": "1669" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/th/chiang-mai.html", "flights": "https://www.airasia.com/", "trains": "https://www.thairailwayticket.com/" }
+  },
+  {
+    "id": "seed-tr-3", "name": "Hagia Sophia & Istanbul", "country": "Turkey", "city": "Istanbul",
+    "category": "Historical", "lat": 41.0086, "lng": 28.9802,
+    "description": "The city that ruled the Western world for 1,600 years as Constantinople, capital of the Byzantine and Ottoman Empires. Hagia Sophia (532 AD) was for a thousand years the world's largest cathedral. The Blue Mosque, Topkapi Palace, Grand Bazaar (4,000 shops under one roof), and the Bosphorus strait dividing Europe and Asia all demand days of exploration. Istanbul's street food — simit, balık ekmek, and baklava — is exceptional.",
+    "images": [], "bestTimeToVisit": "Apr–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Istanbul Airport", "code": "IST", "distanceKm": 45, "travelTime": "1h Metro M11" },
+      "nearestRailways": [
+        { "name": "Sultanahmet Tram Stop", "distanceKm": 0.5, "travelTime": "5 min walk", "lines": ["T1 Heritage Tram (Bağcılar–Kabataş)"] },
+        { "name": "Sirkeci Station", "distanceKm": 1, "travelTime": "12 min walk", "lines": ["Marmaray cross-city rail", "T1 Tram"] }
+      ],
+      "localTransport": ["T1 Heritage Tram", "Metro M2", "Marmaray rail tunnel", "Bosphorus Ferry", "Taxi", "Istanbulkart transit card"],
+      "travelTimeFromCapital": "Ankara to Istanbul: 4.5h by YHT high-speed train",
+      "byAir": "Fly to Istanbul (IST). Metro M11 to Gayrettepe, then M2 to Taksim (1h total, 30 TL). From Taksim: T2 tram or walk downhill to Sultanahmet (30 min). Get an Istanbulkart for all transit.",
+      "byTrain": "Ankara to Istanbul by YHT high-speed train (4.5h, 180 TL). Arrive Halkalı, then Marmaray metro tunnel to Sirkeci (12 min). From Sirkeci: 12 min walk to Hagia Sophia.",
+      "byRoad": "From Ankara via O-4 TEM motorway (450 km, 5h). Drive into old city not recommended — traffic is severe. Park at Yenikapı and take Marmaray to Sirkeci."
+    },
+    "estimatedCost": { "entryFee": "Hagia Sophia: Free (mosque admission) · Topkapi Palace: 250 TL",
+      "budget": { "perDay": "€35–€55", "includes": "Hostel in Sultanahmet + simit + tram pass" },
+      "midRange": { "perDay": "€120–€180", "includes": "Boutique hotel + guided tour + restaurant" },
+      "luxury": { "perDay": "€400+", "includes": "Four Seasons Sultanahmet + Bosphorus cruise + hammam" }
+    },
+    "food": [
+      { "name": "Simit (sesame ring bread)", "type": "Istanbul Street Food", "avgCost": "TL 5–10" },
+      { "name": "Balık Ekmek (fish sandwich)", "type": "Bosphorus Classic", "avgCost": "TL 80–120" },
+      { "name": "Lahmacun (Turkish flatbread)", "type": "Street Food", "avgCost": "TL 40–80" },
+      { "name": "Baklava", "type": "Ottoman Pastry", "avgCost": "TL 60–120/portion" }
+    ],
+    "contact": { "touristOffice": "Istanbul Tourist Information", "phone": "+90-212-518-1802", "website": "https://www.goturkey.com/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/tr/istanbul.html", "flights": "https://www.turkishairlines.com/", "trains": "https://www.tcdd.gov.tr/" }
+  },
+  {
+    "id": "seed-au-2", "name": "Uluru (Ayers Rock)", "country": "Australia", "city": "Northern Territory",
+    "category": "Nature", "lat": -25.3444, "lng": 131.0369,
+    "description": "A 348-metre monolith of ancient sandstone rising from the flat red desert of Australia's Red Centre — sacred to the Anangu Aboriginal people for at least 10,000 years. The rock changes colour dramatically: ochre to blood-red at sunrise, purple-blue at dusk. The base walk (10.6km) reveals ancient rock art galleries, waterholes, and mythology. Uluru represents the oldest living culture on Earth.",
+    "images": [], "bestTimeToVisit": "May–Sep", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Ayers Rock (Connellan) Airport", "code": "AYQ", "distanceKm": 8, "travelTime": "20 min resort shuttle" },
+      "nearestRailways": [
+        { "name": "Alice Springs Station (The Ghan)", "distanceKm": 470, "travelTime": "5h drive from Alice Springs", "lines": ["The Ghan — Adelaide to Darwin via Alice Springs (54h, iconic train journey)"] }
+      ],
+      "localTransport": ["Resort shuttle (Yulara Resort area)", "Rental car from Yulara", "Sunrise/sunset tour bus", "Camel tour at dawn"],
+      "travelTimeFromCapital": "3.5h flight from Sydney / 1h flight from Alice Springs",
+      "byAir": "Fly to Ayers Rock Airport (AYQ) from Sydney (3.5h), Melbourne (3h), or Alice Springs (1h). Qantas and Jetstar fly direct. Most resort packages include airport transfer to Yulara. Book sunrise viewpoint tours from Yulara Resort.",
+      "byTrain": "The Ghan runs Adelaide→Alice Springs→Darwin (54h, weekly) — one of the world's great rail journeys. From Alice Springs rent a car or join a Uluru day tour (470 km, 5h drive on Stuart + Lasseter Highway).",
+      "byRoad": "From Alice Springs: Stuart Highway south then Lasseter Highway west (470 km, 5h). From Yulara Resort to Uluru sunrise viewpoint: 18 km, 20 min. National Park entry: AUD $25/person/3 days."
+    },
+    "estimatedCost": { "entryFee": "AUD $25/person (3-day Uluru-Kata Tjuta National Park pass)",
+      "budget": { "perDay": "AUD $100–$160", "includes": "Campground at Yulara + self-catering + base walk" },
+      "midRange": { "perDay": "AUD $300–$500", "includes": "Sails in the Desert hotel + guided cultural walk + dinner" },
+      "luxury": { "perDay": "AUD $800–$2,000", "includes": "Longitude 131° glamping lodge + exclusive sunrise breakfast at rock" }
+    },
+    "food": [
+      { "name": "Bush tucker (native foods: quandong, kangaroo)", "type": "Australian Indigenous", "avgCost": "AUD $35–$70" },
+      { "name": "Kangaroo steak", "type": "Australian Game", "avgCost": "AUD $28–$45" },
+      { "name": "Damper bread with billy tea", "type": "Outback Tradition", "avgCost": "AUD $8–$15" }
+    ],
+    "contact": { "touristOffice": "Parks Australia Uluru-Kata Tjuta NP", "phone": "+61-8-8956-1128", "website": "https://www.parksaustralia.gov.au/uluru/", "email": "", "emergencyNumber": "000" },
+    "bookingLinks": { "hotels": "https://www.ayersrockresort.com.au/", "flights": "https://www.qantas.com/", "trains": "https://www.greatsouthernrail.com.au/" }
+  },
+  {
+    "id": "seed-cn-3", "name": "Li River & Guilin Karst Mountains", "country": "China", "city": "Guilin, Guangxi",
+    "category": "Nature", "lat": 25.2740, "lng": 110.2905,
+    "description": "The landscape depicted on China's 20-yuan banknote — hundreds of steep green limestone karst peaks rising from the Li River mist, with fishermen on bamboo rafts and water buffalo on the banks. The 4-5 hour Li River cruise from Guilin to Yangshuo is China's most scenic boat journey. The Yangshuo countryside (rent a bicycle) offers even more dramatic karst scenery without the cruise crowds.",
+    "images": [], "bestTimeToVisit": "Apr–May, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Guilin Liangjiang International Airport", "code": "KWL", "distanceKm": 30, "travelTime": "40 min taxi" },
+      "nearestRailways": [
+        { "name": "Guilin North Station (High-speed)", "distanceKm": 10, "travelTime": "20 min taxi", "lines": ["CRH G-series from Guangzhou South (1.5h)", "From Beijing South (8h)", "From Shanghai (8h)"] },
+        { "name": "Guilin Railway Station", "distanceKm": 3, "travelTime": "10 min taxi", "lines": ["Overnight trains from Guangzhou/Shenzhen/Beijing"] }
+      ],
+      "localTransport": ["Li River cruise boat (Guilin→Yangshuo, 4.5h)", "Taxi", "City bus", "Bicycle in Yangshuo (CNY 30/day)", "Bamboo raft (Yangshuo–Xingping)"],
+      "travelTimeFromCapital": "1.5h from Guangzhou by CRH high-speed train",
+      "byAir": "Fly to Guilin (KWL) — direct from Beijing, Shanghai, Guangzhou, Chengdu. Taxi from airport (40 min, CNY 100). Most cruise operators offer hotel pickup in the morning.",
+      "byTrain": "Guangzhou South → Guilin North by CRH G-train (1.5h, CNY 120). Beijing South → Guilin (8h, CNY 500). Guilin North is for high-speed; Guilin Station for overnight slow trains. Li River cruise boards at Zhujiang Wharf.",
+      "byRoad": "From Guangzhou: G65 expressway (510 km, 5h). Li River cruise departs from Zhujiang Pier (15 km south of Guilin city, taxi CNY 40). Cruise ends in Yangshuo — take bus back to Guilin (1.5h, CNY 20)."
+    },
+    "estimatedCost": { "entryFee": "Li River cruise: CNY 210–530 (depending on boat class)",
+      "budget": { "perDay": "CNY 250–450 (~$35–63)", "includes": "Hostel in Yangshuo + cruise + bicycle" },
+      "midRange": { "perDay": "CNY 700–1,200 (~$98–168)", "includes": "Hotel + cruise + bamboo raft + restaurant" },
+      "luxury": { "perDay": "CNY 2,500+ (~$350+)", "includes": "Yangshuo Mountain Retreat + VIP cruise cabin + private guide" }
+    },
+    "food": [
+      { "name": "Guilin Rice Noodles (Mi Fen)", "type": "Guilin Signature — eaten for breakfast by locals", "avgCost": "CNY 10–20" },
+      { "name": "Beer fish (Pijiu Yu)", "type": "Yangshuo Specialty", "avgCost": "CNY 60–120" },
+      { "name": "Stuffed Li River snails", "type": "Local Delicacy", "avgCost": "CNY 30–60" }
+    ],
+    "contact": { "touristOffice": "Guilin Tourism Bureau", "phone": "+86-773-282-7424", "website": "https://www.guilin.com/", "email": "", "emergencyNumber": "110" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/cn/guilin.html", "flights": "https://www.airchina.com/", "trains": "https://www.12306.cn/" }
+  },
+  {
+    "id": "seed-at-1", "name": "Hallstatt & Austrian Alps", "country": "Austria", "city": "Hallstatt, Upper Austria",
+    "category": "Nature", "lat": 47.5623, "lng": 13.6493,
+    "description": "The most photographed village in Europe — a cluster of pastel houses clinging to a steep lakeside cliff beneath a glacially-carved Alpine valley, with a 7,000-year-old salt mine (the world's oldest) in the mountain above. The wooden church spire reflected in the Hallstätter See at dawn is the postcard image of Austria. Reachable by ferry from Hallstatt train station on the opposite bank.",
+    "images": [], "bestTimeToVisit": "May–Oct, Dec–Jan (Christmas markets)", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Salzburg Airport W.A. Mozart", "code": "SZG", "distanceKm": 80, "travelTime": "1.5h by train+ferry" },
+      "nearestRailways": [
+        { "name": "Hallstatt Railway Station (lake-side)", "distanceKm": 0, "travelTime": "5 min ferry to village", "lines": ["ÖBB from Salzburg via Attnang-Puchheim (1.5h)", "From Vienna Westbahnhof (3.5h)"] }
+      ],
+      "localTransport": ["Ferry from station to village (€3.50, runs every train arrival)", "Walking only in village (car-free)", "Boat hire on the lake", "Salt mine funicular"],
+      "travelTimeFromCapital": "2.5h from Vienna / 1.5h from Salzburg by train + 5 min ferry",
+      "byAir": "Fly to Salzburg (SZG) or Vienna (VIE). From Salzburg: ÖBB regional train to Attnang-Puchheim, then Salzkammergut train to Hallstatt Bahnhof (1.5h total, €20). Cross lake by ferry (5 min).",
+      "byTrain": "Vienna Westbahnhof → Attnang-Puchheim → Hallstatt (3.5h total, ÖBB). Trains run hourly. Hallstatt station is on the opposite lake bank — a 5-minute ferry (every train, €3.50) crosses to the village. Sparschiene tickets from €19.",
+      "byRoad": "From Salzburg: B158 via Bad Ischl (80 km, 1.5h). From Vienna: A1/A8 to Gmunden then B145/B166 (280 km, 3h). Hallstatt has very limited parking — use Park & Ride at Lahn or Gosau and take shuttle boat."
+    },
+    "estimatedCost": { "entryFee": "Village access: Free · Salt mine: €35 · Skywalk viewpoint: Free",
+      "budget": { "perDay": "€60–€100", "includes": "Day trip from Salzburg + ferry + lunch" },
+      "midRange": { "perDay": "€200–€320", "includes": "Hallstatt village guesthouse + salt mine + boat" },
+      "luxury": { "perDay": "€500+", "includes": "Heritage Hotel Hallstatt + private lake tour + gourmet dinner" }
+    },
+    "food": [
+      { "name": "Fischsuppe (freshwater fish soup)", "type": "Lake Hallstatt Specialty", "avgCost": "€10–€18" },
+      { "name": "Kaiserschmarrn (shredded pancake)", "type": "Austrian Dessert", "avgCost": "€10–€16" },
+      { "name": "Apfelstrudel", "type": "Austrian Classic", "avgCost": "€6–€10" }
+    ],
+    "contact": { "touristOffice": "Hallstatt Tourist Office", "phone": "+43-6134-8208", "website": "https://www.hallstatt.net/", "email": "info@hallstatt.net", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/city/at/hallstatt.html", "flights": "https://www.austrian.com/", "trains": "https://www.oebb.at/" }
+  },
+  {
+    "id": "seed-it-4", "name": "Amalfi Coast Drive", "country": "Italy", "city": "Salerno, Campania",
+    "category": "Nature", "lat": 40.6340, "lng": 14.6027,
+    "description": "The 50km coastal road from Positano to Vietri sul Mare is Europe's most dramatic drive — pastel-coloured fishing villages stacked on near-vertical cliffs above a translucent turquoise sea, lemon groves, and churches perched on impossible rocky outcrops. UNESCO World Heritage. Positano and Ravello are the highlights. Take the local SITA bus to avoid the hair-raising driving.",
+    "images": [], "bestTimeToVisit": "May–Jun, Sep–Oct", "addedBy": "WanderMap Team",
+    "isSeeded": true, "hasDetailedInfo": true, "createdAt": 1700000000000,
+    "transport": {
+      "nearestAirport": { "name": "Naples Capodichino Airport", "code": "NAP", "distanceKm": 70, "travelTime": "2h by train+bus" },
+      "nearestRailways": [
+        { "name": "Salerno Railway Station", "distanceKm": 30, "travelTime": "45 min ferry to Amalfi", "lines": ["Trenitalia Frecciarossa from Rome (2.5h)", "From Naples (40 min)"] },
+        { "name": "Vico Equense / Sorrento (Circumvesuviana)", "distanceKm": 0, "travelTime": "Start point for Amalfi Coast SITA bus", "lines": ["Circumvesuviana from Naples Piazza Garibaldi (70 min, €4)"] }
+      ],
+      "localTransport": ["SITA Bus (Sorrento–Positano–Amalfi–Salerno, scenic coastal route)", "Ferry (Naples/Salerno→Amalfi, Travelmar/NLG)", "Water taxi between villages", "Vespa hire in Sorrento"],
+      "travelTimeFromCapital": "2.5h from Rome by Frecciarossa to Salerno + 45 min ferry to Amalfi",
+      "byAir": "Fly to Naples (NAP). Circumvesuviana train to Sorrento (70 min, €4). Then SITA bus to Positano (50 min) / Amalfi (1h 45min). Or take ferry from Naples Port to Amalfi (1.5h, €25).",
+      "byTrain": "Rome Termini → Salerno by Frecciarossa (2.5h, €20–40). From Salerno Port: Travelmar ferry to Amalfi (35 min, €9) or SITA bus along coastal road (1.5h). Naples → Sorrento by Circumvesuviana (70 min, €4).",
+      "byRoad": "SS163 Amalfitana is one of Italy's most scenic but narrow roads. From Naples: A3 to Castellammare then SS366/SS163 (70 km, 2h). Drive early morning to avoid coach traffic. Park in Sorrento or Salerno and use bus/ferry."
+    },
+    "estimatedCost": { "entryFee": "Free coastline · Ravello garden villas: €8–15",
+      "budget": { "perDay": "€60–€90", "includes": "Hostel in Sorrento + SITA bus + pizza" },
+      "midRange": { "perDay": "€200–€350", "includes": "Boutique hotel in Positano + ferry + seafood" },
+      "luxury": { "perDay": "€700+", "includes": "Le Sirenuse Positano + private boat + Michelin dining" }
+    },
+    "food": [
+      { "name": "Spaghetti alle vongole (clam pasta)", "type": "Campanian Seafood", "avgCost": "€16–€28" },
+      { "name": "Limoncello spritz", "type": "Amalfi Specialty", "avgCost": "€7–€12" },
+      { "name": "Pizza (wood-fired Neapolitan)", "type": "Neapolitan Classic", "avgCost": "€8–€15" },
+      { "name": "Delizia al limone (lemon cream cake)", "type": "Amalfi Dessert", "avgCost": "€6–€10" }
+    ],
+    "contact": { "touristOffice": "Amalfi Tourist Office", "phone": "+39-089-871-107", "website": "https://www.amalficoast.it/", "email": "", "emergencyNumber": "112" },
+    "bookingLinks": { "hotels": "https://www.booking.com/region/it/amalfi-coast.html", "flights": "https://www.ita-airways.com/", "trains": "https://www.trenitalia.com/" }
+  }
+]
