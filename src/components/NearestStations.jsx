@@ -237,11 +237,27 @@ function RouteText({ text, color }) {
 }
 
 /* ── no data placeholder ─────────────────────────────────────────────────── */
-function NoTransportData({ mode }) {
+function NoTransportData({ mode, noRail, noAir }) {
   const hints = {
-    air:   { icon: '✈️', label: 'Nearest Airport', hint: 'No airport data yet' },
-    train: { icon: '🚂', label: 'Nearest Railway Station', hint: 'No railway data yet' },
-    road:  { icon: '🚗', label: 'Road / Local Transport', hint: 'No road data yet' },
+    air:   {
+      icon: '✈️',
+      label: noAir ? 'No Commercial Airport Nearby' : 'Nearest Airport',
+      hint:  noAir
+        ? 'This destination is not served by commercial flights — see Road or Train options.'
+        : 'Airport information not available for this destination yet.',
+    },
+    train: {
+      icon: '🚂',
+      label: noRail ? 'No Direct Railway Access' : 'Nearest Railway Station',
+      hint:  noRail
+        ? 'This destination has no railway connections — use Road or Air to reach it.'
+        : 'Railway information not available for this destination yet.',
+    },
+    road:  {
+      icon: '🚗',
+      label: 'Road & Local Transport',
+      hint:  'Road transport details not available for this destination yet.',
+    },
   }
   const h = hints[mode] || hints.air
   return (
@@ -260,7 +276,7 @@ function NoTransportData({ mode }) {
       </motion.div>
       <div>
         <div className="text-white font-semibold text-sm mb-0.5">{h.label}</div>
-        <div className="text-gray-400 text-xs">{h.hint} — developers can add it in <span className="text-amber-400 font-mono">seed-places.json</span></div>
+        <div className="text-gray-400 text-xs">{h.hint}</div>
       </div>
     </motion.div>
   )
@@ -272,6 +288,8 @@ export default function NearestStations({ place }) {
 
   const t        = place?.transport || null
   const hasAir   = !!t?.nearestAirport
+  // noRailAccess: place explicitly says there are no railways (empty array but transport object exists)
+  const noRailAccess = t !== null && (t.nearestRailways?.length === 0)
   const hasRail  = (t?.nearestRailways?.length || 0) > 0
   const hasRoad  = !!(t?.localTransport?.length || t?.travelTimeFromCapital || t?.byRoad)
   const hasAny   = hasAir || hasRail || hasRoad
@@ -388,7 +406,10 @@ export default function NearestStations({ place }) {
                   <RouteText text={t.byTrain} color="#2A9D8F" />
                 </>
               ) : (
-                <NoTransportData mode="train" />
+                <>
+                  <NoTransportData mode="train" noRail={noRailAccess} />
+                  {noRailAccess && t.byTrain && <RouteText text={t.byTrain} color="#2A9D8F" />}
+                </>
               )
             ) : (
               hasRoad ? (

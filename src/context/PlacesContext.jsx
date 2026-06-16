@@ -1,5 +1,6 @@
 import { createContext, useContext, useState, useCallback } from 'react'
 import seedPlaces from '../data/seed-places.json'
+import extendedPlaces from '../data/seed-places-extended.json'
 import {
   getFavorites,
   addFavorite,
@@ -14,7 +15,7 @@ export function PlacesProvider({ children }) {
   const [localPlaces, setLocalPlaces] = useState(() => getLocalPlaces())
   const [favorites, setFavorites] = useState(() => getFavorites())
 
-  const allPlaces = [...seedPlaces, ...localPlaces]
+  const allPlaces = [...seedPlaces, ...extendedPlaces, ...localPlaces]
 
   const toggleFavorite = useCallback((id) => {
     setFavorites((prev) => {
